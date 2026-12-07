@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "SGS",
+  "GMG",
+  "SGS"
+ ],
+ "key": {
+  "S": {
+   "item": "bassecour:acier_ingot"
+  },
+  "G": {
+   "item": "minecraft:glass"
+  },
+  "M": {
+   "item": "bassecour:module_electrique"
+  }
+ },
+ "result": {
+  "id": "mekanism:steel_casing",
+  "count": 1
+ }
+}

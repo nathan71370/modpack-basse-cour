@@ -1,0 +1,29 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "chicken_roost:c_bc_polymere",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_knightmetal",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_carminite",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_gravitite",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_utherium",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_regalium",
+   "required": false
+  }
+ ]
+}

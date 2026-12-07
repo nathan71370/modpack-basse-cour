@@ -1,0 +1,1215 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "energie"
+	group: "00178C1792EB523E"
+	icon: {
+		id: "powah:energy_cell_basic"
+	}
+	id: "2366F9A987BF3B1A"
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "powah:energy_cell_starter"
+			}
+			id: "166B5D2E5D961AF6"
+			rewards: [
+				{
+					id: "6172B61BACACB019"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "26E86A3CDDBE2616"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"166B5D2E5D961AF6"
+			]
+			id: "438FD9EB825D9CE5"
+			rewards: [
+				{
+					id: "3505EEE86F3D06A1"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 8
+					id: "7F5F48585B00EB3A"
+					item: {
+						count: 1
+						id: "minecraft:clay_ball"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "353C3DA7EDADE708"
+					item: {
+						count: 1
+						id: "powah:dielectric_paste"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"438FD9EB825D9CE5"
+			]
+			id: "512C54188E611A7F"
+			rewards: [
+				{
+					id: "37CE6EA0CF974373"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "71A0567B51EB1EEF"
+					item: {
+						count: 1
+						id: "powah:capacitor_basic"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "620F1C366192A763"
+					item: {
+						count: 1
+						id: "powah:capacitor_basic_tiny"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"438FD9EB825D9CE5"
+			]
+			id: "2A0BCBEB6E97B6C4"
+			rewards: [
+				{
+					id: "26DFDF5A4D021ECB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "7F500838CF5FBCD8"
+					item: {
+						count: 1
+						id: "powah:dielectric_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"2A0BCBEB6E97B6C4"
+				"512C54188E611A7F"
+			]
+			id: "54DF614806331794"
+			rewards: [
+				{
+					id: "21BF17799123C785"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 4
+					id: "2A928AB45E90B314"
+					item: {
+						count: 1
+						id: "minecraft:coal_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2E42DC8C0FD4408E"
+					item: {
+						count: 1
+						id: "powah:furnator_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"2A0BCBEB6E97B6C4"
+				"512C54188E611A7F"
+			]
+			id: "02B350EF1932F337"
+			rewards: [
+				{
+					id: "2E79DD3887176008"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2A4F4E8A732AE728"
+					item: {
+						count: 1
+						id: "powah:energy_cell_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"54DF614806331794"
+			]
+			id: "258F8D79C160D6A1"
+			rewards: [
+				{
+					id: "41841C97EADAC97F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "33123ACA2523E3BD"
+					item: {
+						count: 1
+						id: "powah:thermo_generator_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"2A0BCBEB6E97B6C4"
+				"512C54188E611A7F"
+			]
+			id: "765ACEC046B4E773"
+			rewards: [
+				{
+					id: "5605643B4753170A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "74F1779D2614A24B"
+					item: {
+						count: 1
+						id: "powah:energizing_rod_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"765ACEC046B4E773"
+			]
+			id: "22DB3820217AF341"
+			rewards: [
+				{
+					id: "3D162CB2ADDD1BD0"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "15EEFFFBE56CFD35"
+					item: {
+						count: 1
+						id: "powah:energizing_orb"
+					}
+					type: "item"
+				}
+			]
+			x: 8.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"22DB3820217AF341"
+			]
+			id: "02F62202EA1A7BC0"
+			rewards: [
+				{
+					id: "133B1AA04027315D"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 4
+					id: "0DE0F8A8AE0A1EA1"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "1C98C242EA1826F3"
+					item: {
+						count: 1
+						id: "powah:steel_energized"
+					}
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"22DB3820217AF341"
+			]
+			id: "093792D9D816A853"
+			rewards: [
+				{
+					id: "6BBFF745FC0D4439"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "38B5CE56F348C213"
+					item: {
+						count: 1
+						id: "powah:crystal_blazing"
+					}
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"093792D9D816A853"
+			]
+			id: "64A3BD505D3CEB53"
+			rewards: [
+				{
+					id: "4657FC35432DFA59"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7FCFDAC93241DFD3"
+					item: {
+						count: 1
+						id: "powah:crystal_niotic"
+					}
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"64A3BD505D3CEB53"
+			]
+			id: "179D8232FFC72C95"
+			rewards: [
+				{
+					id: "5A910B491773DD28"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "64DFF28D5DEECD56"
+					item: {
+						count: 1
+						id: "powah:crystal_spirited"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"179D8232FFC72C95"
+			]
+			id: "122BD5561197727A"
+			rewards: [
+				{
+					id: "3AF319C692847943"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					count: 16L
+					id: "3D7F94D00A756768"
+					item: {
+						count: 1
+						id: "powah:crystal_nitro"
+					}
+					type: "item"
+				}
+			]
+			x: 18.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"122BD5561197727A"
+			]
+			id: "15CE586F8E93454C"
+			rewards: [
+				{
+					id: "5330CD89854D5517"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "4ED21CA3166081BE"
+					item: {
+						count: 1
+						id: "powah:energy_cell_nitro"
+					}
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"22DB3820217AF341"
+			]
+			id: "09138840EF529516"
+			rewards: [
+				{
+					id: "5CEF9DDFA770C416"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "703595E11BD5FBF7"
+					item: {
+						count: 1
+						id: "powah:uraninite"
+					}
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"09138840EF529516"
+			]
+			id: "3565459DA614DCB5"
+			rewards: [
+				{
+					id: "5A9C0946CDCFCF58"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 8
+					id: "6D231A82F4A7D905"
+					item: {
+						count: 1
+						id: "powah:dry_ice"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 36L
+					id: "69DE403E87759B00"
+					item: {
+						count: 1
+						id: "powah:reactor_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"02F62202EA1A7BC0"
+			]
+			id: "2BC036C343A76BEE"
+			rewards: [
+				{
+					id: "5A0003A38FE744DB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "7CF9AD34CA968CFC"
+					item: {
+						count: 1
+						id: "powah:ender_cell_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"2BC036C343A76BEE"
+			]
+			id: "342D7531BACD0984"
+			optional: true
+			rewards: [
+				{
+					id: "24A76FBA7DA64525"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "73D72436502C3A24"
+					item: {
+						count: 1
+						id: "powah:player_transmitter_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"166B5D2E5D961AF6"
+			]
+			id: "651B3A1A410FCBC1"
+			rewards: [
+				{
+					id: "5C69118B29E21F9F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "75C6090953E46B13"
+					item: {
+						count: 1
+						id: "solarflux:sp_1"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"651B3A1A410FCBC1"
+			]
+			id: "237000C3B00B9AE8"
+			rewards: [
+				{
+					id: "538656CB296954FC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "331F11E0A863238D"
+					item: {
+						count: 1
+						id: "solarflux:mirror"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "02C77E3A73507E65"
+					item: {
+						count: 1
+						id: "solarflux:sp_2"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"237000C3B00B9AE8"
+			]
+			id: "2B94B3DF2C7BFADB"
+			rewards: [
+				{
+					id: "71CC0974874B2994"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "4A6EB01CF66804DD"
+					item: {
+						count: 1
+						id: "solarflux:sp_3"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B94B3DF2C7BFADB"
+			]
+			id: "011826D9140509F4"
+			rewards: [
+				{
+					id: "0C4C59ACC59404DD"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "4C1CA33FC878E7C6"
+					item: {
+						count: 1
+						id: "solarflux:photovoltaic_cell_1"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"011826D9140509F4"
+			]
+			id: "479659C3454BDCC9"
+			rewards: [
+				{
+					id: "75739FB11651FE07"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "2E931F198906013E"
+					item: {
+						count: 1
+						id: "solarflux:sp_4"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"479659C3454BDCC9"
+			]
+			id: "147B07A0C5A2A17C"
+			rewards: [
+				{
+					id: "00BB9DE9B9B5B4F7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "454901E32006D775"
+					item: {
+						count: 1
+						id: "solarflux:sp_5"
+					}
+					type: "item"
+				}
+				{
+					id: "3394EBE5CDA18359"
+					item: {
+						count: 1
+						id: "solarflux:sp_6"
+					}
+					type: "item"
+				}
+			]
+			x: 14.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"147B07A0C5A2A17C"
+			]
+			id: "65A7D96F63D3F306"
+			rewards: [
+				{
+					id: "6FE90624B2029083"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "105B404FF6A4BADE"
+					item: {
+						count: 1
+						id: "solarflux:sp_8"
+					}
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"479659C3454BDCC9"
+			]
+			id: "67F2ECB8E5BD001D"
+			rewards: [
+				{
+					id: "7FCFA899DA7E6B17"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "641062EFF664BA10"
+					item: {
+						count: 1
+						id: "solarflux:blank_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "46CD496E068A9AAD"
+					item: {
+						count: 1
+						id: "solarflux:efficiency_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"67F2ECB8E5BD001D"
+			]
+			id: "1914855A5BB34602"
+			optional: true
+			rewards: [
+				{
+					id: "6AE0D34A1B16C218"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3FB7F20211EC76D9"
+					item: {
+						count: 1
+						id: "solarflux:traversal_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 14.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"166B5D2E5D961AF6"
+			]
+			id: "06A0B2B5AB537AC9"
+			rewards: [
+				{
+					id: "0D3A18BB410A9C57"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "3A5FEFD7D896BFB5"
+					item: {
+						count: 1
+						id: "rftoolsbase:dimensionalshard"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"06A0B2B5AB537AC9"
+			]
+			id: "6E029B41F515B170"
+			rewards: [
+				{
+					id: "1711225EECB70EEE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2D615E1387758176"
+					item: {
+						count: 1
+						id: "rftoolsbase:machine_frame"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"6E029B41F515B170"
+			]
+			id: "1A45D84795B58E1F"
+			rewards: [
+				{
+					id: "7464FD9C9210D1CF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5E722F21F4619A62"
+					item: {
+						count: 1
+						id: "rftoolspower:coalgenerator"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"6E029B41F515B170"
+			]
+			id: "5CA6918E433AF188"
+			rewards: [
+				{
+					id: "4811955AEFA20780"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "128A9DE14139C32C"
+					item: {
+						count: 1
+						id: "rftoolsbase:machine_infuser"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"5CA6918E433AF188"
+			]
+			id: "50BFEB6A58D7089C"
+			rewards: [
+				{
+					id: "712E64D52209807C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "1B1E25631DDC280B"
+					item: {
+						count: 1
+						id: "rftoolsbase:infused_diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2C9DBF96E4962AA1"
+					item: {
+						count: 1
+						id: "rftoolsbase:infused_enderpearl"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"6E029B41F515B170"
+			]
+			id: "299C9AE88819BF04"
+			rewards: [
+				{
+					id: "2262C9AD191DFCB9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "43A9642E5AD13324"
+					item: {
+						count: 1
+						id: "rftoolspower:power_core1"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"299C9AE88819BF04"
+			]
+			id: "4E3E23E99B15C1F2"
+			rewards: [
+				{
+					id: "1B50022C5D6B7201"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "1B97E2A6C2AF6F5A"
+					item: {
+						count: 1
+						id: "rftoolspower:cell1"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"4E3E23E99B15C1F2"
+			]
+			id: "56EFC2B3BCB705EE"
+			optional: true
+			rewards: [
+				{
+					id: "5FF3F519078A7597"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "497E047A7E420F51"
+					item: {
+						count: 1
+						id: "rftoolspower:cell3"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"50BFEB6A58D7089C"
+			]
+			id: "550F4856366CCD53"
+			rewards: [
+				{
+					id: "365ED350AF2A16E5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "745AB4BAA7CA6CF6"
+					item: {
+						count: 1
+						id: "rftoolspower:dimensionalcell"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "72F35406A325D24C"
+					item: {
+						count: 1
+						id: "rftoolspower:powercell_card"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"50BFEB6A58D7089C"
+			]
+			id: "69B1F7D02454864E"
+			rewards: [
+				{
+					id: "68EEBC411AD16B0C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7722A5E54813B150"
+					item: {
+						count: 1
+						id: "rftoolspower:blazing_agitator"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2AB66A1D49A178DF"
+					item: {
+						count: 1
+						id: "rftoolspower:blazing_rod"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"69B1F7D02454864E"
+			]
+			id: "6865CA61D5AF7861"
+			rewards: [
+				{
+					id: "246FE73EC07D146B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7B6BEF75A00D72F0"
+					item: {
+						count: 1
+						id: "rftoolspower:blazing_infuser"
+					}
+					type: "item"
+				}
+			]
+			x: 14.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"6865CA61D5AF7861"
+			]
+			id: "3EAE0BED8FCE804E"
+			rewards: [
+				{
+					id: "69D31610A415CEE1"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "259A2E5538BF082B"
+					item: {
+						count: 1
+						id: "rftoolspower:blazing_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"550F4856366CCD53"
+			]
+			id: "3C5A064063FB32B3"
+			rewards: [
+				{
+					id: "768C6F8B859CCC11"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3C2BA82F7A030F28"
+					item: {
+						count: 1
+						id: "rftoolspower:endergenic"
+					}
+					type: "item"
+				}
+				{
+					id: "1A97A801B4F956A6"
+					item: {
+						count: 1
+						id: "rftoolspower:pearl_injector"
+					}
+					type: "item"
+				}
+				{
+					id: "12E54FBB0D29C979"
+					item: {
+						count: 1
+						id: "rftoolspower:ender_monitor"
+					}
+					type: "item"
+				}
+			]
+			x: 14.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"4E3E23E99B15C1F2"
+			]
+			id: "250CE766DA9A0CEF"
+			optional: true
+			rewards: [
+				{
+					id: "447D5A83CEAAC6B3"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "06A2D55A3227C890"
+					item: {
+						count: 1
+						id: "rftoolspower:power_monitor"
+					}
+					type: "item"
+				}
+			]
+			x: 14.5d
+			y: 8.5d
+		}
+	]
+}

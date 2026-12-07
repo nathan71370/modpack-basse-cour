@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "chicken_roost:c_quartz"
+  },
+  {
+   "item": "minecraft:calcite"
+  },
+  {
+   "item": "minecraft:calcite"
+  },
+  {
+   "item": "minecraft:calcite"
+  },
+  {
+   "item": "minecraft:calcite"
+  },
+  {
+   "item": "minecraft:calcite"
+  },
+  {
+   "item": "minecraft:calcite"
+  },
+  {
+   "item": "minecraft:calcite"
+  },
+  {
+   "item": "minecraft:calcite"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_bc_calcite",
+  "count": 1
+ }
+}

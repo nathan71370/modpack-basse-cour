@@ -1,0 +1,79 @@
+{
+ "type": "modular_machinery_reborn:machine_recipe",
+ "machine": "bassecour:graveur",
+ "time": 200,
+ "width": 176,
+ "height": 90,
+ "priority": 3,
+ "progressData": {
+  "position": {
+   "x": 86,
+   "y": 10
+  }
+ },
+ "requirements": [
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:galette"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 8,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "tag": "bassecour:r/c_ingots_gold"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 26,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:fluid",
+   "mode": "input",
+   "fluid": {
+    "fluid": "bassecour:resine",
+    "amount": 100
+   },
+   "position": {
+    "x": 44,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "output",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "ae2:logic_processor"
+    },
+    "count": 2
+   },
+   "position": {
+    "x": 116,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:energy_per_tick",
+   "mode": "input",
+   "amount": 500,
+   "position": {
+    "x": 8,
+    "y": 66
+   }
+  }
+ ]
+}

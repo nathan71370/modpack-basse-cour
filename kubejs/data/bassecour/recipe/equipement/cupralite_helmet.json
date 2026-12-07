@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PPP",
+  "P P"
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:cupralite_plate"
+  }
+ },
+ "result": {
+  "id": "bassecour:cupralite_helmet",
+  "count": 1
+ }
+}

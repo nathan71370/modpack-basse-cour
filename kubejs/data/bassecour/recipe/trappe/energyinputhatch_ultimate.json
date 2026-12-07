@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "modular_machinery_reborn:energyinputhatch_ludicrous"
+  },
+  {
+   "item": "bassecour:stellarite_plate"
+  },
+  {
+   "item": "bassecour:stellarite_plate"
+  },
+  {
+   "item": "bassecour:stellarite_plate"
+  },
+  {
+   "item": "bassecour:stellarite_plate"
+  }
+ ],
+ "result": {
+  "id": "modular_machinery_reborn:energyinputhatch_ultimate",
+  "count": 1
+ }
+}

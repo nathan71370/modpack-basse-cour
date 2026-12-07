@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "P P",
+  "P P",
+  "PPP"
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:acier_plate"
+  }
+ },
+ "result": {
+  "id": "bassecour:acier_chestplate",
+  "count": 1
+ }
+}

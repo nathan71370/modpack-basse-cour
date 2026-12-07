@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PLP",
+  "PMP",
+  "PCP"
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:acier_plate"
+  },
+  "L": {
+   "item": "minecraft:lever"
+  },
+  "M": {
+   "item": "bassecour:module_chimique"
+  },
+  "C": {
+   "item": "minecraft:crafting_table"
+  }
+ },
+ "result": {
+  "id": "ad_astra:nasa_workbench",
+  "count": 1
+ }
+}

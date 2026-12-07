@@ -1,0 +1,6 @@
+dist/
+.boot-test/
+__pycache__/
+.pytest_cache/
+.DS_Store
+notes/

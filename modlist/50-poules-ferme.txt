@@ -1,0 +1,19 @@
+# Poules, nourriture, ferme (aucune culture à ressources)
+cf:roost-ultimate
+cf:crlib
+mr:farmers-delight
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:croptopia
+mr:cooking-for-blockheads
+mr:pams-harvestcraft-2-food-core
+mr:storage-delight
+mr:ends-delight
+mr:oceans-delight
+mr:my-nethers-delight
+mr:brewin-and-chewin
+mr:fruits-delight
+mr:aquaculture
+mr:botany-pots
+mr:botany-trees
+mr:appleskin
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:diet
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:sprinklerz

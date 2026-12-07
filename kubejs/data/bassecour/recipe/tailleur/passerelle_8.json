@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "bassecour:fibre_carbone"
+ },
+ "result": {
+  "id": "oritech:carbon_fibre_strands",
+  "count": 1
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "registryName": "bassecour:malaxeur",
+ "localizedName": "Pug Mill",
+ "color": "#FFD9B48A",
+ "structure": {
+  "machine_key": "m",
+  "pattern": [
+   [
+    "aaa",
+    "aca",
+    "aaa"
+   ],
+   [
+    "ama",
+    "cxc",
+    "aca"
+   ],
+   [
+    "aaa",
+    "aca",
+    "aaa"
+   ]
+  ],
+  "keys": {
+   "a": "bassecour:briques_refractaires",
+   "c": {
+    "not": false,
+    "ingredient": [
+     "bassecour:briques_refractaires",
+     "#modular_machinery_reborn:itembus",
+     "#modular_machinery_reborn:fluidhatch",
+     "#modular_machinery_reborn:energyhatch",
+     "#modular_machinery_reborn:parallelhatch"
+    ]
+   },
+   "x": "minecraft:clay"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "chicken_roost:c_lapis"
+  },
+  {
+   "item": "ars_nouveau:source_gem"
+  },
+  {
+   "item": "ars_nouveau:source_gem"
+  },
+  {
+   "item": "ars_nouveau:source_gem"
+  },
+  {
+   "item": "ars_nouveau:source_gem"
+  },
+  {
+   "item": "ars_nouveau:source_gem"
+  },
+  {
+   "item": "ars_nouveau:source_gem"
+  },
+  {
+   "item": "ars_nouveau:source_gem"
+  },
+  {
+   "item": "ars_nouveau:source_gem"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_bc_source",
+  "count": 1
+ }
+}

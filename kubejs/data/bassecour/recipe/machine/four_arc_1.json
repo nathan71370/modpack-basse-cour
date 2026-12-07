@@ -1,0 +1,81 @@
+{
+ "type": "modular_machinery_reborn:machine_recipe",
+ "machine": "bassecour:four_arc",
+ "time": 200,
+ "width": 176,
+ "height": 90,
+ "priority": 3,
+ "progressData": {
+  "position": {
+   "x": 86,
+   "y": 10
+  }
+ },
+ "requirements": [
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "tag": "bassecour:r/c_ingots_copper"
+    },
+    "count": 3
+   },
+   "position": {
+    "x": 8,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "tag": "bassecour:r/c_ingots_zinc"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 26,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "tag": "bassecour:r/c_ingots_nickel"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 44,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "output",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:cupralite_ingot"
+    },
+    "count": 5
+   },
+   "position": {
+    "x": 116,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:energy_per_tick",
+   "mode": "input",
+   "amount": 40,
+   "position": {
+    "x": 8,
+    "y": 66
+   }
+  }
+ ]
+}

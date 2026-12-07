@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "bassecour:polymere_plate"
+ },
+ "result": {
+  "id": "mekanism:hdpe_sheet",
+  "count": 1
+ }
+}

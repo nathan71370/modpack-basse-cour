@@ -1,0 +1,1109 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "naturesaura"
+	group: "123F4BF85F513DED"
+	icon: {
+		id: "naturesaura:nature_altar"
+	}
+	id: "2E8E1D2A9EB7EBD9"
+	order_index: 30
+	quest_links: [ ]
+	quests: [
+		{
+			id: "143549A4FC3AC1C2"
+			rewards: [
+				{
+					id: "218431CF4943EF6B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 9
+					id: "426CC431777A0957"
+					item: {
+						count: 1
+						id: "minecraft:gold_nugget"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 4L
+					id: "41B9212F2AC80F5E"
+					item: {
+						count: 1
+						id: "naturesaura:gold_fiber"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"143549A4FC3AC1C2"
+			]
+			id: "45C1A3FA5B2D532B"
+			rewards: [
+				{
+					id: "5C31FF02CEE0B4C5"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 4
+					id: "494D47ABF012EB3E"
+					item: {
+						count: 1
+						id: "naturesaura:gold_leaf"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "14E72F7DBCA729C3"
+					item: {
+						count: 1
+						id: "naturesaura:gold_leaf"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"143549A4FC3AC1C2"
+			]
+			id: "526F9FDE7F074408"
+			optional: true
+			rewards: [
+				{
+					id: "64FE24026A28E606"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1312DB5646AE704E"
+					item: {
+						count: 1
+						id: "naturesaura:aura_bloom"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"143549A4FC3AC1C2"
+			]
+			id: "3907329CE2144AFA"
+			rewards: [
+				{
+					id: "405C69F7C5AC05DC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2E260468987D95AD"
+					item: {
+						count: 1
+						id: "naturesaura:aura_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"45C1A3FA5B2D532B"
+			]
+			id: "01739B046061DDBE"
+			rewards: [
+				{
+					id: "5A463FDFE4D50358"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "125FF715257D935B"
+					item: {
+						count: 1
+						id: "naturesaura:wood_stand"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"45C1A3FA5B2D532B"
+			]
+			id: "27AD0A1432A0EC39"
+			rewards: [
+				{
+					id: "3AD0CBE23F925638"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "0BB3A799469AEEDD"
+					item: {
+						count: 1
+						id: "naturesaura:gold_powder"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"01739B046061DDBE"
+				"27AD0A1432A0EC39"
+			]
+			id: "00160DB812637F5E"
+			rewards: [
+				{
+					id: "3067A3C48F22EA1E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					count: 2L
+					id: "7BD37B59544B1686"
+					item: {
+						count: 1
+						id: "naturesaura:ancient_sapling"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"00160DB812637F5E"
+			]
+			id: "2972A5F8A003115E"
+			rewards: [
+				{
+					id: "2E3D7E4AD6624980"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "6259195BA462A2C0"
+					item: {
+						count: 1
+						id: "naturesaura:ancient_log"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "636850AE317F3B4C"
+					item: {
+						count: 1
+						id: "naturesaura:ancient_stick"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"00160DB812637F5E"
+			]
+			id: "16489ED9BAD7603A"
+			rewards: [
+				{
+					id: "11DF416DE502EA32"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7AF551B8E7FF0A20"
+					item: {
+						count: 1
+						id: "naturesaura:eye"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"00160DB812637F5E"
+				"3907329CE2144AFA"
+			]
+			id: "5927FDEC9C491BF0"
+			rewards: [
+				{
+					id: "45A1D4E10F910FCD"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "4CF862881A79D016"
+					item: {
+						count: 1
+						id: "naturesaura:token_joy"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"45C1A3FA5B2D532B"
+			]
+			id: "728547C91CA1ACFB"
+			rewards: [
+				{
+					id: "259F03EF8E92CCAA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "776A0D822E8F2952"
+					item: {
+						count: 1
+						id: "naturesaura:gold_brick"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"5927FDEC9C491BF0"
+				"728547C91CA1ACFB"
+			]
+			id: "109829D5DED567EE"
+			rewards: [
+				{
+					id: "7A7FE43F11B112D3"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "2074E97E871CEB40"
+					item: {
+						count: 1
+						id: "naturesaura:nature_altar"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"109829D5DED567EE"
+			]
+			id: "62ACDA983A27C82E"
+			rewards: [
+				{
+					id: "5DD022A13197F028"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "75552DA74ACC0FF0"
+					item: {
+						count: 1
+						id: "naturesaura:infused_iron"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 8L
+					id: "2226F396D815C2E0"
+					item: {
+						count: 1
+						id: "naturesaura:infused_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"109829D5DED567EE"
+			]
+			id: "1015E2990E147DAA"
+			rewards: [
+				{
+					id: "5DBC0340BFA3CCEE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "14B12966DCDC56B0"
+					item: {
+						count: 1
+						id: "naturesaura:infused_stone"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"109829D5DED567EE"
+			]
+			id: "3DAA691B610C7974"
+			rewards: [
+				{
+					id: "1D2E437400DC1966"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "386B7FA95798550E"
+					item: {
+						count: 1
+						id: "naturesaura:tainted_gold"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"62ACDA983A27C82E"
+				"1015E2990E147DAA"
+			]
+			id: "07A1486720A7C19B"
+			rewards: [
+				{
+					id: "3DD09720DBA3AAB2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "40837FD2A0BE1BA7"
+					item: {
+						count: 1
+						id: "naturesaura:aura_cache"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"62ACDA983A27C82E"
+				"2972A5F8A003115E"
+			]
+			id: "2790E6133240B899"
+			rewards: [
+				{
+					id: "425C72594354280F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "4C0BC552A6CE4543"
+					item: {
+						count: 1
+						id: "naturesaura:infused_iron_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2790E6133240B899"
+			]
+			id: "00AA5ADB0761D9B8"
+			optional: true
+			rewards: [
+				{
+					id: "432BABD6B7B5DDEA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5F48590DC7674020"
+					item: {
+						count: 1
+						id: "naturesaura:infused_iron_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"62ACDA983A27C82E"
+				"5927FDEC9C491BF0"
+			]
+			id: "226387EDE55CBE03"
+			rewards: [
+				{
+					id: "71222644AA0D2A7B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "73023B4E3B5A9BA0"
+					item: {
+						count: 1
+						id: "naturesaura:flower_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"226387EDE55CBE03"
+			]
+			id: "19EB198A1BA0DDEB"
+			rewards: [
+				{
+					id: "180401CF178C25E8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5E1321E03F97DB7F"
+					item: {
+						count: 1
+						id: "naturesaura:moss_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"226387EDE55CBE03"
+				"7FA0D8574D9F3B30"
+			]
+			id: "567D5C48DD577756"
+			rewards: [
+				{
+					id: "0B0743CE914FF05A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7159F3110C1F0FA7"
+					item: {
+						count: 1
+						id: "naturesaura:oak_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"226387EDE55CBE03"
+				"7FA0D8574D9F3B30"
+			]
+			id: "1E491420F6180232"
+			optional: true
+			rewards: [
+				{
+					id: "0A3E5E30DFF74FAB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5494FA7A94A7A0C1"
+					item: {
+						count: 1
+						id: "naturesaura:animal_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"5927FDEC9C491BF0"
+			]
+			id: "7FA0D8574D9F3B30"
+			rewards: [
+				{
+					id: "057C8B9BEBA1E1FC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "6903569575F9A734"
+					item: {
+						count: 1
+						id: "naturesaura:token_fear"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "29EBDCBE26A8C0BB"
+					item: {
+						count: 1
+						id: "naturesaura:token_sorrow"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "72B1F8F039A5DD86"
+					item: {
+						count: 1
+						id: "naturesaura:token_anger"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7FA0D8574D9F3B30"
+				"1015E2990E147DAA"
+			]
+			id: "5A0951607C34247D"
+			rewards: [
+				{
+					id: "308835850A608911"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5EA9F237B5AF3C3E"
+					item: {
+						count: 1
+						id: "naturesaura:crushing_catalyst"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"62ACDA983A27C82E"
+				"3DAA691B610C7974"
+			]
+			id: "6B6DF3D638F8FECB"
+			rewards: [
+				{
+					id: "65062F0C3EA0AAB4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 3L
+					id: "0CB3C30AC485C58D"
+					item: {
+						count: 1
+						id: "naturesaura:calling_spirit"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"7FA0D8574D9F3B30"
+				"62ACDA983A27C82E"
+			]
+			id: "6F3F20AF2BC3CEBF"
+			rewards: [
+				{
+					id: "6EF5151E934A1CFD"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "51B6BA94DF8E242C"
+					item: {
+						count: 1
+						id: "naturesaura:offering_table"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6F3F20AF2BC3CEBF"
+				"6B6DF3D638F8FECB"
+			]
+			id: "5CACEBD02DCA6917"
+			rewards: [
+				{
+					id: "7E26CDE03588349F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "29BEFEEAF5D83CEB"
+					item: {
+						count: 1
+						id: "naturesaura:sky_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6F3F20AF2BC3CEBF"
+				"6B6DF3D638F8FECB"
+			]
+			id: "34985B1E0A3D7916"
+			rewards: [
+				{
+					id: "12E1D55ED83EDFB8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2D6498EF8B443271"
+					item: {
+						count: 1
+						id: "naturesaura:token_euphoria"
+					}
+					type: "item"
+				}
+				{
+					id: "28DCBD8B4DB71C7F"
+					item: {
+						count: 1
+						id: "naturesaura:token_terror"
+					}
+					type: "item"
+				}
+				{
+					id: "45A8EA6795D5080C"
+					item: {
+						count: 1
+						id: "naturesaura:token_rage"
+					}
+					type: "item"
+				}
+				{
+					id: "439E7D5C52E1B86F"
+					item: {
+						count: 1
+						id: "naturesaura:token_grief"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"5CACEBD02DCA6917"
+			]
+			id: "3750A0943C7AC8B7"
+			rewards: [
+				{
+					id: "454AB6F856055A9F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "4F021A4B0D05831B"
+					item: {
+						count: 1
+						id: "naturesaura:sky_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"3750A0943C7AC8B7"
+			]
+			id: "3299BA37692AD033"
+			optional: true
+			rewards: [
+				{
+					id: "6C0FED4CAC8A0F74"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "55A0CF12947536AD"
+					item: {
+						count: 1
+						id: "naturesaura:sky_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"5CACEBD02DCA6917"
+			]
+			id: "64C3B690AE1ADF1A"
+			rewards: [
+				{
+					id: "7B4F0F8A312D3AA3"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 24L
+					id: "6DCEA4DE0AEB5353"
+					item: {
+						count: 1
+						id: "naturesaura:effect_powder"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5CACEBD02DCA6917"
+				"34985B1E0A3D7916"
+			]
+			id: "2792A0392848A46F"
+			rewards: [
+				{
+					id: "0C9F02B6F8807072"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "27C2EEA0AAB9A0B1"
+					item: {
+						count: 1
+						id: "naturesaura:animal_spawner"
+					}
+					type: "item"
+				}
+				{
+					id: "7D8CFEE71E3AF306"
+					item: {
+						count: 1
+						id: "naturesaura:birth_spirit"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"34985B1E0A3D7916"
+			]
+			id: "252FF1050F1EAB27"
+			rewards: [
+				{
+					id: "1FA1B3B79F8ABC82"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "52DAE9ABFE652023"
+					item: {
+						count: 1
+						id: "naturesaura:generator_limit_remover"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"252FF1050F1EAB27"
+			]
+			icon: {
+				id: "naturesaura:effect_powder"
+			}
+			id: "78813AA33DDF889D"
+			rewards: [
+				{
+					id: "637DDDA2B7FFD572"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "201F7F25EB68D50C"
+					type: "checkmark"
+				}
+			]
+			x: 22.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"5CACEBD02DCA6917"
+				"3DAA691B610C7974"
+			]
+			id: "7411E543021D6F51"
+			rewards: [
+				{
+					id: "61D24F0C290301CE"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 3L
+					id: "3D25E90D2463D2B7"
+					item: {
+						count: 1
+						id: "naturesaura:depth_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7411E543021D6F51"
+			]
+			id: "5FE295E7F48AE3A9"
+			rewards: [
+				{
+					id: "4AF0DB17A40D10E1"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6B754674415F35D6"
+					item: {
+						count: 1
+						id: "naturesaura:depth_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			x: 22.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"16489ED9BAD7603A"
+				"5CACEBD02DCA6917"
+			]
+			id: "5AC6D7AF30D1D0D4"
+			optional: true
+			rewards: [
+				{
+					id: "5AEDA89BCAB1ADB4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "27CAD547EBB5BF84"
+					item: {
+						count: 1
+						id: "naturesaura:end_flower"
+					}
+					type: "item"
+				}
+				{
+					id: "1EC31EFFA8AE4D93"
+					item: {
+						count: 1
+						id: "naturesaura:eye_improved"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"34985B1E0A3D7916"
+				"3DAA691B610C7974"
+			]
+			id: "0699491422E8B6EF"
+			optional: true
+			rewards: [
+				{
+					id: "55A4B50B996F9A37"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "11B369E08DA0847C"
+					item: {
+						count: 1
+						id: "naturesaura:dimension_rail_nether"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 4.5d
+		}
+	]
+}

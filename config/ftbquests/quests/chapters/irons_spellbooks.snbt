@@ -1,0 +1,1132 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "irons_spellbooks"
+	group: "123F4BF85F513DED"
+	icon: {
+		id: "irons_spellbooks:gold_spell_book"
+	}
+	id: "6B4EC489A705B969"
+	order_index: 24
+	quest_links: [ ]
+	quests: [
+		{
+			id: "77E949B8300DDA92"
+			rewards: [
+				{
+					id: "708CF1E77F383CFE"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 8
+					id: "41D42F4759DEC536"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3BA40D598CD07919"
+					item: {
+						count: 1
+						id: "irons_spellbooks:scroll"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"77E949B8300DDA92"
+			]
+			id: "38CBCFE0CA2886FB"
+			rewards: [
+				{
+					id: "5EFD0C524C6D0BF1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "5E04C83B71586DDB"
+					item: {
+						count: 1
+						id: "irons_spellbooks:inscription_table"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"38CBCFE0CA2886FB"
+			]
+			id: "75EAC1DC8C6DE27F"
+			rewards: [
+				{
+					id: "470C403895726659"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "46CA4640A5553270"
+					item: {
+						count: 1
+						id: "irons_spellbooks:copper_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"75EAC1DC8C6DE27F"
+			]
+			id: "08C6905125CEFFE3"
+			rewards: [
+				{
+					id: "5BBEB5B2FEC72026"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "082473AC110015DE"
+					item: {
+						count: 1
+						id: "irons_spellbooks:iron_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"08C6905125CEFFE3"
+			]
+			id: "578AADCCF51962AB"
+			rewards: [
+				{
+					id: "5AE7114611BE934D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "141C8D6ACC853300"
+					item: {
+						count: 1
+						id: "irons_spellbooks:scroll_forge"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"578AADCCF51962AB"
+				"690FF17162C664AC"
+				"6E0AE1EB49A3AEC7"
+			]
+			icon: {
+				id: "irons_spellbooks:scroll"
+			}
+			id: "0FD00352801C9746"
+			rewards: [
+				{
+					id: "5CEF398BD8C5C9CF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2AD5943386EEB844"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0FD00352801C9746"
+				"111A70B7D1DA39DF"
+			]
+			id: "28C627622F706618"
+			rewards: [
+				{
+					id: "216C17ADF1FA0D19"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "19546E6610985D97"
+					item: {
+						count: 1
+						id: "irons_spellbooks:alchemist_cauldron"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"28C627622F706618"
+			]
+			id: "179E53F14AAD4F7D"
+			rewards: [
+				{
+					id: "6A461F90D9D5B5D8"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "414D2611A0734925"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_anvil"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"179E53F14AAD4F7D"
+				"37037CB781240A98"
+			]
+			id: "16F22F7759FCF77E"
+			rewards: [
+				{
+					id: "5EA2D277535113F8"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6F39ED180D5161D2"
+					item: {
+						count: 1
+						id: "irons_spellbooks:netherite_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"16F22F7759FCF77E"
+			]
+			id: "62E711B52D6565EB"
+			rewards: [
+				{
+					id: "611C09234660600F"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "40595542C4544256"
+					item: {
+						count: 1
+						id: "irons_spellbooks:dragonskin_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"62E711B52D6565EB"
+			]
+			id: "7170E16A4DF69148"
+			rewards: [
+				{
+					id: "03C9DD045257BEDF"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "70666A81E0BC8DC2"
+					item: {
+						count: 1
+						id: "irons_spellbooks:eldritch_manuscript"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"77E949B8300DDA92"
+			]
+			id: "5D60D096E99EB7DB"
+			rewards: [
+				{
+					id: "4397736BE4BBE3F6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "2B185FB26E97C4F8"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5D60D096E99EB7DB"
+			]
+			id: "515D1F6362AC7ECD"
+			rewards: [
+				{
+					id: "02928850BE5A1D3A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "50F80888E6423490"
+					item: {
+						count: 1
+						id: "irons_spellbooks:wandering_magician_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5D60D096E99EB7DB"
+			]
+			id: "09D6BA2BC34AF1EF"
+			optional: true
+			rewards: [
+				{
+					id: "604CF52ED3F1354E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1A91462A00ECEEE2"
+					item: {
+						count: 1
+						id: "irons_spellbooks:graybeard_staff"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5D60D096E99EB7DB"
+			]
+			id: "45925A613E7CA116"
+			rewards: [
+				{
+					id: "2C2969B759D2ED6D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "106B04C91AD8F67C"
+					item: {
+						count: 1
+						id: "irons_spellbooks:magic_cloth"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"08C6905125CEFFE3"
+				"45925A613E7CA116"
+			]
+			id: "706B2BDAAA0B3256"
+			rewards: [
+				{
+					id: "0553F5A0C5FF4427"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5F756018ACBEAC7E"
+					item: {
+						count: 1
+						id: "irons_spellbooks:gold_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"706B2BDAAA0B3256"
+			]
+			id: "37037CB781240A98"
+			rewards: [
+				{
+					id: "50E0D3CD2773D05B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "15BCA69510CDE556"
+					item: {
+						count: 1
+						id: "irons_spellbooks:diamond_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"37037CB781240A98"
+			]
+			id: "3F5C87328E829909"
+			optional: true
+			rewards: [
+				{
+					id: "3CC799C102448BDA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "770EE0477ECE58BC"
+					item: {
+						count: 1
+						id: "irons_spellbooks:lesser_spell_slot_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"45925A613E7CA116"
+			]
+			id: "25653B48D4D4FE98"
+			rewards: [
+				{
+					id: "78F38150D65DFEF6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "67783915D87DDB4D"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"25653B48D4D4FE98"
+			]
+			id: "056154B255888603"
+			optional: true
+			rewards: [
+				{
+					id: "1E0404643DE804CF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2FB98478AE7126E9"
+					item: {
+						count: 1
+						id: "irons_spellbooks:mana_ring"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"25653B48D4D4FE98"
+			]
+			id: "626EE425DF7EAA09"
+			rewards: [
+				{
+					id: "089EB879670F1C13"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "288ADBA67C9220A1"
+					item: {
+						count: 1
+						id: "irons_spellbooks:mithril_scrap"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"5CB540F4DDA9452B"
+			]
+			id: "4C2FEAF222817D88"
+			rewards: [
+				{
+					id: "0458F46F2189BBAE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "3BA3DC15F115F72C"
+					item: {
+						count: 1
+						id: "irons_spellbooks:blank_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"4C2FEAF222817D88"
+				"45925A613E7CA116"
+			]
+			icon: {
+				id: "irons_spellbooks:pyromancer_chestplate"
+			}
+			id: "141B6C75DE63A5AD"
+			rewards: [
+				{
+					id: "626F2C8FB0AE880D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "6B79A8826B946EED"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"4C2FEAF222817D88"
+			]
+			id: "7573D3321647866C"
+			rewards: [
+				{
+					id: "78909F3E7ACD8FB6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "559D094E2A7CD90E"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"179E53F14AAD4F7D"
+				"626EE425DF7EAA09"
+			]
+			id: "77601FA058E31B5F"
+			rewards: [
+				{
+					id: "41EF5193AD958D90"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "4CF710EF331DC5CB"
+					item: {
+						count: 1
+						id: "irons_spellbooks:upgrade_orb"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"77601FA058E31B5F"
+				"7573D3321647866C"
+			]
+			id: "1E1216A30276AD0E"
+			rewards: [
+				{
+					id: "2302786F0317280D"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "6B69291FC4F612C7"
+					item: {
+						count: 1
+						id: "irons_spellbooks:mana_upgrade_orb"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"77601FA058E31B5F"
+			]
+			id: "5FABC5642B39A57F"
+			optional: true
+			rewards: [
+				{
+					id: "46717F9D059E69C7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "43F7A965D0D3FBF4"
+					item: {
+						count: 1
+						id: "irons_spellbooks:netherite_mage_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"578AADCCF51962AB"
+			]
+			id: "690FF17162C664AC"
+			rewards: [
+				{
+					id: "0E5041661658B47F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "28C77502EDF500F4"
+					item: {
+						count: 1
+						id: "irons_spellbooks:common_ink"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"578AADCCF51962AB"
+			]
+			id: "6E0AE1EB49A3AEC7"
+			rewards: [
+				{
+					id: "4151C3628B39C310"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "6069D7721B3A940F"
+					item: {
+						count: 1
+						id: "irons_spellbooks:frozen_bone"
+					}
+					type: "item"
+				}
+				{
+					id: "26B39B6A56A3C309"
+					item: {
+						count: 1
+						id: "irons_spellbooks:lightning_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "172EE76C4B336F4B"
+					item: {
+						count: 1
+						id: "irons_spellbooks:divine_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "21848410C20B8CC4"
+					item: {
+						count: 1
+						id: "irons_spellbooks:blood_vial"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"0FD00352801C9746"
+			]
+			id: "111A70B7D1DA39DF"
+			rewards: [
+				{
+					id: "6628798C1475580B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					entity: "irons_spellbooks:citadel_keeper"
+					id: "7D2C01D081B3EDD5"
+					type: "kill"
+					value: 1L
+				}
+				{
+					count: 4L
+					id: "586051E15276B96F"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cinder_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"28C627622F706618"
+			]
+			id: "5350F4671E120B90"
+			rewards: [
+				{
+					id: "5DB86FEEB98B20A7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7EF9950A148E203D"
+					item: {
+						count: 1
+						id: "irons_spellbooks:uncommon_ink"
+					}
+					type: "item"
+				}
+				{
+					id: "799D2DE73B51A35E"
+					item: {
+						count: 1
+						id: "irons_spellbooks:rare_ink"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5350F4671E120B90"
+			]
+			id: "12A96B65FF3D2F88"
+			rewards: [
+				{
+					id: "466D789407756680"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "58AAACEB911FC7E5"
+					item: {
+						count: 1
+						id: "irons_spellbooks:epic_ink"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"12A96B65FF3D2F88"
+			]
+			id: "708A42DC2C872855"
+			rewards: [
+				{
+					id: "4FB9A66B9C717908"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "32D6F4BD7E18B706"
+					item: {
+						count: 1
+						id: "irons_spellbooks:legendary_ink"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"28C627622F706618"
+			]
+			id: "484995F62C2D2A1C"
+			optional: true
+			rewards: [
+				{
+					id: "725FCDE133047F83"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "4A040AD12E6B017E"
+					item: {
+						count: 1
+						id: "irons_spellbooks:oakskin_elixir"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"75EAC1DC8C6DE27F"
+			]
+			id: "5CB540F4DDA9452B"
+			rewards: [
+				{
+					id: "0D656D5EE2D5C484"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					entity: "irons_spellbooks:pyromancer"
+					id: "4D5E2F3209D915C6"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"5CB540F4DDA9452B"
+			]
+			id: "5D8F821134E056FE"
+			optional: true
+			rewards: [
+				{
+					id: "56268FE6F48498D5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					entity: "irons_spellbooks:archevoker"
+					id: "150245AA0C9E2478"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"5CB540F4DDA9452B"
+				"45925A613E7CA116"
+			]
+			id: "53B9BF6B1CC5BCA7"
+			rewards: [
+				{
+					id: "63DAED5B28C3B549"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "2904268017A2FE10"
+					item: {
+						count: 1
+						id: "irons_spellbooks:furled_map_ice_spider_den"
+					}
+					type: "item"
+				}
+				{
+					entity: "irons_spellbooks:ice_spider"
+					id: "4E268A6A1BEA97AB"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"5CB540F4DDA9452B"
+			]
+			id: "3A6A4BDFE4806681"
+			rewards: [
+				{
+					id: "5E3A6877B1BB4E46"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "433D418E2105DC36"
+					item: {
+						count: 1
+						id: "irons_spellbooks:wayward_compass"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"3A6A4BDFE4806681"
+			]
+			id: "105D8B3B548C5B24"
+			rewards: [
+				{
+					id: "25E49583175893A9"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "irons_spellbooks:dead_king"
+					id: "573D8D8A89B3A926"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 12.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"105D8B3B548C5B24"
+			]
+			id: "29273B6E047988C0"
+			optional: true
+			rewards: [
+				{
+					id: "7664744D23C8B567"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7A8A0432B0C1ED8D"
+					item: {
+						count: 1
+						id: "irons_spellbooks:dead_king_phylactery"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"111A70B7D1DA39DF"
+				"5350F4671E120B90"
+			]
+			id: "420AA40310CBAF4C"
+			rewards: [
+				{
+					id: "456637ACD1258A07"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5C6D1221354CDD33"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cinderous_soulcaller"
+					}
+					type: "item"
+				}
+				{
+					entity: "irons_spellbooks:fire_boss"
+					id: "29391CD917002C35"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 16.0d
+			y: 6.0d
+		}
+	]
+}

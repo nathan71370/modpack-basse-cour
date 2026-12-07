@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "chicken_roost:c_lapis"
+  },
+  {
+   "item": "irons_spellbooks:arcane_essence"
+  },
+  {
+   "item": "irons_spellbooks:arcane_essence"
+  },
+  {
+   "item": "irons_spellbooks:arcane_essence"
+  },
+  {
+   "item": "irons_spellbooks:arcane_essence"
+  },
+  {
+   "item": "irons_spellbooks:arcane_essence"
+  },
+  {
+   "item": "irons_spellbooks:arcane_essence"
+  },
+  {
+   "item": "irons_spellbooks:arcane_essence"
+  },
+  {
+   "item": "irons_spellbooks:arcane_essence"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_bc_arcane",
+  "count": 1
+ }
+}

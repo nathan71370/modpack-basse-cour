@@ -1,0 +1,45 @@
+{
+ "registryName": "bassecour:cuve_electrolyse",
+ "localizedName": "Electrolysis Cell",
+ "color": "#FF9AA6B4",
+ "structure": {
+  "machine_key": "m",
+  "pattern": [
+   [
+    "aaaaa",
+    "accca",
+    "accca",
+    "accca",
+    "aaaaa"
+   ],
+   [
+    "acmca",
+    "cxxxc",
+    "cxxxc",
+    "cxxxc",
+    "accca"
+   ],
+   [
+    "aaaaa",
+    "accca",
+    "accca",
+    "accca",
+    "aaaaa"
+   ]
+  ],
+  "keys": {
+   "a": "bassecour:carter_acier",
+   "c": {
+    "not": false,
+    "ingredient": [
+     "bassecour:carter_acier",
+     "#modular_machinery_reborn:itembus",
+     "#modular_machinery_reborn:fluidhatch",
+     "#modular_machinery_reborn:energyhatch",
+     "#modular_machinery_reborn:parallelhatch"
+    ]
+   },
+   "x": "minecraft:copper_block"
+  }
+ }
+}

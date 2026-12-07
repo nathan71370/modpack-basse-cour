@@ -1,0 +1,60 @@
+# Technique : filière maison (outils), lignes secondaires, énergie, logistique
+mr:kubejs
+mr:modular-machinery-reborn
+mr:create
+mr:createaddition
+mr:create-enchantment-industry
+mr:create-new-age
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:sliceanddice
+mr:create-mechanical-extruder
+mr:copycats
+mr:mekanism
+mr:mekanism-generators
+mr:mekanism-tools
+mr:ae2
+mr:ae2wtlib
+mr:extended-ae
+mr:applied-mekanistics
+mr:modern-industrialization
+mr:oritech
+mr:immersiveengineering
+mr:pneumaticcraft-repressurized
+mr:powah
+mr:pipez
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:laserio
+mr:modular-routers
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:just-dire-things
+mr:actually-additions
+mr:integrated-dynamics
+mr:integrated-tunnels
+mr:integrated-terminals
+mr:integrated-crafting
+mr:enderio
+mr:xnet
+mr:rftools-base
+mr:rftools-power
+# mauvais slug Modrinth (2026-12-07) : mr:flux-networks
+mr:functional-storage
+# retiré 2026-12-07 (doublon d'AE2) : mr:refined-storage
+mr:industrial-foregoing
+# mauvais slug Modrinth (2026-12-07) : mr:building-gadgets
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:mining-gadgets
+mr:entangled
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:elevatorid
+mr:torchmaster
+mr:trash-cans
+mr:solar-flux-reborn
+# mauvais slug Modrinth (2026-12-07) : mr:mob-grinding-utils
+mr:easy-villagers
+mr:almost-unified
+# mauvais slug Modrinth (2026-12-07) : mr:ponder
+mr:lootjs
+mr:kubejs-create
+mr:kubejs-mekanism
+cf:laserio
+cf:just-dire-things
+# introuvable (2026-12-07) : cf:elevatorid
+cf:mining-gadgets
+cf:flux-networks
+cf:building-gadgets
+cf:mob-grinding-utils

@@ -1,0 +1,59 @@
+{
+ "type": "modular_machinery_reborn:machine_recipe",
+ "machine": "bassecour:concasseur",
+ "time": 80,
+ "width": 176,
+ "height": 90,
+ "priority": 1,
+ "progressData": {
+  "position": {
+   "x": 86,
+   "y": 10
+  }
+ },
+ "requirements": [
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "tag": "bassecour:r/c_raw_materials_iron"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 8,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "output",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:fer_concasse"
+    },
+    "count": 2
+   },
+   "position": {
+    "x": 116,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "output",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "minecraft:gravel"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 134,
+    "y": 8
+   },
+   "chance": 0.2
+  }
+ ]
+}

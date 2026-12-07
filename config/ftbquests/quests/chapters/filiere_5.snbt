@@ -1,0 +1,1087 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "filiere_5"
+	group: "22A4EC595D81C085"
+	icon: {
+		id: "bassecour:processeur"
+	}
+	id: "433404E029B783B8"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"658712E32183B589"
+			]
+			icon: {
+				id: "bassecour:processeur"
+			}
+			id: "197EA8A58C4CDB59"
+			rewards: [
+				{
+					id: "073ED6E52AFFEB86"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "04240D8D9CE42912"
+					type: "checkmark"
+				}
+			]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"197EA8A58C4CDB59"
+			]
+			id: "18045B1042B3949F"
+			rewards: [
+				{
+					id: "79F86FD3ADDE51FA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					count: 16L
+					id: "1105E5DC6C64B054"
+					item: {
+						count: 1
+						id: "bassecour:carter_polymere"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"18045B1042B3949F"
+			]
+			id: "14E18AB534DA4E3B"
+			optional: true
+			rewards: [
+				{
+					id: "2C63934BA4CC78A0"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 128L
+					id: "29DF52DF391B658E"
+					item: {
+						count: 1
+						id: "bassecour:carter_polymere"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"18045B1042B3949F"
+			]
+			icon: {
+				id: "modular_machinery_reborn:inputbus_huge"
+			}
+			id: "277A3F2863E1314D"
+			rewards: [
+				{
+					id: "2F3B024C8B46696B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1CE9C38D70B0F421"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:inputbus_huge"
+					}
+					type: "item"
+				}
+				{
+					id: "2640E29FEFB79714"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:outputbus_huge"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"277A3F2863E1314D"
+			]
+			icon: {
+				id: "modular_machinery_reborn:fluidinputhatch_huge"
+			}
+			id: "7F9584B974EB8D1E"
+			rewards: [
+				{
+					id: "5A61273D1CAD66AC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "0DDC832117EA4035"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:fluidinputhatch_huge"
+					}
+					type: "item"
+				}
+				{
+					id: "32FC1D3192EE9180"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:fluidoutputhatch_huge"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"277A3F2863E1314D"
+			]
+			icon: {
+				id: "modular_machinery_reborn:energyinputhatch_huge"
+			}
+			id: "06DD4774E713C592"
+			rewards: [
+				{
+					id: "54F5E2740BA15BB7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1D225472B4C33CB2"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:energyinputhatch_huge"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"277A3F2863E1314D"
+			]
+			id: "1FCBB5FB865EBFF1"
+			optional: true
+			rewards: [
+				{
+					id: "06117ED83E086719"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "2DDB828395F5A13E"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:parallel_hatch_max"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"197EA8A58C4CDB59"
+			]
+			icon: {
+				id: "minecraft:white_concrete"
+			}
+			id: "289D5844B7E99E70"
+			rewards: [
+				{
+					id: "2DBAC6FEE8F90B9E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "72DED0E9FA044569"
+					type: "checkmark"
+				}
+			]
+			x: -7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"18045B1042B3949F"
+			]
+			icon: {
+				id: "bassecour:carter_polymere"
+			}
+			id: "1B3B0B1193CFEA4C"
+			rewards: [
+				{
+					id: "2E768CF1B0A1D760"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 33L
+					id: "676C84FFBDE26C3C"
+					item: {
+						count: 1
+						id: "bassecour:carter_polymere"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2235D04E66F2044D"
+					item: {
+						count: 1
+						id: "minecraft:quartz_block"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"1B3B0B1193CFEA4C"
+			]
+			icon: {
+				id: "minecraft:quartz_block"
+			}
+			id: "6F66A9F4A3D30C1A"
+			rewards: [
+				{
+					id: "63D48CC006BF6E45"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2143B96F0990013B"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:purificateur"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6F66A9F4A3D30C1A"
+			]
+			id: "7FD89ACF86C43B58"
+			rewards: [
+				{
+					id: "09DD99B918306EBA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "71A49F341FF8833C"
+					item: {
+						count: 1
+						id: "bassecour:silicium_pur"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"6F66A9F4A3D30C1A"
+			]
+			id: "4D15D36518C27431"
+			optional: true
+			rewards: [
+				{
+					id: "43FD8EBAEE38BE82"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "4D52181C5A5D97D2"
+					item: {
+						count: 1
+						id: "minecraft:quartz"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"6F66A9F4A3D30C1A"
+			]
+			icon: {
+				id: "bassecour:carter_polymere"
+			}
+			id: "0200F21F2C18E0F7"
+			rewards: [
+				{
+					id: "083AFA15EF753D1A"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 57L
+					id: "581EEEADBCBF6BD5"
+					item: {
+						count: 1
+						id: "bassecour:carter_polymere"
+					}
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "2DCCB53C56895FDF"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"0200F21F2C18E0F7"
+			]
+			icon: {
+				id: "minecraft:glass"
+			}
+			id: "69C1F2FF8681BD2B"
+			rewards: [
+				{
+					id: "13BB89FA536BFB8A"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6463727B9CB3CC8D"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:tireuse_cristal"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"69C1F2FF8681BD2B"
+			]
+			id: "69EB6E218D8AFE53"
+			rewards: [
+				{
+					id: "531232F615029DD5"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "16CD0ADF713A03D0"
+					item: {
+						count: 1
+						id: "bassecour:lingot_monocristal"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"69C1F2FF8681BD2B"
+			]
+			icon: {
+				id: "bassecour:carter_polymere"
+			}
+			id: "45D89AF2CB5B60DD"
+			rewards: [
+				{
+					id: "64BBDE13D6734581"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 41L
+					id: "1056EC5B193677FE"
+					item: {
+						count: 1
+						id: "bassecour:carter_polymere"
+					}
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "068C207A24AD855B"
+					item: {
+						count: 1
+						id: "minecraft:chain"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"45D89AF2CB5B60DD"
+			]
+			icon: {
+				id: "minecraft:chain"
+			}
+			id: "0283FA637A1677AB"
+			rewards: [
+				{
+					id: "2933DC325865E745"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1033AE7955B19AE8"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:scie_diamant"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0283FA637A1677AB"
+			]
+			id: "1AE8E6CBE74296B2"
+			rewards: [
+				{
+					id: "32BD6E3A637061B9"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "68E85AF15227B7A4"
+					item: {
+						count: 1
+						id: "bassecour:galette"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"0283FA637A1677AB"
+			]
+			icon: {
+				id: "bassecour:carter_polymere"
+			}
+			id: "3A7ED05681D722F1"
+			rewards: [
+				{
+					id: "0F535B7EAD48DAF6"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 41L
+					id: "68B02DD3D2773029"
+					item: {
+						count: 1
+						id: "bassecour:carter_polymere"
+					}
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "055F9FCC0D2813A9"
+					item: {
+						count: 1
+						id: "minecraft:sea_lantern"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3A7ED05681D722F1"
+			]
+			icon: {
+				id: "minecraft:sea_lantern"
+			}
+			id: "6D08FE579A2DCF69"
+			rewards: [
+				{
+					id: "461B5E4D12D9E747"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5F3C2434CB9747C1"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:graveur"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6D08FE579A2DCF69"
+			]
+			id: "31FFAB0BB61E4DB5"
+			rewards: [
+				{
+					id: "2AA6C9FF5163A989"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "40CB0A23AC3161AF"
+					item: {
+						count: 1
+						id: "bassecour:puce"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"6D08FE579A2DCF69"
+			]
+			id: "124498ECC9EEA187"
+			optional: true
+			rewards: [
+				{
+					id: "416DE3849502068D"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "1637078857D3006A"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"6D08FE579A2DCF69"
+			]
+			icon: {
+				id: "bassecour:carter_polymere"
+			}
+			id: "18BA504D8062CBA4"
+			rewards: [
+				{
+					id: "39F290E3E36E16DE"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 65L
+					id: "414C68ABAD4C5F7D"
+					item: {
+						count: 1
+						id: "bassecour:carter_polymere"
+					}
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "1CCBF106B8BCAD44"
+					item: {
+						count: 1
+						id: "minecraft:observer"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"18BA504D8062CBA4"
+			]
+			icon: {
+				id: "minecraft:observer"
+			}
+			id: "78315E351366A224"
+			rewards: [
+				{
+					id: "40F32914B7F4110F"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2BA21FB899D48D08"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:assembleuse"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"78315E351366A224"
+			]
+			id: "6D207AE64A4A13EC"
+			rewards: [
+				{
+					id: "717981B3267AAE62"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "4C556D6A74153EA9"
+					item: {
+						count: 1
+						id: "bassecour:processeur"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"78315E351366A224"
+			]
+			id: "6AE4F0ADD910577C"
+			optional: true
+			rewards: [
+				{
+					id: "46430EE2CE5B20EF"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "4E76E9B97DD03F10"
+					item: {
+						count: 1
+						id: "mekanism:basic_control_circuit"
+					}
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"78315E351366A224"
+			]
+			icon: {
+				id: "bassecour:carter_polymere"
+			}
+			id: "0EA5B26DC58B77A4"
+			rewards: [
+				{
+					id: "443E8F2CDA00FF33"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 169L
+					id: "538770F4FF1A109F"
+					item: {
+						count: 1
+						id: "bassecour:carter_polymere"
+					}
+					type: "item"
+				}
+				{
+					count: 75L
+					id: "4336072C0B28D150"
+					item: {
+						count: 1
+						id: "minecraft:sea_lantern"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"197EA8A58C4CDB59"
+			]
+			icon: {
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			id: "0DE0BC04C9F7A932"
+			rewards: [
+				{
+					id: "6BE93272AF57F556"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "63AAC6A1D86349C1"
+					type: "checkmark"
+				}
+			]
+			x: 20.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"0DE0BC04C9F7A932"
+			]
+			id: "6BC4B65F5CD421D6"
+			rewards: [
+				{
+					id: "390D23EBDC9C247F"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "minecraft:warden"
+					id: "79EEE62C7566FB65"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 20.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"6BC4B65F5CD421D6"
+			]
+			id: "0442EF03ADC4AE56"
+			rewards: [
+				{
+					id: "1FE1A6EE5BEC8AF4"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0D0054BCD9F76BD9"
+					item: {
+						count: 1
+						id: "deeperdarker:heart_of_the_deep"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"0EA5B26DC58B77A4"
+				"0442EF03ADC4AE56"
+			]
+			icon: {
+				id: "minecraft:sea_lantern"
+			}
+			id: "1FE06F62138BE149"
+			rewards: [
+				{
+					id: "493E3A5CE2C1F105"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "0F697E5AA88E3FA4"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:fonderie_puces"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1FE06F62138BE149"
+			]
+			id: "1A597E992B121C81"
+			rewards: [
+				{
+					id: "4ECD2C036DB9B8BD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "56F28CD0D4BC4221"
+					item: {
+						count: 1
+						id: "bassecour:module_logique"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"1FE06F62138BE149"
+			]
+			icon: {
+				id: "bassecour:module_logique"
+			}
+			id: "465AB5CCE0E1CE11"
+			rewards: [
+				{
+					id: "4D5AF72D291428B9"
+					type: "xp"
+					xp: 500
+				}
+				{
+					count: 1
+					id: "0728373695A5F24A"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					count: 4L
+					id: "02484E5CF526C047"
+					item: {
+						count: 1
+						id: "bassecour:module_logique"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6B1D71BF98AA2C24"
+					item: {
+						count: 1
+						id: "bassecour:processeur"
+					}
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7FD89ACF86C43B58"
+			]
+			id: "4C93245A9A7B773D"
+			optional: true
+			rewards: [
+				{
+					id: "4F4645ED9B0AFF4D"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "1480DFDC9F530A75"
+					item: {
+						count: 1
+						id: "ae2:silicon"
+					}
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7FD89ACF86C43B58"
+			]
+			id: "444D8055203F2A60"
+			optional: true
+			rewards: [
+				{
+					id: "46497CAFCA9653D4"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "57137ECD7A7F37EC"
+					item: {
+						count: 1
+						id: "chicken_roost:c_bc_silicium"
+					}
+					type: "item"
+				}
+			]
+			x: 26.0d
+			y: 2.5d
+		}
+	]
+}

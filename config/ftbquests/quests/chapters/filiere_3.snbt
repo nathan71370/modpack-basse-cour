@@ -1,0 +1,1218 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "filiere_3"
+	group: "22A4EC595D81C085"
+	icon: {
+		id: "bassecour:bobine"
+	}
+	id: "5FB53890CDB03577"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"48DC9EA2BF9F1F4F"
+			]
+			icon: {
+				id: "bassecour:bobine"
+			}
+			id: "1A2BD6CB121F41CA"
+			rewards: [
+				{
+					id: "2C0539CFBE97EACB"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4FACB9473FB29E4E"
+					type: "checkmark"
+				}
+			]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1A2BD6CB121F41CA"
+			]
+			id: "358D5C325241CF91"
+			rewards: [
+				{
+					id: "622AABC653DF9CF6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					count: 16L
+					id: "4BB2BE9CB4AAFDD9"
+					item: {
+						count: 1
+						id: "bassecour:carter_acier"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"358D5C325241CF91"
+			]
+			id: "73EF9BFDBA55B471"
+			optional: true
+			rewards: [
+				{
+					id: "50063836347D0168"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 128L
+					id: "3B1A3270E7C55174"
+					item: {
+						count: 1
+						id: "bassecour:carter_acier"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"358D5C325241CF91"
+			]
+			icon: {
+				id: "modular_machinery_reborn:inputbus_reinforced"
+			}
+			id: "2CBA997C55B8161A"
+			rewards: [
+				{
+					id: "6E59B1850DED5271"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2712229AD60E0AE5"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:inputbus_reinforced"
+					}
+					type: "item"
+				}
+				{
+					id: "48D961542F842647"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:outputbus_reinforced"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"2CBA997C55B8161A"
+			]
+			icon: {
+				id: "modular_machinery_reborn:fluidinputhatch_reinforced"
+			}
+			id: "3AD10E6C14873012"
+			rewards: [
+				{
+					id: "648922289759A051"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3113E9D34F4C90C3"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:fluidinputhatch_reinforced"
+					}
+					type: "item"
+				}
+				{
+					id: "269C9276EA24C7F3"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:fluidoutputhatch_reinforced"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"2CBA997C55B8161A"
+			]
+			icon: {
+				id: "modular_machinery_reborn:energyinputhatch_reinforced"
+			}
+			id: "27730944E36E4574"
+			rewards: [
+				{
+					id: "70068BEF58863670"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "55BD8A5261B20490"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:energyinputhatch_reinforced"
+					}
+					type: "item"
+				}
+				{
+					id: "230B36113DDDC92E"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:energyoutputhatch_reinforced"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"2CBA997C55B8161A"
+			]
+			id: "4BEA58E01ACB625C"
+			optional: true
+			rewards: [
+				{
+					id: "3AB40E721853240A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "1ECFE1F59C87C9A0"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:parallel_hatch_medium"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"1A2BD6CB121F41CA"
+			]
+			icon: {
+				id: "minecraft:lightning_rod"
+			}
+			id: "15B1042162CE82BF"
+			rewards: [
+				{
+					id: "4B65C0F47231317F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "194F40A97F624207"
+					type: "checkmark"
+				}
+			]
+			x: -7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"358D5C325241CF91"
+			]
+			icon: {
+				id: "bassecour:carter_acier"
+			}
+			id: "7A1D977042F40BFB"
+			rewards: [
+				{
+					id: "78C7747FFADDE7D1"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 41L
+					id: "72D00D974D778929"
+					item: {
+						count: 1
+						id: "bassecour:carter_acier"
+					}
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "4ABD04B8572D523B"
+					item: {
+						count: 1
+						id: "minecraft:copper_block"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"7A1D977042F40BFB"
+			]
+			icon: {
+				id: "minecraft:copper_block"
+			}
+			id: "3580365791D9FEFF"
+			rewards: [
+				{
+					id: "11F073D8E3AC1B52"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "26B044C5C7D45370"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:turbine"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3580365791D9FEFF"
+			]
+			icon: {
+				id: "bassecour:carter_acier"
+			}
+			id: "715816EDE61A1D2D"
+			rewards: [
+				{
+					id: "4F548DAE60E677FC"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 33L
+					id: "0541C2B0E31652E5"
+					item: {
+						count: 1
+						id: "bassecour:carter_acier"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1BC40E15BE423DC7"
+					item: {
+						count: 1
+						id: "minecraft:lightning_rod"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"715816EDE61A1D2D"
+			]
+			icon: {
+				id: "minecraft:lightning_rod"
+			}
+			id: "7EEDCB4D3F184EFA"
+			rewards: [
+				{
+					id: "4E52F1250378BE3E"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "550A45A39E774EAB"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:four_arc"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7EEDCB4D3F184EFA"
+			]
+			id: "6C905AC7ECAFEEF7"
+			rewards: [
+				{
+					id: "015E5CA89EB19A21"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "5789BBBC5D258BD9"
+					item: {
+						count: 1
+						id: "bassecour:cupralite_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"7EEDCB4D3F184EFA"
+			]
+			id: "5802D4C38FD2DE63"
+			optional: true
+			rewards: [
+				{
+					id: "4BC957ED03004830"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "03A06BEEC1BAF9B2"
+					item: {
+						count: 1
+						id: "mekanism:ingot_bronze"
+					}
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"7EEDCB4D3F184EFA"
+			]
+			icon: {
+				id: "bassecour:carter_acier"
+			}
+			id: "3E77619DBEA33128"
+			rewards: [
+				{
+					id: "057BCFD2A28026DA"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 41L
+					id: "0233684F448FCB18"
+					item: {
+						count: 1
+						id: "bassecour:carter_acier"
+					}
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "55D893A9A4907D9A"
+					item: {
+						count: 1
+						id: "minecraft:chain"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3E77619DBEA33128"
+			]
+			icon: {
+				id: "minecraft:chain"
+			}
+			id: "110BCBCB273F7D43"
+			rewards: [
+				{
+					id: "35714ADAAEB6079E"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5CD5DFEBFD653ED7"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:trefilerie"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"110BCBCB273F7D43"
+			]
+			id: "147B5E3E6ABBA687"
+			rewards: [
+				{
+					id: "1D6B265D4B824A3C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "70793F05F58DE907"
+					item: {
+						count: 1
+						id: "bassecour:cupralite_wire"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"110BCBCB273F7D43"
+			]
+			id: "4C432493AE6A9F29"
+			rewards: [
+				{
+					id: "64A880801F6D0194"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "29E5CA71D6E0E6CE"
+					item: {
+						count: 1
+						id: "bassecour:cupralite_plate"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"110BCBCB273F7D43"
+			]
+			icon: {
+				id: "bassecour:carter_acier"
+			}
+			id: "39EE16AA79ADE9E7"
+			rewards: [
+				{
+					id: "4E9CFE5EB1906ACE"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 25L
+					id: "7DA4C88F94E1375A"
+					item: {
+						count: 1
+						id: "bassecour:carter_acier"
+					}
+					type: "item"
+				}
+				{
+					id: "09C3A353F0A7E5AA"
+					item: {
+						count: 1
+						id: "minecraft:chain"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"39EE16AA79ADE9E7"
+			]
+			icon: {
+				id: "minecraft:chain"
+			}
+			id: "04F42AA910D76A6D"
+			rewards: [
+				{
+					id: "0E9EE2A5BB0F809A"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "74C8D206F0B8821D"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:bobineuse"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"04F42AA910D76A6D"
+			]
+			id: "05DF4C0417BA059C"
+			rewards: [
+				{
+					id: "245D8F516A1D877B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "67FA9E3BC45A0B7C"
+					item: {
+						count: 1
+						id: "bassecour:bobine"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"04F42AA910D76A6D"
+			]
+			id: "32619A2013A7E6ED"
+			rewards: [
+				{
+					id: "53845EE09FCCC634"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "5143FAACA216ADE6"
+					item: {
+						count: 1
+						id: "bassecour:moteur"
+					}
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"04F42AA910D76A6D"
+			]
+			id: "7CF2CEF981D040C0"
+			rewards: [
+				{
+					id: "173A4E2EDCF65B2C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "489AD69923FA2087"
+					item: {
+						count: 1
+						id: "bassecour:bloc_bobine"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"04F42AA910D76A6D"
+			]
+			icon: {
+				id: "bassecour:carter_acier"
+			}
+			id: "0BE01D2E862ECEB3"
+			rewards: [
+				{
+					id: "06F6F2FC56027BD3"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 65L
+					id: "1A2DFFF826C479CF"
+					item: {
+						count: 1
+						id: "bassecour:carter_acier"
+					}
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "38C517B39540578F"
+					item: {
+						count: 1
+						id: "minecraft:copper_block"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"0BE01D2E862ECEB3"
+			]
+			icon: {
+				id: "minecraft:copper_block"
+			}
+			id: "5439B24D79EE2F2F"
+			rewards: [
+				{
+					id: "7EB827B2424E2447"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7D22AABAD9C83490"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:cuve_electrolyse"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5439B24D79EE2F2F"
+			]
+			id: "54DFA40752A94A36"
+			rewards: [
+				{
+					id: "0621F1309E53E48E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "47F528D2FBBC407E"
+					item: {
+						count: 1
+						id: "bassecour:electrolyte_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5439B24D79EE2F2F"
+			]
+			id: "0962D1024F0FAE63"
+			optional: true
+			rewards: [
+				{
+					id: "4DE9098831A5D017"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "189F244932902C5A"
+					item: {
+						count: 1
+						id: "minecraft:quartz"
+					}
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5439B24D79EE2F2F"
+			]
+			icon: {
+				id: "bassecour:carter_acier"
+			}
+			id: "360C6CD29310CC60"
+			rewards: [
+				{
+					id: "48C6FDA75E83CC22"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 129L
+					id: "342252A025FC73BC"
+					item: {
+						count: 1
+						id: "bassecour:carter_acier"
+					}
+					type: "item"
+				}
+				{
+					count: 45L
+					id: "3D4960267E251D23"
+					item: {
+						count: 1
+						id: "bassecour:bloc_bobine"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"1A2BD6CB121F41CA"
+			]
+			icon: {
+				id: "undergarden:forgotten_ingot"
+			}
+			id: "28348F928926F4CF"
+			rewards: [
+				{
+					id: "72416CD62326368B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					dimension: "undergarden:undergarden"
+					id: "12E902AB3CEAA4AA"
+					type: "dimension"
+				}
+			]
+			x: 20.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"28348F928926F4CF"
+			]
+			id: "3E6CCF6427AA964E"
+			rewards: [
+				{
+					id: "0C1422CEA56D04E9"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "undergarden:forgotten_guardian"
+					id: "5A0D06D50B03C7A0"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 20.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"3E6CCF6427AA964E"
+			]
+			id: "085120A00E8D48AB"
+			rewards: [
+				{
+					id: "4AE53435AAE07098"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0358AB35508E1E99"
+					item: {
+						count: 1
+						id: "undergarden:forgotten_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"360C6CD29310CC60"
+				"085120A00E8D48AB"
+			]
+			icon: {
+				id: "bassecour:bloc_bobine"
+			}
+			id: "15572C88BFC71E3E"
+			rewards: [
+				{
+					id: "2BD9B2EE7193CF62"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "03EC3D4B0A723C0C"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:atelier_electromecanique"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"15572C88BFC71E3E"
+			]
+			id: "2B6B12771B0BB4B2"
+			rewards: [
+				{
+					id: "1EAB7CB1C4DB036A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "5EB8176305BB76C5"
+					item: {
+						count: 1
+						id: "bassecour:module_electrique"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"15572C88BFC71E3E"
+			]
+			icon: {
+				id: "bassecour:module_electrique"
+			}
+			id: "2673E63006B57C08"
+			rewards: [
+				{
+					id: "4B317714B61838BD"
+					type: "xp"
+					xp: 500
+				}
+				{
+					count: 8
+					id: "408D9B8F1620DB3C"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					count: 4L
+					id: "6D00B9A0F8EA64CC"
+					item: {
+						count: 1
+						id: "bassecour:module_electrique"
+					}
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "68CB68E0074271CB"
+					item: {
+						count: 1
+						id: "bassecour:cupralite_plate"
+					}
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4C432493AE6A9F29"
+			]
+			id: "31685D2C8CA97E45"
+			rewards: [
+				{
+					id: "31E5ACFF3FD8BBD9"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "32DDE57495D8B3DB"
+					item: {
+						count: 1
+						id: "bassecour:cupralite_pickaxe"
+					}
+					type: "item"
+				}
+				{
+					id: "7E3B2896D12629CB"
+					item: {
+						count: 1
+						id: "bassecour:cupralite_axe"
+					}
+					type: "item"
+				}
+				{
+					id: "08A6579080F52B4A"
+					item: {
+						count: 1
+						id: "bassecour:cupralite_shovel"
+					}
+					type: "item"
+				}
+				{
+					id: "50A171122A9C3B08"
+					item: {
+						count: 1
+						id: "bassecour:cupralite_hoe"
+					}
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"4C432493AE6A9F29"
+			]
+			id: "55BEF3826CD13845"
+			rewards: [
+				{
+					id: "56502F4BA1A61131"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "442A5A49340BEB36"
+					item: {
+						count: 1
+						id: "bassecour:cupralite_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 26.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"4C432493AE6A9F29"
+			]
+			id: "4E55ED57A661D666"
+			rewards: [
+				{
+					id: "220DFC9BA0923160"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "heart"
+			size: 1.5d
+			tasks: [
+				{
+					id: "197136182EE6B39C"
+					item: {
+						count: 1
+						id: "bassecour:cupralite_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "0CFA5153A0FA31F8"
+					item: {
+						count: 1
+						id: "bassecour:cupralite_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "6F0B3C005E0BB57A"
+					item: {
+						count: 1
+						id: "bassecour:cupralite_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "447E862F111B50E5"
+					item: {
+						count: 1
+						id: "bassecour:cupralite_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 28.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"6C905AC7ECAFEEF7"
+			]
+			id: "30FFAD036A862AC1"
+			optional: true
+			rewards: [
+				{
+					id: "74A21E371B1E9467"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "686F8E10E648CF48"
+					item: {
+						count: 1
+						id: "chicken_roost:c_bc_cupralite"
+					}
+					type: "item"
+				}
+			]
+			x: 26.0d
+			y: 2.5d
+		}
+	]
+}

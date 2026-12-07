@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " P ",
+  "PCP",
+  " P "
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:fonte_plate"
+  },
+  "C": {
+   "item": "bassecour:briques_refractaires"
+  }
+ },
+ "result": {
+  "id": "bassecour:carter_fonte",
+  "count": 4
+ }
+}

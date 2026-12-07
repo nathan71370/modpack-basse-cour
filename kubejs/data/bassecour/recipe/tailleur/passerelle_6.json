@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "bassecour:silicium_pur"
+ },
+ "result": {
+  "id": "ae2:silicon",
+  "count": 1
+ }
+}

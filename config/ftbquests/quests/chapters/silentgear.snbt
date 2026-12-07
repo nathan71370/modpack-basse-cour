@@ -1,0 +1,839 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "silentgear"
+	group: "00178C1792EB523E"
+	icon: {
+		id: "silentgear:pickaxe"
+	}
+	id: "235E4FBC42B507C7"
+	order_index: 22
+	quest_links: [ ]
+	quests: [
+		{
+			id: "29FC8AE7ACDDC4B2"
+			rewards: [
+				{
+					id: "2867F36407B9AE75"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "29E8F5805A01A019"
+					item: {
+						count: 1
+						id: "silentgear:stone_anvil"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"29FC8AE7ACDDC4B2"
+			]
+			id: "4E8A75A0DB144A67"
+			rewards: [
+				{
+					id: "078A88B57BE7C389"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7F780C72A6A2456A"
+					item: {
+						count: 1
+						id: "silentgear:crude_knife"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4E8A75A0DB144A67"
+			]
+			id: "4DBA6217C7D9888E"
+			rewards: [
+				{
+					id: "64C22F7E665C856E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 4
+					id: "57EA3A396D5F4A92"
+					item: {
+						count: 1
+						id: "minecraft:oak_log"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 12L
+					id: "4BC0C629A0C91F13"
+					item: {
+						count: 1
+						id: "silentgear:template_board"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4E8A75A0DB144A67"
+			]
+			id: "57F142FD0A319708"
+			optional: true
+			rewards: [
+				{
+					id: "770014604B96976A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5AAFDEB01FF30067"
+					item: {
+						count: 1
+						id: "silentgear:material_book"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"4DBA6217C7D9888E"
+			]
+			id: "5121DB3E4C6190B6"
+			rewards: [
+				{
+					id: "05886054336ECE2E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1E0536330A6956D9"
+					item: {
+						count: 1
+						id: "silentgear:pickaxe_template"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"5121DB3E4C6190B6"
+			]
+			id: "3D73D5C808A620E8"
+			rewards: [
+				{
+					id: "6000D62F98E7C705"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "02DABBB14A9699A1"
+					item: {
+						count: 1
+						id: "silentgear:pickaxe_head"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"4DBA6217C7D9888E"
+			]
+			id: "205E556DFD5EFD61"
+			rewards: [
+				{
+					id: "5F79158D17F298CA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "0192929675DA8B7E"
+					item: {
+						count: 1
+						id: "silentgear:iron_rod"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4DBA6217C7D9888E"
+			]
+			id: "4CEAA06CFFF8121B"
+			rewards: [
+				{
+					id: "1E449A9008BC0082"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5DDA3A63C511DA4A"
+					item: {
+						count: 1
+						id: "silentgear:flax_string"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"205E556DFD5EFD61"
+				"4CEAA06CFFF8121B"
+			]
+			id: "1F7FF396B0079701"
+			rewards: [
+				{
+					id: "6A9689BDD51071C6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7226E379B09BEF69"
+					item: {
+						count: 1
+						id: "silentgear:binding"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3D73D5C808A620E8"
+				"205E556DFD5EFD61"
+			]
+			id: "6C0A9156FA7933E0"
+			rewards: [
+				{
+					id: "68C927BA65D1682B"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7A5E8E020D93F121"
+					item: {
+						count: 1
+						id: "silentgear:pickaxe"
+					}
+					type: "item"
+				}
+			]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3D73D5C808A620E8"
+			]
+			id: "30776A7900CA51C6"
+			rewards: [
+				{
+					id: "796A9AEC307DC319"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "53AE14205D96A655"
+					item: {
+						count: 1
+						id: "silentgear:pickaxe_blueprint"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"6C0A9156FA7933E0"
+			]
+			id: "6B12FE79D92D68FC"
+			rewards: [
+				{
+					id: "1313FBFCA8BBE499"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "512BC95617093830"
+					item: {
+						count: 1
+						id: "silentgear:sword"
+					}
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6C0A9156FA7933E0"
+			]
+			id: "74BAE2FC477476AB"
+			rewards: [
+				{
+					id: "1FDFA342EC74CAB0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "33FCAE411589B3E9"
+					item: {
+						count: 1
+						id: "silentgear:hammer"
+					}
+					type: "item"
+				}
+				{
+					id: "6260B86E432E071A"
+					item: {
+						count: 1
+						id: "silentgear:excavator"
+					}
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6C0A9156FA7933E0"
+			]
+			id: "4D1BF6F56BEB21B8"
+			rewards: [
+				{
+					id: "6E1421817BF9920A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "309D9B21ED113F22"
+					item: {
+						count: 1
+						id: "silentgear:crude_repair_kit"
+					}
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"1F7FF396B0079701"
+				"5121DB3E4C6190B6"
+			]
+			id: "6C8D43BFD7F3F3A9"
+			rewards: [
+				{
+					id: "02205B8D97239201"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "237B093E10224879"
+					item: {
+						count: 1
+						id: "silentgear:chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 12.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6C0A9156FA7933E0"
+			]
+			id: "7FE899F6CDCDF7BF"
+			rewards: [
+				{
+					id: "2B88F07B1D9B8834"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "5E1961363BBE15C8"
+					item: {
+						count: 1
+						id: "silentgear:crimson_iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 12.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"7FE899F6CDCDF7BF"
+			]
+			id: "0979533A406ACDCD"
+			rewards: [
+				{
+					id: "386A512EB9078058"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "50A47807D6B6C420"
+					item: {
+						count: 1
+						id: "silentgear:crimson_steel_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"0979533A406ACDCD"
+			]
+			id: "47D0C6F6095FAA5F"
+			rewards: [
+				{
+					id: "388FDB9CBB82AF59"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5B246F08DA4DA5B6"
+					item: {
+						count: 1
+						id: "silentgear:alloy_forge"
+					}
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"47D0C6F6095FAA5F"
+			]
+			id: "1C061E2F2DA8A7D5"
+			rewards: [
+				{
+					id: "6CFC05CAECBEE70F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "08D7517562A15D67"
+					item: {
+						count: 1
+						id: "silentgear:blaze_gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7FE899F6CDCDF7BF"
+			]
+			id: "4AE1E17C003C4604"
+			optional: true
+			rewards: [
+				{
+					id: "08F968BBFCCA615B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "39D7358A250FE7D6"
+					item: {
+						count: 1
+						id: "silentgear:salvager"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"47D0C6F6095FAA5F"
+			]
+			id: "1BC51A876630CCB0"
+			rewards: [
+				{
+					id: "00C7FC6871BCB023"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 9L
+					id: "512CD95605C0DE26"
+					item: {
+						count: 1
+						id: "silentgear:azure_silver_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "5337FA9AAB5E313B"
+					item: {
+						count: 1
+						id: "silentgear:azure_electrum_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"0979533A406ACDCD"
+				"1BC51A876630CCB0"
+			]
+			id: "13AE2727A132DA94"
+			rewards: [
+				{
+					id: "723F5953B721CFA1"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					count: 8L
+					id: "47919E6EA89BD733"
+					item: {
+						count: 1
+						id: "silentgear:tyrian_steel_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"74BAE2FC477476AB"
+			]
+			id: "1797A7417C4A204B"
+			rewards: [
+				{
+					id: "68FD315E2DE40679"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2D02980173ECF305"
+					item: {
+						count: 1
+						id: "silentgear:upgrade_base"
+					}
+					type: "item"
+				}
+				{
+					id: "15BDCA7C64B52298"
+					item: {
+						count: 1
+						id: "silentgear:advanced_upgrade_base"
+					}
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"1797A7417C4A204B"
+			]
+			id: "78AD1FE642E6AF51"
+			rewards: [
+				{
+					id: "664E8ED14313D9AE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "780AFD9DB744DDBD"
+					item: {
+						count: 1
+						id: "silentgear:tip"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"1797A7417C4A204B"
+				"1C061E2F2DA8A7D5"
+			]
+			id: "27E0317DB9E059CB"
+			rewards: [
+				{
+					id: "0FD5289B9B3FB31D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5EE415CB7163CA44"
+					item: {
+						count: 1
+						id: "silentgear:material_grader"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "19B3D4D887ACEBA9"
+					item: {
+						count: 1
+						id: "silentgear:glowing_dust"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"27E0317DB9E059CB"
+			]
+			id: "39117D84CDD8925C"
+			rewards: [
+				{
+					id: "7D424EC1DA8CB4B8"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "0CB189CD2EF073AB"
+					item: {
+						count: 1
+						id: "silentgear:starlight_charger"
+					}
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"78AD1FE642E6AF51"
+			]
+			id: "483627BF4A28E66D"
+			optional: true
+			rewards: [
+				{
+					id: "215FB2B6DE478A27"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "775FDB24A770225E"
+					item: {
+						count: 1
+						id: "silentgear:coating_smithing_template"
+					}
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"1BC51A876630CCB0"
+			]
+			id: "73730E548549BD08"
+			rewards: [
+				{
+					id: "1E4CE41B4720F913"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "35B79B0715E4B8A1"
+					item: {
+						count: 1
+						id: "silentgear:recrystallizer"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"13AE2727A132DA94"
+				"73730E548549BD08"
+			]
+			id: "2A432DF40A27101C"
+			rewards: [
+				{
+					id: "12E35A9F45A272D0"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2CE80AAA3BD79DCC"
+					item: {
+						count: 1
+						id: "silentgear:super_mixer"
+					}
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"13AE2727A132DA94"
+				"39117D84CDD8925C"
+			]
+			id: "09852416014B8DB8"
+			rewards: [
+				{
+					id: "08D5E74FEDFB7CC5"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "233C4A45A0088D43"
+					item: {
+						count: 1
+						id: "silentgear:paxel"
+					}
+					type: "item"
+				}
+				{
+					id: "2FD7BADAE7A02B48"
+					type: "checkmark"
+				}
+			]
+			x: 22.5d
+			y: 3.0d
+		}
+	]
+}

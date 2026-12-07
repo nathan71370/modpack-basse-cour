@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PP ",
+  "PR ",
+  " R "
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:fonte_plate"
+  },
+  "R": {
+   "item": "bassecour:fonte_rod"
+  }
+ },
+ "result": {
+  "id": "bassecour:fonte_axe",
+  "count": 1
+ }
+}

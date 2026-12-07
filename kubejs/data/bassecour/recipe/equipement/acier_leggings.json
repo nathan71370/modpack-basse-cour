@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PPP",
+  "P P",
+  "P P"
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:acier_plate"
+  }
+ },
+ "result": {
+  "id": "bassecour:acier_leggings",
+  "count": 1
+ }
+}

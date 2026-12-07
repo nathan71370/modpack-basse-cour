@@ -1,0 +1,36 @@
+# Boss, monstres, combat, équipement
+mr:l_enders-cataclysm
+mr:mowzies-mobs
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:bosses-of-mass-destruction
+mr:born-in-chaos
+mr:illager-invasion
+# mauvais slug Modrinth (2026-12-07) : mr:enemy-expansion
+mr:aquamirae
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:obscure-api
+mr:mutant-monsters
+mr:creeper-overhaul
+# mauvais slug Modrinth (2026-12-07) : mr:the-graveyard-neoforge
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:ice-and-fire-dragons
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:stalwart-dungeons
+mr:better-combat
+mr:simply-swords
+mr:apothic-attributes
+mr:apothic-enchanting
+mr:apotheosis
+mr:apothic-spawners
+mr:gateways-to-eternity
+mr:silent-gear
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:tetra
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:spartan-weaponry
+mr:curios
+mr:accessories
+mr:enchantment-descriptions
+mr:jade
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:jade-addons-neoforge
+mr:combat-roll
+mr:player-animator
+mr:corpse
+mr:gravestone-mod
+mr:champions-unofficial
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:majrusz-progressive-difficulty
+# retiré 2026-12-07 (soif et température : hors sujet) : mr:toughasnails

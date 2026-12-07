@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BB",
+  "BB"
+ ],
+ "key": {
+  "B": {
+   "item": "bassecour:brique_refractaire"
+  }
+ },
+ "result": {
+  "id": "bassecour:briques_refractaires",
+  "count": 2
+ }
+}

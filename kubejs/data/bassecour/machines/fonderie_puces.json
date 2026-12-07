@@ -1,0 +1,69 @@
+{
+ "registryName": "bassecour:fonderie_puces",
+ "localizedName": "Chip Foundry",
+ "color": "#FFD8E6E4",
+ "structure": {
+  "machine_key": "m",
+  "pattern": [
+   [
+    "aaaaaaa",
+    "accccca",
+    "accccca",
+    "accccca",
+    "accccca",
+    "accccca",
+    "aaaaaaa"
+   ],
+   [
+    "accmcca",
+    "cxxxxxc",
+    "cxxxxxc",
+    "cxxxxxc",
+    "cxxxxxc",
+    "cxxxxxc",
+    "accccca"
+   ],
+   [
+    "accccca",
+    "cxxxxxc",
+    "cxxxxxc",
+    "cxxxxxc",
+    "cxxxxxc",
+    "cxxxxxc",
+    "accccca"
+   ],
+   [
+    "accccca",
+    "cxxxxxc",
+    "cxxxxxc",
+    "cxxxxxc",
+    "cxxxxxc",
+    "cxxxxxc",
+    "accccca"
+   ],
+   [
+    "aaaaaaa",
+    "accccca",
+    "accccca",
+    "accccca",
+    "accccca",
+    "accccca",
+    "aaaaaaa"
+   ]
+  ],
+  "keys": {
+   "a": "bassecour:carter_polymere",
+   "c": {
+    "not": false,
+    "ingredient": [
+     "bassecour:carter_polymere",
+     "#modular_machinery_reborn:itembus",
+     "#modular_machinery_reborn:fluidhatch",
+     "#modular_machinery_reborn:energyhatch",
+     "#modular_machinery_reborn:parallelhatch"
+    ]
+   },
+   "x": "minecraft:sea_lantern"
+  }
+ }
+}

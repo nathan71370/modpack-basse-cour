@@ -1,0 +1,84 @@
+{
+ "type": "modular_machinery_reborn:machine_recipe",
+ "machine": "bassecour:acierie",
+ "time": 160,
+ "width": 176,
+ "height": 90,
+ "priority": 4,
+ "progressData": {
+  "position": {
+   "x": 86,
+   "y": 10
+  }
+ },
+ "requirements": [
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "create:golden_sheet"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 8,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:acier_gear"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 26,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:fonte_rod"
+    },
+    "count": 2
+   },
+   "position": {
+    "x": 44,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:fluid",
+   "mode": "input",
+   "fluid": {
+    "fluid": "bassecour:vapeur",
+    "amount": 500
+   },
+   "position": {
+    "x": 62,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "output",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "create:precision_mechanism"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 116,
+    "y": 8
+   }
+  }
+ ]
+}

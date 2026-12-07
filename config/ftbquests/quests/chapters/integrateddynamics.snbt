@@ -1,0 +1,950 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "integrateddynamics"
+	group: "00178C1792EB523E"
+	icon: {
+		id: "integrateddynamics:logic_programmer"
+	}
+	id: "465B5217B26148CC"
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7436DF52240416FD"
+			rewards: [
+				{
+					id: "3A791DE5D5576890"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 4
+					id: "61B15D7A45E0A88C"
+					item: {
+						count: 1
+						id: "integrateddynamics:menril_sapling"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 16L
+					id: "298A963093586FF8"
+					item: {
+						count: 1
+						id: "integrateddynamics:menril_log"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7436DF52240416FD"
+			]
+			id: "42F4B0A1CF8F3228"
+			optional: true
+			rewards: [
+				{
+					id: "18B7B2E5E4B72EA5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5C4F34A24B0822FD"
+					item: {
+						count: 1
+						id: "integrateddynamics:on_the_dynamics_of_integration"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"7436DF52240416FD"
+			]
+			id: "7A45B5C48C605A81"
+			rewards: [
+				{
+					id: "666847279651930D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "671EA5650BEEED59"
+					item: {
+						count: 1
+						id: "integrateddynamics:squeezer"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7A45B5C48C605A81"
+			]
+			id: "08670A79A0EA00AC"
+			rewards: [
+				{
+					id: "17F63AC91A73CE44"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6704A5F96F141C2F"
+					item: {
+						count: 1
+						id: "integrateddynamics:drying_basin"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "46806903F76084E5"
+					item: {
+						count: 1
+						id: "integrateddynamics:crystalized_menril_block"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"08670A79A0EA00AC"
+			]
+			id: "1858C89B3DDFDCC9"
+			rewards: [
+				{
+					id: "55467CDFCF59BA1F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "0B16074D0A90FEC6"
+					item: {
+						count: 1
+						id: "integrateddynamics:wrench"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"08670A79A0EA00AC"
+			]
+			id: "14304859E49DC84D"
+			rewards: [
+				{
+					id: "56A741BB359D8DC2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "71AC9F619CE2207F"
+					item: {
+						count: 1
+						id: "integrateddynamics:cable"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"08670A79A0EA00AC"
+			]
+			id: "794EE852D4184190"
+			rewards: [
+				{
+					id: "7040A21880EF5CF5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "3F1AA7D6D25579AF"
+					item: {
+						count: 1
+						id: "integrateddynamics:variable"
+					}
+					type: "item"
+				}
+				{
+					id: "7D85B36D4420E902"
+					item: {
+						count: 1
+						id: "integrateddynamics:variable_transformer_input"
+					}
+					type: "item"
+				}
+				{
+					id: "406C35AD458E0D2B"
+					item: {
+						count: 1
+						id: "integrateddynamics:variable_transformer_output"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"14304859E49DC84D"
+				"794EE852D4184190"
+			]
+			id: "06C916E7075FCC2D"
+			rewards: [
+				{
+					id: "4C433D46FA2734F7"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0D8EE8946DB3002D"
+					item: {
+						count: 1
+						id: "integrateddynamics:logic_programmer"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"08670A79A0EA00AC"
+			]
+			id: "1A52D4506DA941FD"
+			rewards: [
+				{
+					id: "7D3CDD93F90A988D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1F4D843F9B22C6CF"
+					item: {
+						count: 1
+						id: "integrateddynamics:energy_battery"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"1A52D4506DA941FD"
+			]
+			id: "2FAF203E07B143E7"
+			optional: true
+			rewards: [
+				{
+					id: "30BEB141979D30BA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "542DB323956DB394"
+					item: {
+						count: 1
+						id: "integrateddynamics:coal_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"2FAF203E07B143E7"
+			]
+			id: "74CD8B82908D787D"
+			rewards: [
+				{
+					id: "17ECE1B6ACC247C5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "44BA27C06C869CF2"
+					item: {
+						count: 1
+						id: "integrateddynamics:mechanical_squeezer"
+					}
+					type: "item"
+				}
+				{
+					id: "2CD6D463E543AD7D"
+					item: {
+						count: 1
+						id: "integrateddynamics:mechanical_drying_basin"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"06C916E7075FCC2D"
+			]
+			id: "412801CD73541610"
+			rewards: [
+				{
+					id: "0F96E3FAB142C306"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "0DB5ED16987D517C"
+					item: {
+						count: 1
+						id: "integrateddynamics:part_inventory_reader"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"412801CD73541610"
+			]
+			id: "1959ED169EB017FA"
+			rewards: [
+				{
+					id: "236BD545C3263CE2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "0177246256E4B911"
+					item: {
+						count: 1
+						id: "integrateddynamics:part_display_panel"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"412801CD73541610"
+			]
+			id: "497892A871A9364F"
+			rewards: [
+				{
+					id: "7425F7F8F8EF2563"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5416FF5C3F723C26"
+					item: {
+						count: 1
+						id: "integrateddynamics:part_redstone_writer"
+					}
+					type: "item"
+				}
+				{
+					id: "74627C980086E481"
+					item: {
+						count: 1
+						id: "integrateddynamics:part_redstone_reader"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"497892A871A9364F"
+				"703C456DC907F580"
+			]
+			icon: {
+				id: "integrateddynamics:logic_programmer"
+			}
+			id: "4B8A5CFCAC282B47"
+			rewards: [
+				{
+					id: "3930778D70259038"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "1A8A97B56AF248D9"
+					type: "checkmark"
+				}
+			]
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"1959ED169EB017FA"
+			]
+			id: "703C456DC907F580"
+			rewards: [
+				{
+					id: "59CF971F9822A8DF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3642276F1C2A6625"
+					item: {
+						count: 1
+						id: "integrateddynamics:variablestore"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"703C456DC907F580"
+			]
+			id: "1FED42E25A4DDAF2"
+			optional: true
+			rewards: [
+				{
+					id: "09D0C5D86B70C2E0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5D1D3CABDE7DB74E"
+					item: {
+						count: 1
+						id: "integrateddynamics:proxy"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4B8A5CFCAC282B47"
+			]
+			id: "55C729B5F156A975"
+			optional: true
+			rewards: [
+				{
+					id: "3F3F3E40770D5EE4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "160A43F544025525"
+					item: {
+						count: 1
+						id: "integrateddynamics:materializer"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"412801CD73541610"
+			]
+			id: "1CA84AFAF3DB36AD"
+			optional: true
+			rewards: [
+				{
+					id: "5ED5F6979E2B4CF4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2ADC594118B5EC1B"
+					item: {
+						count: 1
+						id: "integrateddynamics:part_world_reader"
+					}
+					type: "item"
+				}
+				{
+					id: "14FF597F5D8D3BA4"
+					item: {
+						count: 1
+						id: "integrateddynamics:part_entity_reader"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"08670A79A0EA00AC"
+			]
+			id: "3A9C3170FC4A4EDC"
+			rewards: [
+				{
+					id: "6A32E6BCA55448A3"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "376CE8D9814FB8A8"
+					item: {
+						count: 1
+						id: "integrateddynamics:crystalized_chorus_chunk"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3A9C3170FC4A4EDC"
+				"06C916E7075FCC2D"
+			]
+			id: "54AE1FD1522CAB30"
+			rewards: [
+				{
+					id: "1268ABBB26F175E7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3B8E0EC24301A802"
+					item: {
+						count: 1
+						id: "integrateddynamics:logic_director"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"54AE1FD1522CAB30"
+			]
+			id: "11681F58E82904EE"
+			optional: true
+			rewards: [
+				{
+					id: "27B0C21274CFAC21"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "4BD46A9AB05CA687"
+					item: {
+						count: 1
+						id: "integrateddynamics:part_connector_mono_directional"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"06C916E7075FCC2D"
+			]
+			id: "5230246025904EF6"
+			rewards: [
+				{
+					id: "0137ADC5718477B0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "6388EA6252817B68"
+					item: {
+						count: 1
+						id: "integratedtunnels:part_interface_item"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5230246025904EF6"
+			]
+			id: "19EB249EC286D36C"
+			rewards: [
+				{
+					id: "210ECB4CF7E68F34"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7D28E942AB2E61AB"
+					item: {
+						count: 1
+						id: "integratedtunnels:part_importer_item"
+					}
+					type: "item"
+				}
+				{
+					id: "0BD6EDEE1EA19EFC"
+					item: {
+						count: 1
+						id: "integratedtunnels:part_exporter_item"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"19EB249EC286D36C"
+			]
+			id: "7749387BBBD26A84"
+			rewards: [
+				{
+					id: "7D130BDBE5EE0794"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "737DD13C5865666D"
+					item: {
+						count: 1
+						id: "integratedtunnels:part_importer_fluid"
+					}
+					type: "item"
+				}
+				{
+					id: "6232056BEFAAE431"
+					item: {
+						count: 1
+						id: "integratedtunnels:part_importer_energy"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"19EB249EC286D36C"
+				"54AE1FD1522CAB30"
+			]
+			id: "221801842D53213B"
+			rewards: [
+				{
+					id: "64FA52DF06429B7D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "0AF1BC825874AE96"
+					item: {
+						count: 1
+						id: "integratedtunnels:part_importer_world_block"
+					}
+					type: "item"
+				}
+				{
+					id: "1CAAC9C3735AA54C"
+					item: {
+						count: 1
+						id: "integratedtunnels:part_exporter_world_block"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"221801842D53213B"
+			]
+			id: "307D921654C94679"
+			optional: true
+			rewards: [
+				{
+					id: "5472B4EC4D8AF0DE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "72BB1A194AD7FFFD"
+					item: {
+						count: 1
+						id: "integratedtunnels:part_player_simulator"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5230246025904EF6"
+			]
+			id: "7CD9DC4C286A8CD0"
+			rewards: [
+				{
+					id: "6BA1B3928BFCE52D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "328AA11A39E631C3"
+					item: {
+						count: 1
+						id: "integratedterminals:menril_glass"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"7CD9DC4C286A8CD0"
+				"19EB249EC286D36C"
+			]
+			id: "55FD9642F6075B3D"
+			rewards: [
+				{
+					id: "4E1B76B5B6389CB9"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					id: "351A3FA2A3B645AC"
+					item: {
+						count: 1
+						id: "integratedterminals:part_terminal_storage"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"55FD9642F6075B3D"
+			]
+			id: "1DCD45CBE893D3FA"
+			rewards: [
+				{
+					id: "66D4C8EBA37BE3BF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7CC0B7F64FC37363"
+					item: {
+						count: 1
+						id: "integratedterminals:terminal_storage_portable"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"55FD9642F6075B3D"
+			]
+			id: "3E8310634B4778D6"
+			rewards: [
+				{
+					id: "37F4DE9BA8065F48"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "1802E3FEB3CD30CD"
+					item: {
+						count: 1
+						id: "integratedcrafting:part_interface_crafting"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"3E8310634B4778D6"
+			]
+			id: "194CCFC89A1F7DA7"
+			rewards: [
+				{
+					id: "0AE653A15DF3A351"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2462E9C5A071F2E6"
+					item: {
+						count: 1
+						id: "integratedterminals:part_terminal_crafting_job"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"194CCFC89A1F7DA7"
+				"4B8A5CFCAC282B47"
+			]
+			id: "7A9E64B4FE3181D0"
+			rewards: [
+				{
+					id: "701CCC938962395B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "7AC0A05D655AE090"
+					item: {
+						count: 1
+						id: "integratedcrafting:part_crafting_writer"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 8.0d
+		}
+	]
+}

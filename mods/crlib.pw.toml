@@ -1,0 +1,13 @@
+name = "CRLib"
+filename = "crlib-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2f381d32aa0ac4a0bb1a76410a15ef87d187efce"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7531340
+project-id = 1425648

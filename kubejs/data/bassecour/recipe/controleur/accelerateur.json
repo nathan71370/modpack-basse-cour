@@ -1,0 +1,36 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "C0C",
+  "3X1",
+  "C2C"
+ ],
+ "key": {
+  "C": {
+   "item": "bassecour:carter_composite"
+  },
+  "0": {
+   "item": "bassecour:fibre_carbone"
+  },
+  "1": {
+   "item": "bassecour:bobine"
+  },
+  "2": {
+   "item": "bassecour:fibre_carbone"
+  },
+  "3": {
+   "item": "bassecour:bobine"
+  },
+  "X": {
+   "item": "bassecour:module_logique"
+  }
+ },
+ "result": {
+  "id": "modular_machinery_reborn:controller",
+  "count": 1,
+  "components": {
+   "modular_machinery_reborn:machine": "bassecour:accelerateur"
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PPP",
+  " R ",
+  " R "
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:acier_plate"
+  },
+  "R": {
+   "item": "bassecour:acier_rod"
+  }
+ },
+ "result": {
+  "id": "bassecour:acier_pickaxe",
+  "count": 1
+ }
+}

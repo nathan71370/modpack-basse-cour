@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "bassecour:briques_refractaires"
+  },
+  {
+   "item": "minecraft:chest"
+  }
+ ],
+ "result": {
+  "id": "modular_machinery_reborn:outputbus_tiny",
+  "count": 1
+ }
+}

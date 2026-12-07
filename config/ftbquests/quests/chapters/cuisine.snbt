@@ -1,0 +1,1361 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cuisine"
+	group: "438E675D5442DC0D"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "34F6774771196639"
+	order_index: 45
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6E0C3E0AD86DA01C"
+			rewards: [
+				{
+					id: "18A49FB985E38D74"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 8
+					id: "2FB84748737A6F07"
+					item: {
+						count: 1
+						id: "minecraft:bowl"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3E26F20B71D62888"
+					item: {
+						count: 1
+						id: "farmersdelight:flint_knife"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6E0C3E0AD86DA01C"
+			]
+			id: "672D713E9535873D"
+			rewards: [
+				{
+					id: "51573019E8339B7A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "072C81BE62088681"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6E0C3E0AD86DA01C"
+			]
+			id: "4C9DCB7372D73942"
+			rewards: [
+				{
+					id: "46B94EAF7FCCB12A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "4F4EE93742319338"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage"
+					}
+					type: "item"
+				}
+				{
+					id: "466C92DE7B912FDA"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato"
+					}
+					type: "item"
+				}
+				{
+					id: "0E74CCE2297C3D02"
+					item: {
+						count: 1
+						id: "farmersdelight:onion"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"4C9DCB7372D73942"
+			]
+			id: "2D8FF6658FB54246"
+			rewards: [
+				{
+					id: "70A5D589A7779DC5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7EF4695C2B8005C7"
+					item: {
+						count: 1
+						id: "farmersdelight:rice"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6E0C3E0AD86DA01C"
+			]
+			id: "46A6BFE54F3819C7"
+			rewards: [
+				{
+					id: "399CBB7B4FBDA758"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "30923B9E69CC305D"
+					item: {
+						count: 1
+						id: "farmersdelight:straw"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"46A6BFE54F3819C7"
+			]
+			id: "2DB7327B49C47A91"
+			rewards: [
+				{
+					id: "43E3CE5ACC368A9B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "5BF01E7C2497B617"
+					item: {
+						count: 1
+						id: "farmersdelight:organic_compost"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"2DB7327B49C47A91"
+			]
+			id: "01B7DA50B6447435"
+			rewards: [
+				{
+					id: "674D5CF916C0A03F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "66B9DE39C44D0703"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"672D713E9535873D"
+			]
+			id: "4191FBFE25EEAFE5"
+			rewards: [
+				{
+					id: "14B5DA0DD3336E72"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "4CF52F44D620544B"
+					item: {
+						count: 1
+						id: "farmersdelight:skillet"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4191FBFE25EEAFE5"
+			]
+			id: "2305622BD0B28C0D"
+			rewards: [
+				{
+					id: "40130E0E1180F597"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "40D42AC8431FCA7A"
+					item: {
+						count: 1
+						id: "farmersdelight:stove"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2305622BD0B28C0D"
+			]
+			id: "26C110305829F75A"
+			rewards: [
+				{
+					id: "6DE6989A75BF2CB7"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "232A28FF4AF46369"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"26C110305829F75A"
+			]
+			id: "1F7A2A2233AB2FE7"
+			rewards: [
+				{
+					id: "6C9344FF87013C73"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "753994B0A33004EC"
+					item: {
+						count: 1
+						id: "farmersdelight:vegetable_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"26C110305829F75A"
+			]
+			id: "7FF58E1BEA29812B"
+			rewards: [
+				{
+					id: "5350862BA9A05ED0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "066D3CFFE0571CF4"
+					item: {
+						count: 1
+						id: "farmersdelight:roast_chicken_block"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1F7A2A2233AB2FE7"
+			]
+			id: "7279215CB033FC13"
+			rewards: [
+				{
+					id: "5B1562D4237985FC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "60D3E6D29EB59602"
+					item: {
+						count: 1
+						id: "farmersdelight:apple_pie"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"7FF58E1BEA29812B"
+			]
+			id: "2CD750302BAC4340"
+			rewards: [
+				{
+					id: "0429F89992770523"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "0FB7F1CE24E7981A"
+					item: {
+						count: 1
+						id: "farmersdelight:pasta_with_meatballs"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"26C110305829F75A"
+			]
+			id: "6157DF2C53FDB764"
+			rewards: [
+				{
+					id: "301BF21EA40F1397"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "4D557416A50FCE97"
+					item: {
+						count: 1
+						id: "brewinandchewin:keg"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"6157DF2C53FDB764"
+			]
+			id: "2927C853E620F501"
+			rewards: [
+				{
+					id: "6E9F9958A9BAADD6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "0ABE6EF369D9B8DA"
+					item: {
+						count: 1
+						id: "brewinandchewin:beer"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"2927C853E620F501"
+			]
+			id: "50856DD599451504"
+			rewards: [
+				{
+					id: "6CD5C8CDE82E3B5E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "10392F15D8BF6574"
+					item: {
+						count: 1
+						id: "brewinandchewin:flaxen_cheese_wheel"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"50856DD599451504"
+				"2CD750302BAC4340"
+			]
+			id: "336C0EF17D89FB3C"
+			rewards: [
+				{
+					id: "08AFED17A05BAB23"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "28A33AA20D80FDF0"
+					item: {
+						count: 1
+						id: "brewinandchewin:pizza"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"26C110305829F75A"
+			]
+			id: "4B3AEF5020284767"
+			rewards: [
+				{
+					id: "0198576CE964D315"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2A385805C8710723"
+					item: {
+						count: 1
+						id: "mynethersdelight:hoglin_loin"
+					}
+					type: "item"
+				}
+				{
+					id: "5785EE5895A53C16"
+					item: {
+						count: 1
+						id: "mynethersdelight:nether_bricks_stove"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"4B3AEF5020284767"
+			]
+			id: "14AFC7069D2194D6"
+			optional: true
+			rewards: [
+				{
+					id: "58619F756CF638B0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3EB8FEFEFCA9C277"
+					item: {
+						count: 1
+						id: "mynethersdelight:resurgent_soil"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"26C110305829F75A"
+			]
+			id: "38F1FF299B91EAAB"
+			rewards: [
+				{
+					id: "05D665A7D23A424A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3EF2AC357763FA16"
+					item: {
+						count: 1
+						id: "ends_delight:end_stove"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"38F1FF299B91EAAB"
+			]
+			id: "3F12EF35F6C75CD6"
+			rewards: [
+				{
+					id: "0116AA5FF668571E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7FB287518C9B86C3"
+					item: {
+						count: 1
+						id: "ends_delight:dragon_leg"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"26C110305829F75A"
+			]
+			id: "0D17182719CD01E4"
+			optional: true
+			rewards: [
+				{
+					id: "6554E68E8FF322BA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "78E9035C6528CB5A"
+					item: {
+						count: 1
+						id: "oceansdelight:guardian_tail"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"4C9DCB7372D73942"
+			]
+			id: "11677CF2A6FAF213"
+			rewards: [
+				{
+					id: "02075DB58C58DD8E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "223AAD1C19F9EC3B"
+					item: {
+						count: 1
+						id: "fruitsdelight:orange"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"11677CF2A6FAF213"
+				"26C110305829F75A"
+			]
+			id: "625DCE5732A05861"
+			rewards: [
+				{
+					id: "232A1D2F49BC29E9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3FC390659279E097"
+					item: {
+						count: 1
+						id: "fruitsdelight:orange_jam"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"625DCE5732A05861"
+			]
+			id: "4E693028553D720B"
+			optional: true
+			rewards: [
+				{
+					id: "6BD5DF574A9FF45A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "62C4F8D43580E0F0"
+					item: {
+						count: 1
+						id: "fruitsdelight:orange_jello"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"6E0C3E0AD86DA01C"
+			]
+			id: "09A7CDE8F94C9B35"
+			rewards: [
+				{
+					id: "6407C0F7CF4548C2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "57E79BF20CFB1E1C"
+					item: {
+						count: 1
+						id: "pamhc2foodcore:potitem"
+					}
+					type: "item"
+				}
+				{
+					id: "2BE10FD958658F3B"
+					item: {
+						count: 1
+						id: "pamhc2foodcore:skilletitem"
+					}
+					type: "item"
+				}
+				{
+					id: "230C85DB8207F74E"
+					item: {
+						count: 1
+						id: "pamhc2foodcore:mixingbowlitem"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"09A7CDE8F94C9B35"
+			]
+			id: "321FB9256319AB31"
+			rewards: [
+				{
+					id: "1E54A6E0746B6090"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "4005AFA2F4C471E0"
+					item: {
+						count: 1
+						id: "pamhc2foodcore:saltitem"
+					}
+					type: "item"
+				}
+				{
+					id: "36485DC3B3AA9797"
+					item: {
+						count: 1
+						id: "pamhc2foodcore:flouritem"
+					}
+					type: "item"
+				}
+				{
+					id: "0B3AE460266BC197"
+					item: {
+						count: 1
+						id: "pamhc2foodcore:doughitem"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"321FB9256319AB31"
+			]
+			id: "18379491FBABC81E"
+			rewards: [
+				{
+					id: "7AA57BFBD43C7934"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "79AA01DF94BFD32A"
+					item: {
+						count: 1
+						id: "pamhc2foodcore:basichamburgeritem"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"26C110305829F75A"
+			]
+			id: "392B04E00FE20618"
+			rewards: [
+				{
+					id: "250F84532C49386B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "0C45B04E069ECE7B"
+					item: {
+						count: 1
+						id: "cookingforblockheads:recipe_book"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"392B04E00FE20618"
+			]
+			id: "55EDE31DC95C817E"
+			rewards: [
+				{
+					id: "0B34306BFF4D2F62"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2314A793E43C1EC0"
+					item: {
+						count: 1
+						id: "cookingforblockheads:crafting_book"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"55EDE31DC95C817E"
+			]
+			id: "1C755AEFCD98FE13"
+			rewards: [
+				{
+					id: "6BD7F5EF4807DD67"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5D5A66A8B7129DFA"
+					item: {
+						count: 1
+						id: "cookingforblockheads:cooking_table"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1C755AEFCD98FE13"
+			]
+			id: "412E2D158533B678"
+			rewards: [
+				{
+					id: "3C3B8593E87C98D1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "628C4B815D8F90A4"
+					item: {
+						count: 1
+						id: "cookingforblockheads:counter"
+					}
+					type: "item"
+				}
+				{
+					id: "0581A684FEA0245B"
+					item: {
+						count: 1
+						id: "cookingforblockheads:connector"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"1C755AEFCD98FE13"
+			]
+			id: "28BFEBCC602FC589"
+			rewards: [
+				{
+					id: "3EE6064AAC067C59"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "6EA9458815107C59"
+					item: {
+						count: 1
+						id: "cookingforblockheads:white_fridge"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"28BFEBCC602FC589"
+			]
+			id: "0C32AB9B7EECF5A6"
+			rewards: [
+				{
+					id: "2CEF6A1DC86F1BC8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "666737511177693D"
+					item: {
+						count: 1
+						id: "cookingforblockheads:white_oven"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"1C755AEFCD98FE13"
+			]
+			id: "048CC4DAE4E60F7B"
+			rewards: [
+				{
+					id: "4CAFF0FC2F6547E7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1BE6856BD1145F3F"
+					item: {
+						count: 1
+						id: "cookingforblockheads:sink"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"048CC4DAE4E60F7B"
+			]
+			id: "3ECC65DF477FDFAD"
+			optional: true
+			rewards: [
+				{
+					id: "5BF779BA210B6899"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2DE5099B694B8997"
+					item: {
+						count: 1
+						id: "cookingforblockheads:milk_jar"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"6E0C3E0AD86DA01C"
+			]
+			id: "6A3522BB22B4D68E"
+			rewards: [
+				{
+					id: "5682905ECC581149"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "14E6B27C7EE05A32"
+					item: {
+						count: 1
+						id: "aquaculture:iron_fishing_rod"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6A3522BB22B4D68E"
+			]
+			id: "6853D8A4137BBE0A"
+			rewards: [
+				{
+					id: "238B4FD7FFA2BB8F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2647F7500B5DA7AE"
+					item: {
+						count: 1
+						id: "aquaculture:worm_farm"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "42F59D2D505FFFC1"
+					item: {
+						count: 1
+						id: "aquaculture:worm"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6A3522BB22B4D68E"
+			]
+			id: "5FAA26F17665478A"
+			rewards: [
+				{
+					id: "641163C5F7615916"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "0B66ABEB5AFDDBFC"
+					item: {
+						count: 1
+						id: "aquaculture:iron_hook"
+					}
+					type: "item"
+				}
+				{
+					id: "5ABCEB44B5D71D92"
+					item: {
+						count: 1
+						id: "aquaculture:double_hook"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5FAA26F17665478A"
+			]
+			id: "5C48558B385378F3"
+			optional: true
+			rewards: [
+				{
+					id: "2E0AB395BA54DEBB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1CF6C064534DBFC8"
+					item: {
+						count: 1
+						id: "aquaculture:tackle_box"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"5FAA26F17665478A"
+			]
+			id: "3360F22DD21857C7"
+			rewards: [
+				{
+					id: "3DA0A2F66BB961BD"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "02EEC0ECF4C7FC19"
+					item: {
+						count: 1
+						id: "aquaculture:iron_fillet_knife"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1E293E478986A0A8"
+					item: {
+						count: 1
+						id: "aquaculture:fish_fillet_raw"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3360F22DD21857C7"
+			]
+			id: "6FD7669E8ADCB5A0"
+			rewards: [
+				{
+					id: "52C7C50711FFF414"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "05FEEC3C275A8E44"
+					item: {
+						count: 1
+						id: "aquaculture:neptunium_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6E0C3E0AD86DA01C"
+			]
+			id: "5E6CAEB46373F0AF"
+			rewards: [
+				{
+					id: "1F91D4D8B053D307"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "08EEC4E85B19D915"
+					item: {
+						count: 1
+						id: "botanypots:terracotta_botany_pot"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"5E6CAEB46373F0AF"
+			]
+			id: "6F48BF683D34AA9F"
+			rewards: [
+				{
+					id: "3AC2A1FD0AC6F91B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "0ED66F1F2E6D7648"
+					item: {
+						count: 1
+						id: "botanypots:terracotta_hopper_botany_pot"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"6F48BF683D34AA9F"
+			]
+			id: "0062C9FCE8AA6034"
+			rewards: [
+				{
+					id: "681547C85D75C4C1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					count: 6L
+					id: "69C1F163EB5A09B7"
+					item: {
+						count: 1
+						id: "botanypots:terracotta_hopper_botany_pot"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"6E0C3E0AD86DA01C"
+			]
+			id: "636F556761A5EF94"
+			rewards: [
+				{
+					id: "1F4BA66ED25B9A6D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "68CD94547E68AE5C"
+					item: {
+						count: 1
+						id: "sereneseasons:calendar"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"636F556761A5EF94"
+			]
+			id: "64D43E9DD2FC2D9E"
+			rewards: [
+				{
+					id: "43728A65802A4B98"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "4B35F01D7BA1D9A2"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"64D43E9DD2FC2D9E"
+			]
+			id: "46E79BE5AC262E68"
+			optional: true
+			rewards: [
+				{
+					id: "2F51A58FF4D2436B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "108F2887C030AA6E"
+					item: {
+						count: 1
+						id: "sereneseasons:season_sensor"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 6.0d
+		}
+	]
+}

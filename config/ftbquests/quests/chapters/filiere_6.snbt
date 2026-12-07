@@ -1,0 +1,1061 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "filiere_6"
+	group: "22A4EC595D81C085"
+	icon: {
+		id: "bassecour:stellarite_ingot"
+	}
+	id: "62626E460731E483"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"465AB5CCE0E1CE11"
+			]
+			icon: {
+				id: "bassecour:stellarite_ingot"
+			}
+			id: "5AA0CA3E6B57D818"
+			rewards: [
+				{
+					id: "370B9F4C2BD578A8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7CFB7A32B2A1722D"
+					type: "checkmark"
+				}
+			]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5AA0CA3E6B57D818"
+			]
+			id: "57B4FF4DE15FCE6F"
+			rewards: [
+				{
+					id: "69FF67DF1314EDA4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					count: 16L
+					id: "308F5A019D5F6965"
+					item: {
+						count: 1
+						id: "bassecour:carter_composite"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"57B4FF4DE15FCE6F"
+			]
+			id: "171B5293C1D9CDE5"
+			optional: true
+			rewards: [
+				{
+					id: "76C1B8616609A52C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 128L
+					id: "4D741423022EB113"
+					item: {
+						count: 1
+						id: "bassecour:carter_composite"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"57B4FF4DE15FCE6F"
+			]
+			icon: {
+				id: "modular_machinery_reborn:inputbus_ludicrous"
+			}
+			id: "787F172F5D970524"
+			rewards: [
+				{
+					id: "11627080E6ADD2AA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "162D86F9FA6613A8"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:inputbus_ludicrous"
+					}
+					type: "item"
+				}
+				{
+					id: "612E3E7D9935370D"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:outputbus_ludicrous"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"787F172F5D970524"
+			]
+			icon: {
+				id: "modular_machinery_reborn:fluidinputhatch_ludicrous"
+			}
+			id: "721F660E8FE6A397"
+			rewards: [
+				{
+					id: "091499C2FEB0043B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "08F1E8201A9E66B9"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:fluidinputhatch_ludicrous"
+					}
+					type: "item"
+				}
+				{
+					id: "70D452F9D3DC3606"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:fluidoutputhatch_ludicrous"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"787F172F5D970524"
+			]
+			icon: {
+				id: "modular_machinery_reborn:energyinputhatch_ludicrous"
+			}
+			id: "519E24DDA32DFEAE"
+			rewards: [
+				{
+					id: "58439C716FA0598A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "10328CC90C7F1969"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:energyinputhatch_ludicrous"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"787F172F5D970524"
+			]
+			id: "5BE8D59230E9D398"
+			optional: true
+			rewards: [
+				{
+					id: "374EC8253E7332A4"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "3726BAF234584DFC"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:parallel_hatch_ultimate"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5AA0CA3E6B57D818"
+			]
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "0A3101FDEBDA8965"
+			rewards: [
+				{
+					id: "5E3A812320363647"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "2A3877E81BDEA015"
+					type: "checkmark"
+				}
+			]
+			x: -7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"57B4FF4DE15FCE6F"
+			]
+			icon: {
+				id: "bassecour:carter_composite"
+			}
+			id: "670D8F7BAAD9284B"
+			rewards: [
+				{
+					id: "142DEC63CE8EEBA9"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 73L
+					id: "35E7AFCB97B578F5"
+					item: {
+						count: 1
+						id: "bassecour:carter_composite"
+					}
+					type: "item"
+				}
+				{
+					count: 7L
+					id: "78DDEF04FC0AE3BC"
+					item: {
+						count: 1
+						id: "bassecour:bloc_bobine"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"670D8F7BAAD9284B"
+			]
+			icon: {
+				id: "bassecour:bloc_bobine"
+			}
+			id: "7C711B2F1036380D"
+			rewards: [
+				{
+					id: "312CFCE9789F8E92"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3FD33DE4C8002FDB"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:accelerateur"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7C711B2F1036380D"
+			]
+			id: "5A901C3976711112"
+			rewards: [
+				{
+					id: "2B4E02ACB6519439"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "15F56A96B6CA0B86"
+					item: {
+						count: 1
+						id: "bassecour:matiere_exotique"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"7C711B2F1036380D"
+			]
+			id: "354D4F2198034B49"
+			optional: true
+			rewards: [
+				{
+					id: "5543BB1412728FE2"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "6260365D881C75ED"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"7C711B2F1036380D"
+			]
+			icon: {
+				id: "bassecour:carter_composite"
+			}
+			id: "3BCE732E4864BF77"
+			rewards: [
+				{
+					id: "177F4A4DAFA5180A"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 97L
+					id: "1F59755F21792C4D"
+					item: {
+						count: 1
+						id: "bassecour:carter_composite"
+					}
+					type: "item"
+				}
+				{
+					count: 27L
+					id: "4E04CB946EE4F54E"
+					item: {
+						count: 1
+						id: "minecraft:glowstone"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3BCE732E4864BF77"
+			]
+			icon: {
+				id: "minecraft:glowstone"
+			}
+			id: "46655D732644171E"
+			rewards: [
+				{
+					id: "34EC6FE049EE9D03"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5AD7974538EFEBE0"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:chambre_plasma"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"46655D732644171E"
+			]
+			id: "712769DFF3A31C13"
+			rewards: [
+				{
+					id: "5A05D1BD7EBA2CEA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "0403A006E6B7245A"
+					item: {
+						count: 1
+						id: "bassecour:plasma_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"46655D732644171E"
+			]
+			icon: {
+				id: "bassecour:carter_composite"
+			}
+			id: "414B837246FD2824"
+			rewards: [
+				{
+					id: "763C22AA72602C00"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 129L
+					id: "7A7955BD8353C4B3"
+					item: {
+						count: 1
+						id: "bassecour:carter_composite"
+					}
+					type: "item"
+				}
+				{
+					count: 45L
+					id: "66BDFE7CA70FE8BF"
+					item: {
+						count: 1
+						id: "minecraft:end_stone_bricks"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"5AA0CA3E6B57D818"
+			]
+			icon: {
+				id: "cataclysm:witherite_ingot"
+			}
+			id: "5662717A9DFDA036"
+			rewards: [
+				{
+					id: "1D82235747DEE725"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					dimension: "minecraft:the_end"
+					id: "29BF30D6C6DDE5AD"
+					type: "dimension"
+				}
+			]
+			x: 8.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"5662717A9DFDA036"
+			]
+			id: "3E578C3E4C43BB42"
+			rewards: [
+				{
+					id: "5D03665374B2D432"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "cataclysm:the_harbinger"
+					id: "1C7884DDF4F42EB5"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 8.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"3E578C3E4C43BB42"
+			]
+			id: "3BA69AE12424E10C"
+			rewards: [
+				{
+					id: "657AF6CA5214C5E3"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6CED1CBE110E1035"
+					item: {
+						count: 1
+						id: "cataclysm:witherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"414B837246FD2824"
+				"3BA69AE12424E10C"
+			]
+			icon: {
+				id: "minecraft:end_stone_bricks"
+			}
+			id: "509CDEFF8B336568"
+			rewards: [
+				{
+					id: "7A48B4914E0A2726"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "44651F3D070A871F"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:forge_stellaire"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"509CDEFF8B336568"
+			]
+			id: "7674366C2EBBAC9C"
+			rewards: [
+				{
+					id: "0C80F95020840434"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "6E6CF2DA7F598B1C"
+					item: {
+						count: 1
+						id: "bassecour:stellarite_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"509CDEFF8B336568"
+			]
+			id: "17F57A99DDB15ECB"
+			rewards: [
+				{
+					id: "5439B4F41577236C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "2AEBB151F464EA06"
+					item: {
+						count: 1
+						id: "bassecour:stellarite_plate"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"509CDEFF8B336568"
+			]
+			id: "4527C5FE894CAFB0"
+			rewards: [
+				{
+					id: "2A476B61879ADB4B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "76DD9645823559DF"
+					item: {
+						count: 1
+						id: "bassecour:module_stellaire"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"509CDEFF8B336568"
+			]
+			icon: {
+				id: "bassecour:carter_stellaire"
+			}
+			id: "0D7B7BD0C9EABD1E"
+			rewards: [
+				{
+					id: "77364ADD8E8669AC"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 385L
+					id: "3BA83B0FB1C6D48F"
+					item: {
+						count: 1
+						id: "bassecour:carter_stellaire"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"5AA0CA3E6B57D818"
+			]
+			id: "44AFDFC5742A83E3"
+			rewards: [
+				{
+					id: "1CB397965DF77218"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					entity: "minecraft:ender_dragon"
+					id: "26D1845BE359AB04"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "3EC2660B1D39C719"
+					item: {
+						count: 1
+						id: "minecraft:dragon_egg"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"44AFDFC5742A83E3"
+			]
+			id: "102EDADB211AF5D2"
+			rewards: [
+				{
+					id: "6714988B7CB863DB"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "27A9FF55A5ABBD68"
+					item: {
+						count: 1
+						id: "twilightforest:hydra_trophy"
+					}
+					type: "item"
+				}
+				{
+					id: "69D24FA7F3E7B2B4"
+					item: {
+						count: 1
+						id: "twilightforest:ur_ghast_trophy"
+					}
+					type: "item"
+				}
+				{
+					id: "1F6D301332A6BA1B"
+					item: {
+						count: 1
+						id: "twilightforest:snow_queen_trophy"
+					}
+					type: "item"
+				}
+				{
+					id: "3F04A133F9065B0A"
+					item: {
+						count: 1
+						id: "cataclysm:cursium_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5BFF5F5757D9C1B3"
+					item: {
+						count: 1
+						id: "mowziesmobs:ice_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"0D7B7BD0C9EABD1E"
+				"102EDADB211AF5D2"
+			]
+			icon: {
+				id: "bassecour:carter_stellaire"
+			}
+			id: "29F39E374CFA7193"
+			rewards: [
+				{
+					id: "1678F9540B210BA0"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "06C5AD0D32FAB8DC"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:couveuse_stellaire"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"29F39E374CFA7193"
+			]
+			id: "2FCD5A5C83C84A1B"
+			rewards: [
+				{
+					id: "0055C914DB733C9A"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					count: 4
+					id: "2ED14F8F9A5A604F"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 3.0d
+			tasks: [
+				{
+					id: "6413012E13B84827"
+					item: {
+						count: 1
+						id: "bassecour:oeuf_stellaire"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"17F57A99DDB15ECB"
+			]
+			id: "370E8DB5637D1A8D"
+			rewards: [
+				{
+					id: "3970A58EBC86FB62"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "47E7C38354F7344C"
+					item: {
+						count: 1
+						id: "bassecour:stellarite_pickaxe"
+					}
+					type: "item"
+				}
+				{
+					id: "2F75186B6A3827EB"
+					item: {
+						count: 1
+						id: "bassecour:stellarite_axe"
+					}
+					type: "item"
+				}
+				{
+					id: "1500D8AC545F92A8"
+					item: {
+						count: 1
+						id: "bassecour:stellarite_shovel"
+					}
+					type: "item"
+				}
+				{
+					id: "7DD0B9AE6B5F9441"
+					item: {
+						count: 1
+						id: "bassecour:stellarite_hoe"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"17F57A99DDB15ECB"
+			]
+			id: "5AFE80E110C28DC6"
+			rewards: [
+				{
+					id: "261F44F811B80049"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "745B1D7ADE5EE30F"
+					item: {
+						count: 1
+						id: "bassecour:stellarite_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"17F57A99DDB15ECB"
+			]
+			id: "5DF73D8ACEA0148E"
+			rewards: [
+				{
+					id: "2503F23A77B95F25"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "heart"
+			size: 1.5d
+			tasks: [
+				{
+					id: "390FEA68960C4529"
+					item: {
+						count: 1
+						id: "bassecour:stellarite_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "5BE98F9A568D7A6F"
+					item: {
+						count: 1
+						id: "bassecour:stellarite_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "6B7FAF84A76269A9"
+					item: {
+						count: 1
+						id: "bassecour:stellarite_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "78FBADB2276BF43A"
+					item: {
+						count: 1
+						id: "bassecour:stellarite_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"5A901C3976711112"
+			]
+			id: "232D866997534A69"
+			optional: true
+			rewards: [
+				{
+					id: "00AA993BBFE4D792"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "71F6F0580E6250F4"
+					item: {
+						count: 1
+						id: "chicken_roost:c_bc_exotique"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7674366C2EBBAC9C"
+			]
+			id: "3DD5A39BCFA083A7"
+			optional: true
+			rewards: [
+				{
+					id: "67123553810CDB9E"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "16AE5E94E8CDF774"
+					item: {
+						count: 1
+						id: "chicken_roost:c_bc_stellarite"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 2.5d
+		}
+	]
+}

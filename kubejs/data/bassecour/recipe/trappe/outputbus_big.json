@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "modular_machinery_reborn:outputbus_reinforced"
+  },
+  {
+   "item": "bassecour:cupralite_plate"
+  },
+  {
+   "item": "bassecour:cupralite_plate"
+  },
+  {
+   "item": "bassecour:cupralite_plate"
+  },
+  {
+   "item": "bassecour:cupralite_plate"
+  }
+ ],
+ "result": {
+  "id": "modular_machinery_reborn:outputbus_big",
+  "count": 1
+ }
+}

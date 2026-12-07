@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " P ",
+  " R ",
+  " R "
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:acier_plate"
+  },
+  "R": {
+   "item": "bassecour:acier_rod"
+  }
+ },
+ "result": {
+  "id": "bassecour:acier_shovel",
+  "count": 1
+ }
+}

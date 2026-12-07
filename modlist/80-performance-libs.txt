@@ -1,0 +1,45 @@
+# Performance et bibliothèques
+mr:sodium client
+mr:iris client
+mr:sodium-extra client
+mr:reeses-sodium-options client
+mr:entityculling client
+mr:immediatelyfast client
+mr:modernfix
+mr:ferrite-core
+mr:lithium
+mr:noisium
+# retiré 2026-12-07 (instable avec beaucoup de mods) : mr:c2me-neoforge
+# retiré 2026-12-07 (risque avec machines moddées) : mr:servercore
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:alltheleaks
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:starlight-neoforge
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:entity-collision-fps-fix
+mr:badoptimizations
+mr:more-culling client
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:fastload
+mr:chunky
+mr:not-enough-crashes
+mr:crash-assistant
+mr:yeetus-experimentus
+mr:packet-fixer
+# mauvais slug Modrinth (2026-12-07) : mr:connectivity
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:smooth-chunk-save
+mr:let-me-despawn
+mr:get-it-together-drops
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:fix-gpu-memory-leak
+mr:dynamic-fps client
+mr:ok-zoomer client
+mr:sound-physics-remastered client
+mr:ambientsounds client
+mr:creativecore
+mr:better-advancements client
+# retiré 2026-12-07 (doublon de la carte FTB Chunks) : mr:xaeros-minimap
+# retiré 2026-12-07 (doublon de la carte FTB Chunks) : mr:xaeros-world-map
+# retiré 2026-12-07 (mod Fabric, demande Connector) : mr:continuity
+mr:lambdynamiclights client
+mr:fancymenu client
+mr:konkrete
+mr:owo-lib
+mr:fragmentum
+mr:melody
+mr:simply-tooltips

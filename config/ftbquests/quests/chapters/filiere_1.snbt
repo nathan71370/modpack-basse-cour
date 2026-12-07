@@ -1,0 +1,1421 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "filiere_1"
+	group: "22A4EC595D81C085"
+	icon: {
+		id: "minecraft:bricks"
+	}
+	id: "3F3B67DFD322E5A7"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"6CD119092CA29C11"
+			]
+			icon: {
+				id: "minecraft:bricks"
+			}
+			id: "1537339305EAEE99"
+			rewards: [
+				{
+					id: "23B519C88C7618A3"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "738244DF831C467D"
+					type: "checkmark"
+				}
+			]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1537339305EAEE99"
+			]
+			id: "16C2B10220379075"
+			rewards: [
+				{
+					id: "667CCB6E11064CEF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "2CC21B5CFA246F33"
+					item: {
+						count: 1
+						id: "bassecour:argile_refractaire"
+					}
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"16C2B10220379075"
+			]
+			id: "101D26A4B39AC127"
+			rewards: [
+				{
+					id: "27F4D85EF1091B34"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "1624D498012228A0"
+					item: {
+						count: 1
+						id: "bassecour:brique_refractaire"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"101D26A4B39AC127"
+			]
+			id: "58744DBB91EFE761"
+			rewards: [
+				{
+					id: "3ED36BED5DFFDADE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					count: 16L
+					id: "48E207CC2EB2299F"
+					item: {
+						count: 1
+						id: "bassecour:briques_refractaires"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"101D26A4B39AC127"
+			]
+			icon: {
+				id: "bassecour:matrice_plaque"
+			}
+			id: "581F0D1DC2BA736C"
+			rewards: [
+				{
+					id: "14F30AE73038E887"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3DD306C4107ADB96"
+					item: {
+						count: 1
+						id: "bassecour:matrice_plaque"
+					}
+					type: "item"
+				}
+				{
+					id: "3EE1E595D153FAFF"
+					item: {
+						count: 1
+						id: "bassecour:matrice_tige"
+					}
+					type: "item"
+				}
+				{
+					id: "2F283A95FAE07D80"
+					item: {
+						count: 1
+						id: "bassecour:matrice_engrenage"
+					}
+					type: "item"
+				}
+			]
+			x: -9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"1537339305EAEE99"
+			]
+			id: "2E7AE81AAF5A12C1"
+			rewards: [
+				{
+					id: "632CA6414ECC8E68"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "68055A31FFDD4E94"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:blueprint"
+					}
+					type: "item"
+				}
+			]
+			x: -9.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"58744DBB91EFE761"
+			]
+			id: "7E660E27526B637B"
+			optional: true
+			rewards: [
+				{
+					id: "1DB7E65D29C7E3C7"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 128L
+					id: "33A60B144070F77B"
+					item: {
+						count: 1
+						id: "bassecour:briques_refractaires"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"58744DBB91EFE761"
+			]
+			icon: {
+				id: "modular_machinery_reborn:inputbus_tiny"
+			}
+			id: "37042F964D027610"
+			rewards: [
+				{
+					id: "4555ED215BA3C5A7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "43768A3E8D15BAFA"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:inputbus_tiny"
+					}
+					type: "item"
+				}
+				{
+					id: "4D09A02CA23E927A"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:outputbus_tiny"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"37042F964D027610"
+			]
+			icon: {
+				id: "modular_machinery_reborn:fluidinputhatch_tiny"
+			}
+			id: "6064DB15A3D1C615"
+			rewards: [
+				{
+					id: "6FBFD2E5C97C530F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "28C53D7FE167DDB5"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:fluidinputhatch_tiny"
+					}
+					type: "item"
+				}
+				{
+					id: "1853F67381A1697B"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:fluidoutputhatch_tiny"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"37042F964D027610"
+			]
+			icon: {
+				id: "modular_machinery_reborn:inputbus_small"
+			}
+			id: "0BF7659DC5A35731"
+			rewards: [
+				{
+					id: "0876575D00E5505B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1A842A8E027EDDEE"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:inputbus_small"
+					}
+					type: "item"
+				}
+				{
+					id: "65F6E766661668F7"
+					item: {
+						count: 1
+						id: "modular_machinery_reborn:outputbus_small"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"1537339305EAEE99"
+			]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "01E28E49C0A8176D"
+			rewards: [
+				{
+					id: "0AE6C21A4A3D535C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "2A0CCF2689638762"
+					type: "checkmark"
+				}
+			]
+			x: -7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"1537339305EAEE99"
+			]
+			icon: {
+				id: "minecraft:hopper"
+			}
+			id: "291A841EBA619F15"
+			rewards: [
+				{
+					id: "5BE8A461F5C82DC9"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "49E241DB2E947D6E"
+					type: "checkmark"
+				}
+			]
+			x: -7.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"58744DBB91EFE761"
+			]
+			icon: {
+				id: "bassecour:briques_refractaires"
+			}
+			id: "6AD9E46A737D60A9"
+			rewards: [
+				{
+					id: "706F1383BD758862"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 25L
+					id: "62C04C1E25214D8E"
+					item: {
+						count: 1
+						id: "bassecour:briques_refractaires"
+					}
+					type: "item"
+				}
+				{
+					id: "7436FE91559BA4DB"
+					item: {
+						count: 1
+						id: "minecraft:clay"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6AD9E46A737D60A9"
+			]
+			icon: {
+				id: "minecraft:clay"
+			}
+			id: "00394AFB41988EFF"
+			rewards: [
+				{
+					id: "6764596397D65E6A"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0C31D19374FE8490"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:malaxeur"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"00394AFB41988EFF"
+			]
+			id: "17949CA66F044EF8"
+			rewards: [
+				{
+					id: "459007C02AD82A5B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "45615E2319B65858"
+					item: {
+						count: 1
+						id: "bassecour:argile_refractaire"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"00394AFB41988EFF"
+			]
+			icon: {
+				id: "bassecour:briques_refractaires"
+			}
+			id: "637E07828DE35D52"
+			rewards: [
+				{
+					id: "669512A25A2C6D3B"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 25L
+					id: "1974EC2E85849630"
+					item: {
+						count: 1
+						id: "bassecour:briques_refractaires"
+					}
+					type: "item"
+				}
+				{
+					id: "0DA01FBC75CC44C1"
+					item: {
+						count: 1
+						id: "minecraft:magma_block"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "14568BA9E55615CF"
+					item: {
+						count: 1
+						id: "minecraft:bricks"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"637E07828DE35D52"
+			]
+			icon: {
+				id: "minecraft:magma_block"
+			}
+			id: "05DDF688EE742CD1"
+			rewards: [
+				{
+					id: "1C44A554188615F2"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0102EB31D791E10D"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:four_chamotte"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"05DDF688EE742CD1"
+			]
+			id: "09D7E481DA49F84B"
+			rewards: [
+				{
+					id: "3D6B2FF03B92EBA5"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "5DB08D105A3C4B27"
+					item: {
+						count: 1
+						id: "bassecour:brique_refractaire"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"05DDF688EE742CD1"
+			]
+			icon: {
+				id: "bassecour:briques_refractaires"
+			}
+			id: "100CD5FE9AE9D3D8"
+			rewards: [
+				{
+					id: "56BB6EC00EDF9220"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 25L
+					id: "127939D42B832466"
+					item: {
+						count: 1
+						id: "bassecour:briques_refractaires"
+					}
+					type: "item"
+				}
+				{
+					id: "4D815FE8BCD5D309"
+					item: {
+						count: 1
+						id: "minecraft:iron_block"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"100CD5FE9AE9D3D8"
+			]
+			icon: {
+				id: "minecraft:iron_block"
+			}
+			id: "09C0BAF32C0171B1"
+			rewards: [
+				{
+					id: "7E2697F3E434C9FB"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4E008E1E28F7454A"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:concasseur"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"09C0BAF32C0171B1"
+			]
+			id: "6A41C1AEEDE70A1A"
+			rewards: [
+				{
+					id: "3B7DCD02D1E0218F"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "0729686E69C71798"
+					item: {
+						count: 1
+						id: "bassecour:fer_concasse"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"09C0BAF32C0171B1"
+			]
+			id: "470F04106D06E7B7"
+			rewards: [
+				{
+					id: "14A9C9AC9369A369"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "428D241AAF4986DC"
+					item: {
+						count: 1
+						id: "bassecour:cuivre_concasse"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"09C0BAF32C0171B1"
+			]
+			id: "6095E88CCD4936DA"
+			rewards: [
+				{
+					id: "672F5EA441BB3BCB"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "5EB14292F4AE2733"
+					item: {
+						count: 1
+						id: "bassecour:or_concasse"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"09C0BAF32C0171B1"
+			]
+			icon: {
+				id: "bassecour:briques_refractaires"
+			}
+			id: "33A45D562CC5E945"
+			rewards: [
+				{
+					id: "4D08FEAAED4C7C1B"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 33L
+					id: "3859F4BD736BD3A5"
+					item: {
+						count: 1
+						id: "bassecour:briques_refractaires"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1BE58DE0251697E5"
+					item: {
+						count: 1
+						id: "minecraft:magma_block"
+					}
+					type: "item"
+				}
+				{
+					id: "22CB6AFFA001CB3C"
+					item: {
+						count: 1
+						id: "minecraft:bricks"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"33A45D562CC5E945"
+			]
+			icon: {
+				id: "minecraft:magma_block"
+			}
+			id: "45523F4EA051EC13"
+			rewards: [
+				{
+					id: "4544AD8F3E4E71FF"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3CC6DF95F36DD8C0"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:bas_fourneau"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"45523F4EA051EC13"
+			]
+			id: "37BDF5100C68135C"
+			rewards: [
+				{
+					id: "2AD3823134E81321"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "03685E46F9E6B9A6"
+					item: {
+						count: 1
+						id: "bassecour:fonte_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"45523F4EA051EC13"
+			]
+			id: "24AD5B9F1DD5B1F9"
+			rewards: [
+				{
+					id: "7CDF3EFCF570DEED"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "12FCFB0BAA1469DE"
+					item: {
+						count: 1
+						id: "bassecour:laitier"
+					}
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"45523F4EA051EC13"
+			]
+			icon: {
+				id: "bassecour:briques_refractaires"
+			}
+			id: "31B080DD6D8A522F"
+			rewards: [
+				{
+					id: "6F13FFF462568505"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 33L
+					id: "2F0BB1F6F7F05986"
+					item: {
+						count: 1
+						id: "bassecour:briques_refractaires"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4F8461F27F200B66"
+					item: {
+						count: 1
+						id: "minecraft:anvil"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"31B080DD6D8A522F"
+			]
+			icon: {
+				id: "minecraft:anvil"
+			}
+			id: "0DA98039C8083D32"
+			rewards: [
+				{
+					id: "641A78DF65C98EB1"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "41DBE43E45CB9CFB"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:martinet"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0DA98039C8083D32"
+			]
+			id: "596F6E30261FCA66"
+			rewards: [
+				{
+					id: "6E085ED246A68323"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "66BD1396016CFD4A"
+					item: {
+						count: 1
+						id: "bassecour:fonte_plate"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"0DA98039C8083D32"
+			]
+			id: "7F009B38C20B46D2"
+			rewards: [
+				{
+					id: "5CD111736D0A6D86"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "4EF7E6FF18771B38"
+					item: {
+						count: 1
+						id: "bassecour:fonte_rod"
+					}
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"0DA98039C8083D32"
+			]
+			id: "0DD0D4DC4C25015A"
+			rewards: [
+				{
+					id: "7FEE9BB84AD5D07A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "2B1150419B5CAB97"
+					item: {
+						count: 1
+						id: "bassecour:fonte_gear"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"0DA98039C8083D32"
+			]
+			icon: {
+				id: "bassecour:briques_refractaires"
+			}
+			id: "2985AF894F808488"
+			rewards: [
+				{
+					id: "110C9AD8275E0EB3"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 113L
+					id: "4714C0849B32B209"
+					item: {
+						count: 1
+						id: "bassecour:briques_refractaires"
+					}
+					type: "item"
+				}
+				{
+					count: 36L
+					id: "74178B092A60E91E"
+					item: {
+						count: 1
+						id: "minecraft:magma_block"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "310C6BD5A999C963"
+					item: {
+						count: 1
+						id: "minecraft:bricks"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"1537339305EAEE99"
+			]
+			icon: {
+				id: "twilightforest:naga_scale"
+			}
+			id: "45731787F7995C59"
+			rewards: [
+				{
+					id: "2D4A542E599F3424"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					dimension: "twilightforest:twilight_forest"
+					id: "0F03454A41B6BA02"
+					type: "dimension"
+				}
+			]
+			x: 20.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"45731787F7995C59"
+			]
+			id: "2B7F2F0C9FE23BD8"
+			rewards: [
+				{
+					id: "3589BDD52FF45CA3"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "twilightforest:naga"
+					id: "4A435FA7389A1558"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 20.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"2B7F2F0C9FE23BD8"
+			]
+			id: "08817241BA88A8C0"
+			rewards: [
+				{
+					id: "7DBD3FCC2C29837E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "5A5AA193A5DCED99"
+					item: {
+						count: 1
+						id: "twilightforest:naga_scale"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"2985AF894F808488"
+				"08817241BA88A8C0"
+			]
+			icon: {
+				id: "minecraft:magma_block"
+			}
+			id: "147504CF4A6FA0A2"
+			rewards: [
+				{
+					id: "427EC691FEE04C42"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "282752F7BDFCDCA4"
+					item: {
+						components: {
+							"modular_machinery_reborn:machine": "bassecour:haut_fourneau"
+						}
+						count: 1
+						id: "modular_machinery_reborn:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"147504CF4A6FA0A2"
+			]
+			id: "30494AD93ADEFF96"
+			rewards: [
+				{
+					id: "332D77040E826350"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "5D11F53780F5E4BE"
+					item: {
+						count: 1
+						id: "bassecour:acier_brut"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"147504CF4A6FA0A2"
+			]
+			icon: {
+				id: "bassecour:fonte_plate"
+			}
+			id: "5EDFCA91BB430ADC"
+			rewards: [
+				{
+					id: "1AB28F23C4F7D975"
+					type: "xp"
+					xp: 500
+				}
+				{
+					count: 4
+					id: "1A587A505F3EB881"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					count: 64L
+					id: "27338884B062AF8F"
+					item: {
+						count: 1
+						id: "bassecour:fonte_plate"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "2178426AB5D195B3"
+					item: {
+						count: 1
+						id: "bassecour:fonte_gear"
+					}
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "26D1F20FC3073EFC"
+					item: {
+						count: 1
+						id: "bassecour:acier_brut"
+					}
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"596F6E30261FCA66"
+			]
+			id: "636109E2A39DE2AB"
+			rewards: [
+				{
+					id: "22F6563B7C4D34EA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "0C1CD07213817644"
+					item: {
+						count: 1
+						id: "bassecour:fonte_pickaxe"
+					}
+					type: "item"
+				}
+				{
+					id: "2F83C3D6212DE900"
+					item: {
+						count: 1
+						id: "bassecour:fonte_axe"
+					}
+					type: "item"
+				}
+				{
+					id: "218F5F7217A1361B"
+					item: {
+						count: 1
+						id: "bassecour:fonte_shovel"
+					}
+					type: "item"
+				}
+				{
+					id: "02355338CC4D0A49"
+					item: {
+						count: 1
+						id: "bassecour:fonte_hoe"
+					}
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"596F6E30261FCA66"
+			]
+			id: "2B6E8DEDF82E3034"
+			rewards: [
+				{
+					id: "0712FE21C2EEAFD0"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "35CEA274C565C2C8"
+					item: {
+						count: 1
+						id: "bassecour:fonte_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 26.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"596F6E30261FCA66"
+			]
+			id: "60D18618C279CAC8"
+			rewards: [
+				{
+					id: "5DA7E3A9F9544735"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "heart"
+			size: 1.5d
+			tasks: [
+				{
+					id: "46F68E3F5162CF33"
+					item: {
+						count: 1
+						id: "bassecour:fonte_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "5B1BEE7A7FC15AF8"
+					item: {
+						count: 1
+						id: "bassecour:fonte_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "4748BF98DD952BDE"
+					item: {
+						count: 1
+						id: "bassecour:fonte_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "477409AD94B6DF30"
+					item: {
+						count: 1
+						id: "bassecour:fonte_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 28.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"37BDF5100C68135C"
+			]
+			id: "1763F1BF3F799CBF"
+			optional: true
+			rewards: [
+				{
+					id: "52D0126225937626"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "62DED1A0056BBF72"
+					item: {
+						count: 1
+						id: "chicken_roost:c_bc_fonte"
+					}
+					type: "item"
+				}
+			]
+			x: 26.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"1537339305EAEE99"
+			]
+			id: "08236CD798CFFFBF"
+			optional: true
+			rewards: [
+				{
+					id: "2EAD4454CB1A79EC"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "15CB49C736AF48E6"
+					item: {
+						count: 1
+						id: "chicken_roost:c_bc_calcite"
+					}
+					type: "item"
+				}
+			]
+			x: 28.0d
+			y: 2.5d
+		}
+	]
+}

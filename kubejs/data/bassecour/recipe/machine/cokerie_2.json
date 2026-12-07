@@ -1,0 +1,56 @@
+{
+ "type": "modular_machinery_reborn:machine_recipe",
+ "machine": "bassecour:cokerie",
+ "time": 200,
+ "width": 176,
+ "height": 90,
+ "priority": 1,
+ "progressData": {
+  "position": {
+   "x": 86,
+   "y": 10
+  }
+ },
+ "requirements": [
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "tag": "bassecour:r/minecraft_logs_that_burn"
+    },
+    "count": 4
+   },
+   "position": {
+    "x": 8,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "output",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "minecraft:charcoal"
+    },
+    "count": 4
+   },
+   "position": {
+    "x": 116,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:fluid",
+   "mode": "output",
+   "fluid": {
+    "fluid": "bassecour:goudron",
+    "amount": 100
+   },
+   "position": {
+    "x": 134,
+    "y": 8
+   }
+  }
+ ]
+}

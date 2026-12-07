@@ -1,0 +1,37 @@
+{
+ "type": "modular_machinery_reborn:machine_recipe",
+ "machine": "bassecour:turbine",
+ "time": 100,
+ "width": 176,
+ "height": 90,
+ "priority": 1,
+ "progressData": {
+  "position": {
+   "x": 86,
+   "y": 10
+  }
+ },
+ "requirements": [
+  {
+   "type": "modular_machinery_reborn:fluid",
+   "mode": "input",
+   "fluid": {
+    "fluid": "bassecour:naphta",
+    "amount": 100
+   },
+   "position": {
+    "x": 8,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:energy_per_tick",
+   "mode": "output",
+   "amount": 1500,
+   "position": {
+    "x": 8,
+    "y": 66
+   }
+  }
+ ]
+}

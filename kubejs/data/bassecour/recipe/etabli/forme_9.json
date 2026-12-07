@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " P ",
+  "PCP",
+  " P "
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:fibre_carbone"
+  },
+  "C": {
+   "item": "bassecour:carter_polymere"
+  }
+ },
+ "result": {
+  "id": "bassecour:carter_composite",
+  "count": 4
+ }
+}

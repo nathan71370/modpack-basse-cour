@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " P ",
+  "PCP",
+  " P "
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:cupralite_plate"
+  },
+  "C": {
+   "item": "bassecour:carter_acier"
+  }
+ },
+ "result": {
+  "id": "bassecour:carter_cupralite",
+  "count": 4
+ }
+}

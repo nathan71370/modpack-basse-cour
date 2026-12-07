@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "bassecour:briques_refractaires"
+  },
+  {
+   "item": "minecraft:hopper"
+  }
+ ],
+ "result": {
+  "id": "modular_machinery_reborn:inputbus_tiny",
+  "count": 1
+ }
+}

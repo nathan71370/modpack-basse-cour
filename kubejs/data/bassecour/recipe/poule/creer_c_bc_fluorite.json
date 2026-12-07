@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "chicken_roost:c_lapis"
+  },
+  {
+   "item": "mekanism:fluorite_gem"
+  },
+  {
+   "item": "mekanism:fluorite_gem"
+  },
+  {
+   "item": "mekanism:fluorite_gem"
+  },
+  {
+   "item": "mekanism:fluorite_gem"
+  },
+  {
+   "item": "mekanism:fluorite_gem"
+  },
+  {
+   "item": "mekanism:fluorite_gem"
+  },
+  {
+   "item": "mekanism:fluorite_gem"
+  },
+  {
+   "item": "mekanism:fluorite_gem"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_bc_fluorite",
+  "count": 1
+ }
+}

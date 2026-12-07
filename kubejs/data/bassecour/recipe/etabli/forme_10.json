@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " P ",
+  "PCP",
+  " P "
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:stellarite_plate"
+  },
+  "C": {
+   "item": "bassecour:carter_composite"
+  }
+ },
+ "result": {
+  "id": "bassecour:carter_stellaire",
+  "count": 4
+ }
+}

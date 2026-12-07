@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "P P",
+  "PMP",
+  "PPP"
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:stellarite_plate"
+  },
+  "M": {
+   "item": "bassecour:module_stellaire"
+  }
+ },
+ "result": {
+  "id": "bassecour:stellarite_chestplate",
+  "count": 1
+ }
+}

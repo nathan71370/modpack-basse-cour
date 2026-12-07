@@ -1,0 +1,36 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "C0C",
+  "3X1",
+  "C2C"
+ ],
+ "key": {
+  "C": {
+   "item": "bassecour:carter_polymere"
+  },
+  "0": {
+   "item": "bassecour:polymere_plate"
+  },
+  "1": {
+   "item": "bassecour:puce"
+  },
+  "2": {
+   "item": "bassecour:polymere_plate"
+  },
+  "3": {
+   "item": "bassecour:puce"
+  },
+  "X": {
+   "item": "bassecour:module_chimique"
+  }
+ },
+ "result": {
+  "id": "modular_machinery_reborn:controller",
+  "count": 1,
+  "components": {
+   "modular_machinery_reborn:machine": "bassecour:assembleuse"
+  }
+ }
+}

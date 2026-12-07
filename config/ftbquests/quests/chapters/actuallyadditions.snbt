@@ -1,0 +1,995 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "actuallyadditions"
+	group: "00178C1792EB523E"
+	icon: {
+		id: "actuallyadditions:atomic_reconstructor"
+	}
+	id: "6DBE7BD304CF2FA6"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "627E3FFCE3E9DC5B"
+			rewards: [
+				{
+					id: "43AE6566792267AA"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 1
+					id: "1A3112831DFCD15F"
+					item: {
+						count: 1
+						id: "actuallyadditions:booklet"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 16L
+					id: "2268F475B09869F9"
+					item: {
+						count: 1
+						id: "actuallyadditions:black_quartz"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"627E3FFCE3E9DC5B"
+			]
+			id: "7E399764879334B8"
+			rewards: [
+				{
+					id: "57DAD09A9BCC9915"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					count: 4L
+					id: "489ABC67258A15BD"
+					item: {
+						count: 1
+						id: "actuallyadditions:iron_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "54CC7A4E1859BBC7"
+					item: {
+						count: 1
+						id: "actuallyadditions:wood_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7E399764879334B8"
+			]
+			id: "63A8E976AC892922"
+			rewards: [
+				{
+					id: "1A2FD53818B5E0B3"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1A7079CA5D2D55DE"
+					item: {
+						count: 1
+						id: "actuallyadditions:coal_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"7E399764879334B8"
+			]
+			id: "6698A816EA1C2D59"
+			rewards: [
+				{
+					id: "2082418FEC831F8A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "25C8FE9F992E27A1"
+					item: {
+						count: 1
+						id: "actuallyadditions:atomic_reconstructor"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6698A816EA1C2D59"
+			]
+			id: "3312073393DB5DAC"
+			rewards: [
+				{
+					id: "2BDBE5594E92C8F1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "63BF5CCD37D9B256"
+					item: {
+						count: 1
+						id: "actuallyadditions:restonia_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6698A816EA1C2D59"
+			]
+			id: "4182F2D4154F90C8"
+			rewards: [
+				{
+					id: "6C8B47C5F76728A6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "4853CFBDD11CD67F"
+					item: {
+						count: 1
+						id: "actuallyadditions:enori_crystal"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "271C2CA7BE547A1F"
+					item: {
+						count: 1
+						id: "actuallyadditions:palis_crystal"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "78AD3DDE1D91A9AD"
+					item: {
+						count: 1
+						id: "actuallyadditions:void_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6698A816EA1C2D59"
+			]
+			id: "208D572365660881"
+			rewards: [
+				{
+					id: "33C00758613157D0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1ECC39748202A7FA"
+					item: {
+						count: 1
+						id: "actuallyadditions:diamatine_crystal"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "172F5A3CB78D0033"
+					item: {
+						count: 1
+						id: "actuallyadditions:emeradic_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"6698A816EA1C2D59"
+			]
+			id: "031A065AD3BCC2C3"
+			rewards: [
+				{
+					id: "2A97C563D79EC75D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "752B42F9AB2327EA"
+					item: {
+						count: 1
+						id: "actuallyadditions:lens"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"031A065AD3BCC2C3"
+				"208D572365660881"
+			]
+			id: "0DBC118C2D2121D7"
+			optional: true
+			rewards: [
+				{
+					id: "60AC2CFC2A935795"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "554225660E3DC3EF"
+					item: {
+						count: 1
+						id: "actuallyadditions:lens_of_the_miner"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3312073393DB5DAC"
+			]
+			id: "350FEDFCFCE7B491"
+			rewards: [
+				{
+					id: "660BAD76D0F353D3"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "31247E449E720E44"
+					item: {
+						count: 1
+						id: "actuallyadditions:basic_coil"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"350FEDFCFCE7B491"
+			]
+			id: "272EC0825C30CCF5"
+			rewards: [
+				{
+					id: "076B25F72FF4EACB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "22E9C1035D5EF5B1"
+					item: {
+						count: 1
+						id: "actuallyadditions:advanced_coil"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"350FEDFCFCE7B491"
+			]
+			id: "485CAE9AE48FCC61"
+			rewards: [
+				{
+					id: "0F5518742E65ACCA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1A694023E1233581"
+					item: {
+						count: 1
+						id: "actuallyadditions:crusher"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"350FEDFCFCE7B491"
+				"4182F2D4154F90C8"
+			]
+			id: "34964273B007D0B1"
+			rewards: [
+				{
+					id: "4E65865571133980"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "42D3596937A47DB7"
+					item: {
+						count: 1
+						id: "actuallyadditions:powered_furnace"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"4182F2D4154F90C8"
+				"7E399764879334B8"
+			]
+			id: "2835A2F8903B8607"
+			rewards: [
+				{
+					id: "7FC1F5D00A652A1F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "20142D28AD10C3C5"
+					item: {
+						count: 1
+						id: "actuallyadditions:farmer"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"350FEDFCFCE7B491"
+				"4182F2D4154F90C8"
+			]
+			id: "6B03C01679312D60"
+			optional: true
+			rewards: [
+				{
+					id: "72873C9C4A7E9C4B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "71D81870791C9301"
+					item: {
+						count: 1
+						id: "actuallyadditions:coffee_machine"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"627E3FFCE3E9DC5B"
+			]
+			id: "25358003EE93D160"
+			rewards: [
+				{
+					id: "42C989F3B96C8D81"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "142E79F742C8650A"
+					item: {
+						count: 1
+						id: "actuallyadditions:canola"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"25358003EE93D160"
+				"272EC0825C30CCF5"
+			]
+			id: "0B3870ECAD831A5E"
+			rewards: [
+				{
+					id: "62981863B73811CD"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "40325858A5E72945"
+					item: {
+						count: 1
+						id: "actuallyadditions:canola_press"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"0B3870ECAD831A5E"
+			]
+			id: "730DDF3EB42ECF03"
+			rewards: [
+				{
+					id: "2940A02787A1EA35"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "540DF7239DF3DB09"
+					item: {
+						count: 1
+						id: "actuallyadditions:fermenting_barrel"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"730DDF3EB42ECF03"
+			]
+			id: "3D5E07FFF26F3F7B"
+			rewards: [
+				{
+					id: "72EB251B9E81E847"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0D01BEC8A3F47707"
+					item: {
+						count: 1
+						id: "actuallyadditions:oil_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"272EC0825C30CCF5"
+			]
+			id: "058B5C5A1D584E86"
+			rewards: [
+				{
+					id: "7FA0DE9C284A4081"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "37156AFC073F8C92"
+					item: {
+						count: 1
+						id: "actuallyadditions:laser_relay"
+					}
+					type: "item"
+				}
+				{
+					id: "7386B62697C4D8F6"
+					item: {
+						count: 1
+						id: "actuallyadditions:laser_wrench"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"058B5C5A1D584E86"
+			]
+			id: "12EF00966F1B20AE"
+			optional: true
+			rewards: [
+				{
+					id: "7E2C9812A9FE7917"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "70B12EF2FB176471"
+					item: {
+						count: 1
+						id: "actuallyadditions:laser_relay_item"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"272EC0825C30CCF5"
+				"4182F2D4154F90C8"
+			]
+			id: "161803200FA4C879"
+			rewards: [
+				{
+					id: "0914BD53D7246949"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7A67B61A79EAD80F"
+					item: {
+						count: 1
+						id: "actuallyadditions:drill_light_blue"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"161803200FA4C879"
+			]
+			id: "7CE8225A8491FBC9"
+			optional: true
+			rewards: [
+				{
+					id: "003DC0BE37A1FCBD"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7BA8825E98B9B6C2"
+					item: {
+						count: 1
+						id: "actuallyadditions:drill_upgrade_speed"
+					}
+					type: "item"
+				}
+				{
+					id: "2B7EC28FAFC2AA13"
+					item: {
+						count: 1
+						id: "actuallyadditions:drill_upgrade_three_by_three"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"272EC0825C30CCF5"
+			]
+			id: "5E946ED25836351D"
+			rewards: [
+				{
+					id: "58969FD25BA5DEC3"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "19EA8921C7DB0266"
+					item: {
+						count: 1
+						id: "actuallyadditions:energizer"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"272EC0825C30CCF5"
+			]
+			id: "6F95507E2283159B"
+			rewards: [
+				{
+					id: "0595F42114BB8276"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "117E1560E3A10652"
+					item: {
+						count: 1
+						id: "actuallyadditions:single_battery"
+					}
+					type: "item"
+				}
+				{
+					id: "18D8557FD225FA22"
+					item: {
+						count: 1
+						id: "actuallyadditions:double_battery"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"272EC0825C30CCF5"
+			]
+			id: "0BE8FE2AECA245CC"
+			rewards: [
+				{
+					id: "4DB6F4E401611A85"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "52756D66729E6784"
+					item: {
+						count: 1
+						id: "actuallyadditions:display_stand"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"6F95507E2283159B"
+				"0BE8FE2AECA245CC"
+			]
+			id: "659DC524B2460C2F"
+			rewards: [
+				{
+					id: "2C60DDBD931C1B16"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "70C4EB3FE245B28A"
+					item: {
+						count: 1
+						id: "actuallyadditions:empowerer"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"659DC524B2460C2F"
+			]
+			id: "2CE17260C5CCC7E1"
+			rewards: [
+				{
+					id: "1973D6A8F9B002CE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "36AEE7E1A7B4E8AD"
+					item: {
+						count: 1
+						id: "actuallyadditions:empowered_restonia_crystal"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2F7B6D6C6CC8814A"
+					item: {
+						count: 1
+						id: "actuallyadditions:empowered_enori_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2CE17260C5CCC7E1"
+				"208D572365660881"
+			]
+			id: "3BC9C6F85E83C781"
+			rewards: [
+				{
+					id: "1AE8C80A72414D90"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "33BED8034DB793CF"
+					item: {
+						count: 1
+						id: "actuallyadditions:phantom_itemface"
+					}
+					type: "item"
+				}
+				{
+					id: "59C20A6B1210E900"
+					item: {
+						count: 1
+						id: "actuallyadditions:phantom_connector"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"2CE17260C5CCC7E1"
+				"208D572365660881"
+			]
+			id: "64F6C059C7505838"
+			rewards: [
+				{
+					id: "4CD6B73B6D6F5A0D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "6AA3B2DC78B93BF3"
+					item: {
+						count: 1
+						id: "actuallyadditions:xp_solidifier"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"2CE17260C5CCC7E1"
+			]
+			id: "5E71DB5D8A67121E"
+			rewards: [
+				{
+					id: "281093FFED8DF0EB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2F66FD9A29312E65"
+					item: {
+						count: 1
+						id: "actuallyadditions:bio_reactor"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"2CE17260C5CCC7E1"
+			]
+			id: "7EBA82C5B46D3212"
+			optional: true
+			rewards: [
+				{
+					id: "5EAE6781799BDA7B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "38A7F16DA87E616A"
+					item: {
+						count: 1
+						id: "actuallyadditions:lava_factory_controller"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1A30303C0591B7E5"
+					item: {
+						count: 1
+						id: "actuallyadditions:lava_factory_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"2CE17260C5CCC7E1"
+				"161803200FA4C879"
+			]
+			id: "5D131E12103202FE"
+			rewards: [
+				{
+					id: "4B96551537A68098"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "39AB4120489305A4"
+					item: {
+						count: 1
+						id: "actuallyadditions:vertical_digger"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4182F2D4154F90C8"
+				"5E946ED25836351D"
+			]
+			id: "08A4BA5DE4463F4D"
+			optional: true
+			rewards: [
+				{
+					id: "4E5C919C26E90125"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "4443ED144FD8A502"
+					item: {
+						count: 1
+						id: "actuallyadditions:ring_of_magnetizing"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+	]
+}

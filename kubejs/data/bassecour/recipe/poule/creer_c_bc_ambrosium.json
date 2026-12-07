@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "chicken_roost:c_glowstone"
+  },
+  {
+   "item": "aether:ambrosium_shard"
+  },
+  {
+   "item": "aether:ambrosium_shard"
+  },
+  {
+   "item": "aether:ambrosium_shard"
+  },
+  {
+   "item": "aether:ambrosium_shard"
+  },
+  {
+   "item": "aether:ambrosium_shard"
+  },
+  {
+   "item": "aether:ambrosium_shard"
+  },
+  {
+   "item": "aether:ambrosium_shard"
+  },
+  {
+   "item": "aether:ambrosium_shard"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_bc_ambrosium",
+  "count": 1
+ }
+}

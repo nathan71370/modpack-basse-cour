@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BBB"
+ ],
+ "key": {
+  "B": {
+   "item": "bassecour:brique_refractaire"
+  }
+ },
+ "result": {
+  "id": "bassecour:matrice_plaque",
+  "count": 1
+ }
+}

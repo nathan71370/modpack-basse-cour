@@ -1,0 +1,69 @@
+{
+ "registryName": "bassecour:forge_stellaire",
+ "localizedName": "Stellar Forge",
+ "color": "#FF4A3F66",
+ "structure": {
+  "machine_key": "m",
+  "pattern": [
+   [
+    "aaaaa",
+    "accca",
+    "accca",
+    "accca",
+    "accca",
+    "accca",
+    "aaaaa"
+   ],
+   [
+    "acmca",
+    "cxxxc",
+    "cxxxc",
+    "cxxxc",
+    "cxxxc",
+    "cxxxc",
+    "accca"
+   ],
+   [
+    "accca",
+    "cxxxc",
+    "cxxxc",
+    "cxxxc",
+    "cxxxc",
+    "cxxxc",
+    "accca"
+   ],
+   [
+    "accca",
+    "cxxxc",
+    "cxxxc",
+    "cxxxc",
+    "cxxxc",
+    "cxxxc",
+    "accca"
+   ],
+   [
+    "aaaaa",
+    "accca",
+    "accca",
+    "accca",
+    "accca",
+    "accca",
+    "aaaaa"
+   ]
+  ],
+  "keys": {
+   "a": "bassecour:carter_composite",
+   "c": {
+    "not": false,
+    "ingredient": [
+     "bassecour:carter_composite",
+     "#modular_machinery_reborn:itembus",
+     "#modular_machinery_reborn:fluidhatch",
+     "#modular_machinery_reborn:energyhatch",
+     "#modular_machinery_reborn:parallelhatch"
+    ]
+   },
+   "x": "minecraft:end_stone_bricks"
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "type": "modular_machinery_reborn:machine_recipe",
+ "machine": "bassecour:raffinerie",
+ "time": 400,
+ "width": 176,
+ "height": 90,
+ "priority": 2,
+ "progressData": {
+  "position": {
+   "x": 86,
+   "y": 10
+  }
+ },
+ "requirements": [
+  {
+   "type": "modular_machinery_reborn:fluid",
+   "mode": "input",
+   "fluid": {
+    "fluid": "bassecour:goudron",
+    "amount": 4000
+   },
+   "position": {
+    "x": 8,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:fluid",
+   "mode": "input",
+   "fluid": {
+    "fluid": "bassecour:vapeur",
+    "amount": 2000
+   },
+   "position": {
+    "x": 26,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:fluid",
+   "mode": "output",
+   "fluid": {
+    "fluid": "bassecour:naphta",
+    "amount": 2000
+   },
+   "position": {
+    "x": 116,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:fluid",
+   "mode": "output",
+   "fluid": {
+    "fluid": "bassecour:lubrifiant",
+    "amount": 1000
+   },
+   "position": {
+    "x": 134,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "output",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:brai"
+    },
+    "count": 4
+   },
+   "position": {
+    "x": 152,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:energy_per_tick",
+   "mode": "input",
+   "amount": 240,
+   "position": {
+    "x": 8,
+    "y": 66
+   }
+  }
+ ]
+}

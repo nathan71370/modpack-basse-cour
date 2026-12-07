@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PP ",
+  "PR ",
+  " R "
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:stellarite_plate"
+  },
+  "R": {
+   "item": "bassecour:acier_rod"
+  }
+ },
+ "result": {
+  "id": "bassecour:stellarite_axe",
+  "count": 1
+ }
+}

@@ -1,0 +1,53 @@
+# Confort, interface, quêtes
+mr:jei
+cf:ftb-quests-forge
+cf:ftb-teams-forge
+cf:ftb-library-forge
+cf:ftb-chunks-forge
+cf:ftb-ultimine-forge
+cf:ftb-essentials
+cf:ftb-xmod-compat
+# introuvable en 1.21.1 NeoForge (2026-12-07) : cf:item-filters
+mr:sophisticated-storage
+mr:sophisticated-backpacks
+mr:sophisticated-core
+mr:sophisticated-storage-in-motion
+# mauvais slug Modrinth (2026-12-07) : mr:inventory-sorter
+mr:mouse-tweaks
+mr:controlling
+mr:searchables
+mr:jeed
+mr:just-enough-resources-jer
+mr:just-enough-professions-jep
+mr:polymorph
+mr:crafting-tweaks
+mr:carry-on
+mr:clumps
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:fast-leaf-decay
+mr:toast-control
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:inventory-hud-forge
+mr:patchouli
+mr:guideme
+mr:simple-voice-chat
+mr:paxi
+mr:default-options
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:configured
+# mauvais slug Modrinth (2026-12-07) : mr:catalogue
+mr:spark
+mr:ping-wheel
+mr:trashslot
+mr:shulkerboxtooltip
+# retiré 2026-12-07 (doublon de JEI) : mr:emi
+mr:placebo
+mr:balm
+mr:architectury-api
+mr:cloth-config
+mr:kotlin-for-forge
+mr:geckolib
+mr:bookshelf-lib
+# retiré 2026-12-07 (doublon de FTB Chunks) : mr:open-parties-and-claims
+mr:global-packs
+mr:cucumber
+mr:tips
+cf:inventory-sorter
+cf:catalogue

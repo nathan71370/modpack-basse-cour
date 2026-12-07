@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "chicken_roost:c_slime"
+  },
+  {
+   "item": "bassecour:polymere"
+  },
+  {
+   "item": "bassecour:polymere"
+  },
+  {
+   "item": "bassecour:polymere"
+  },
+  {
+   "item": "bassecour:polymere"
+  },
+  {
+   "item": "bassecour:polymere"
+  },
+  {
+   "item": "bassecour:polymere"
+  },
+  {
+   "item": "bassecour:polymere"
+  },
+  {
+   "item": "bassecour:polymere"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_bc_polymere",
+  "count": 1
+ }
+}

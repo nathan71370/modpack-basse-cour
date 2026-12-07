@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "chicken_roost:c_iron"
+  },
+  {
+   "item": "bassecour:fonte_ingot"
+  },
+  {
+   "item": "bassecour:fonte_ingot"
+  },
+  {
+   "item": "bassecour:fonte_ingot"
+  },
+  {
+   "item": "bassecour:fonte_ingot"
+  },
+  {
+   "item": "bassecour:fonte_ingot"
+  },
+  {
+   "item": "bassecour:fonte_ingot"
+  },
+  {
+   "item": "bassecour:fonte_ingot"
+  },
+  {
+   "item": "bassecour:fonte_ingot"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_bc_fonte",
+  "count": 1
+ }
+}

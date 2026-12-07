@@ -1,0 +1,44 @@
+{
+ "type": "modular_machinery_reborn:machine_recipe",
+ "machine": "bassecour:concasseur",
+ "time": 60,
+ "width": 176,
+ "height": 90,
+ "priority": 1,
+ "progressData": {
+  "position": {
+   "x": 86,
+   "y": 10
+  }
+ },
+ "requirements": [
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "tag": "bassecour:r/c_cobblestones"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 8,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "output",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "minecraft:gravel"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 116,
+    "y": 8
+   }
+  }
+ ]
+}

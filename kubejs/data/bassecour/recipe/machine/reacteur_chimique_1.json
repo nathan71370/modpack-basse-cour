@@ -1,0 +1,63 @@
+{
+ "type": "modular_machinery_reborn:machine_recipe",
+ "machine": "bassecour:reacteur_chimique",
+ "time": 160,
+ "width": 176,
+ "height": 90,
+ "priority": 2,
+ "progressData": {
+  "position": {
+   "x": 86,
+   "y": 10
+  }
+ },
+ "requirements": [
+  {
+   "type": "modular_machinery_reborn:fluid",
+   "mode": "input",
+   "fluid": {
+    "fluid": "bassecour:naphta",
+    "amount": 500
+   },
+   "position": {
+    "x": 8,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "minecraft:gunpowder"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 26,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:fluid",
+   "mode": "output",
+   "fluid": {
+    "fluid": "bassecour:resine",
+    "amount": 500
+   },
+   "position": {
+    "x": 116,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:energy_per_tick",
+   "mode": "input",
+   "amount": 120,
+   "position": {
+    "x": 8,
+    "y": 66
+   }
+  }
+ ]
+}

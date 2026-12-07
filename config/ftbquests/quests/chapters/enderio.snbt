@@ -1,0 +1,1066 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "enderio"
+	group: "00178C1792EB523E"
+	icon: {
+		id: "enderio:void_chassis"
+	}
+	id: "0EBFE34DB64ABB10"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			id: "674FC626A214BFAF"
+			rewards: [
+				{
+					id: "1098FEF95A1B5BBA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 16L
+					id: "5B63AD36F7613BFB"
+					item: {
+						count: 1
+						id: "enderio:grains_of_infinity"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"674FC626A214BFAF"
+			]
+			id: "42EE43FA4A26B879"
+			rewards: [
+				{
+					id: "1672F2C0C778D91B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "74C2BD5C52297253"
+					item: {
+						count: 1
+						id: "enderio:conduit_binder"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"674FC626A214BFAF"
+			]
+			id: "6AD10716BE855329"
+			rewards: [
+				{
+					id: "651EF2D043EBCFC1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "111D041E82A5542E"
+					item: {
+						count: 1
+						id: "enderio:yeta_wrench"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"674FC626A214BFAF"
+			]
+			id: "26551E1ACDA88808"
+			rewards: [
+				{
+					id: "4797CAE76C63B21E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "7B8283C4E7968343"
+					item: {
+						count: 1
+						id: "enderio:basic_capacitor"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"674FC626A214BFAF"
+			]
+			id: "1A24FF07F5C9A12C"
+			rewards: [
+				{
+					id: "56BC8E046B04FAB1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					count: 3L
+					id: "3209B6E16A175A7D"
+					item: {
+						count: 1
+						id: "enderio:void_chassis"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1A24FF07F5C9A12C"
+				"26551E1ACDA88808"
+			]
+			id: "0A119A7173CC1A8C"
+			rewards: [
+				{
+					id: "6859B1E057EF3599"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "2393932A04D46D4D"
+					item: {
+						count: 1
+						id: "enderio:stirling_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"26551E1ACDA88808"
+			]
+			id: "5F05F9D6CB82869D"
+			rewards: [
+				{
+					id: "50D06F1FFC9FEBBD"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7F2F3DB18C8C59A6"
+					item: {
+						count: 1
+						id: "enderio:basic_capacitor_bank"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"0A119A7173CC1A8C"
+			]
+			id: "5350758E7842F316"
+			rewards: [
+				{
+					id: "310F6B66C499D3FD"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "72DEF36A2BCFC047"
+					item: {
+						count: 1
+						id: "enderio:alloy_smelter"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0A119A7173CC1A8C"
+			]
+			id: "6BB532D1CB3E253F"
+			rewards: [
+				{
+					id: "73BE47F6EAD36DC1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "6DF429F69906DF53"
+					item: {
+						count: 1
+						id: "enderio:sag_mill"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6BB532D1CB3E253F"
+				"1A24FF07F5C9A12C"
+			]
+			id: "37A7FB9148B5136D"
+			optional: true
+			rewards: [
+				{
+					id: "5F605835E5657912"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2A132913AFCB31A2"
+					item: {
+						count: 1
+						id: "enderio:crafter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"5350758E7842F316"
+			]
+			id: "2665AF231CC252A6"
+			rewards: [
+				{
+					id: "149F9A4AC98CB1A0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "3D1F790F8BB107E8"
+					item: {
+						count: 1
+						id: "enderio:conductive_alloy_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5350758E7842F316"
+			]
+			id: "6F69C1D4FD1B395E"
+			rewards: [
+				{
+					id: "6E68DF17AC317275"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "22711E9AAAC192F2"
+					item: {
+						count: 1
+						id: "enderio:redstone_alloy_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5350758E7842F316"
+			]
+			id: "501FFAEE14322335"
+			rewards: [
+				{
+					id: "7CA197C4B7C46E86"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5E7A17E9D67B14B5"
+					item: {
+						count: 1
+						id: "enderio:pulsating_alloy_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"2665AF231CC252A6"
+			]
+			id: "7FE4038FC65C7BB9"
+			rewards: [
+				{
+					id: "73B5D2305422A0AF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "6FDAC4A52B8BD0AA"
+					item: {
+						count: 1
+						id: "enderio:energetic_alloy_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7FE4038FC65C7BB9"
+			]
+			id: "3AD607CF4970EC2E"
+			rewards: [
+				{
+					id: "1F01D9D076F9C177"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 8L
+					id: "08BBAF7E00475496"
+					item: {
+						count: 1
+						id: "enderio:vibrant_alloy_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5350758E7842F316"
+			]
+			id: "29252E3D14DD04FA"
+			rewards: [
+				{
+					id: "7CE09D67CD17E851"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "191BBA002B062A3F"
+					item: {
+						count: 1
+						id: "enderio:dark_steel_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"29252E3D14DD04FA"
+			]
+			id: "39883DFB43C61145"
+			optional: true
+			rewards: [
+				{
+					id: "5FA7480D19C49EC0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5C9BF5FF3BA5A328"
+					item: {
+						count: 1
+						id: "enderio:dark_steel_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"29252E3D14DD04FA"
+			]
+			id: "520FEAE1A2A006F8"
+			optional: true
+			rewards: [
+				{
+					id: "2E68BE1E67637921"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1055A971B433F8CE"
+					item: {
+						count: 1
+						id: "enderio:enchanter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"29252E3D14DD04FA"
+			]
+			id: "0CC6EBCA155D957C"
+			rewards: [
+				{
+					id: "2C24D5C111BB76D4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5CF9CE7B671FBB90"
+					item: {
+						count: 1
+						id: "enderio:end_steel_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"26551E1ACDA88808"
+				"7FE4038FC65C7BB9"
+			]
+			id: "07E37F2F6DD3BBEF"
+			rewards: [
+				{
+					id: "1E4E5D003C670BA6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "3A8E90CF160A2875"
+					item: {
+						count: 1
+						id: "enderio:double_layer_capacitor"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"07E37F2F6DD3BBEF"
+				"3AD607CF4970EC2E"
+			]
+			id: "6C283DCC70112214"
+			rewards: [
+				{
+					id: "3020FA78F1635F75"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "05271BBEE3C4B8B7"
+					item: {
+						count: 1
+						id: "enderio:octadic_capacitor"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"5F05F9D6CB82869D"
+				"07E37F2F6DD3BBEF"
+			]
+			id: "4C9C9A09DCA65DEE"
+			rewards: [
+				{
+					id: "4E546B08B43EDDB1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "40E88947A91DDE94"
+					item: {
+						count: 1
+						id: "enderio:advanced_capacitor_bank"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"6BB532D1CB3E253F"
+				"26551E1ACDA88808"
+			]
+			id: "5B83FAA5B78C4283"
+			rewards: [
+				{
+					id: "061339263F8A8373"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 3L
+					id: "7B340CC2DAEDC3F0"
+					item: {
+						count: 1
+						id: "enderio:photovoltaic_plate"
+					}
+					type: "item"
+				}
+				{
+					id: "14183F53E099E7C3"
+					item: {
+						count: 1
+						id: "enderio:energetic_photovoltaic_module"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"1A24FF07F5C9A12C"
+				"2665AF231CC252A6"
+			]
+			id: "17BD20C5A159AD63"
+			rewards: [
+				{
+					id: "339377BBE5511A57"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2E1748E4EE88E41C"
+					item: {
+						count: 1
+						id: "enderio:wired_charger"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"2665AF231CC252A6"
+				"42EE43FA4A26B879"
+			]
+			icon: {
+				id: "enderio:conduit_binder"
+			}
+			id: "7A941BE399880C3C"
+			rewards: [
+				{
+					id: "443EBCDE237E9C3F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "16D3F06084DEB66A"
+					item: {
+						components: {
+							"enderio:conduit": "enderio:energy"
+						}
+						count: 1
+						id: "enderio:conduit"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"7A941BE399880C3C"
+				"501FFAEE14322335"
+			]
+			icon: {
+				id: "enderio:basic_item_filter"
+			}
+			id: "2FB01C49AFB50BED"
+			rewards: [
+				{
+					id: "37CDA0FA9933A4F5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "573F9C8ED39345A3"
+					item: {
+						components: {
+							"enderio:conduit": "enderio:item"
+						}
+						count: 1
+						id: "enderio:conduit"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"7A941BE399880C3C"
+			]
+			icon: {
+				id: "enderio:clear_glass"
+			}
+			id: "7E9A75D64E28CD5A"
+			rewards: [
+				{
+					id: "2C2A3CEA9A3BE095"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "72CE90B57E55A896"
+					item: {
+						components: {
+							"enderio:conduit": "enderio:fluid"
+						}
+						count: 1
+						id: "enderio:conduit"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"501FFAEE14322335"
+			]
+			id: "6BB4DD5B7660431A"
+			rewards: [
+				{
+					id: "39E45AA8EDD166B5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1D6F7F52D6AE3063"
+					item: {
+						count: 1
+						id: "enderio:pulsating_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6BB4DD5B7660431A"
+				"42EE43FA4A26B879"
+			]
+			id: "5D9845CC3913B8FC"
+			rewards: [
+				{
+					id: "1A61079709BFEC8A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "64365983FF86823C"
+					item: {
+						count: 1
+						id: "enderio:travel_anchor"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"5350758E7842F316"
+			]
+			id: "4BD077B8EDA60D17"
+			rewards: [
+				{
+					id: "70ECA9212970AD43"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "1A9D4B9582EBE034"
+					item: {
+						count: 1
+						id: "enderio:soularium_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4BD077B8EDA60D17"
+			]
+			id: "65AA6B664D3B612C"
+			rewards: [
+				{
+					id: "3E53E015EF17B7DC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					count: 2L
+					id: "1AB4F2B5FB6598B1"
+					item: {
+						count: 1
+						id: "enderio:ensouled_chassis"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4BD077B8EDA60D17"
+			]
+			id: "7549E505D62703C8"
+			rewards: [
+				{
+					id: "2D817504010A0419"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2D174BA3003479AF"
+					item: {
+						count: 1
+						id: "enderio:soul_vial"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"65AA6B664D3B612C"
+			]
+			id: "326D70FD87D7833F"
+			rewards: [
+				{
+					id: "1833B04E3A604515"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "07203D0914D1642E"
+					item: {
+						count: 1
+						id: "enderio:slice_and_splice"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"326D70FD87D7833F"
+			]
+			id: "5E590A24A3A34132"
+			rewards: [
+				{
+					id: "5B7F3172DAD72FD3"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "496F6DB025D41CC5"
+					item: {
+						count: 1
+						id: "enderio:z_logic_controller"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"5E590A24A3A34132"
+				"7FE4038FC65C7BB9"
+			]
+			id: "4C943BCDAFA6FC8B"
+			rewards: [
+				{
+					id: "00FD3DA5CC5EA14B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5FE555EA5A300B57"
+					item: {
+						count: 1
+						id: "enderio:soul_binder"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4C943BCDAFA6FC8B"
+				"3AD607CF4970EC2E"
+			]
+			id: "1CF25EF26E84C974"
+			rewards: [
+				{
+					id: "2F70B0DA43974F26"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "14AA4E76861CA059"
+					item: {
+						count: 1
+						id: "enderio:ender_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"1CF25EF26E84C974"
+				"5D9845CC3913B8FC"
+				"29252E3D14DD04FA"
+			]
+			id: "081A19D861E7DF10"
+			rewards: [
+				{
+					id: "4787D28760AB5B4D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "760E7B9D47080D1B"
+					item: {
+						count: 1
+						id: "enderio:staff_of_travelling"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4C943BCDAFA6FC8B"
+				"7549E505D62703C8"
+			]
+			id: "1562B6985960E117"
+			rewards: [
+				{
+					id: "5932E1AEA9F03852"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "757AADFB0267266F"
+					item: {
+						count: 1
+						id: "enderio:powered_spawner"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5E590A24A3A34132"
+				"6BB4DD5B7660431A"
+			]
+			id: "0BFB2CB6F9885EE2"
+			optional: true
+			rewards: [
+				{
+					id: "4750C1B7B84E470A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "0336A31C8D2B4F4C"
+					item: {
+						count: 1
+						id: "enderio:farming_station"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -2.0d
+		}
+	]
+}

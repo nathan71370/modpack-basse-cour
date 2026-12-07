@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "chicken_roost:c_iron"
+  },
+  {
+   "item": "twilightforest:steeleaf_ingot"
+  },
+  {
+   "item": "twilightforest:steeleaf_ingot"
+  },
+  {
+   "item": "twilightforest:steeleaf_ingot"
+  },
+  {
+   "item": "twilightforest:steeleaf_ingot"
+  },
+  {
+   "item": "twilightforest:steeleaf_ingot"
+  },
+  {
+   "item": "twilightforest:steeleaf_ingot"
+  },
+  {
+   "item": "twilightforest:steeleaf_ingot"
+  },
+  {
+   "item": "twilightforest:steeleaf_ingot"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_bc_steeleaf",
+  "count": 1
+ }
+}

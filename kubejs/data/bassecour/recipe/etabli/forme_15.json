@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "WGW",
+  "GRG",
+  "WGW"
+ ],
+ "key": {
+  "W": {
+   "tag": "minecraft:logs"
+  },
+  "G": {
+   "item": "bassecour:fonte_gear"
+  },
+  "R": {
+   "item": "minecraft:redstone_block"
+  }
+ },
+ "result": {
+  "id": "industrialforegoing:machine_frame_pity",
+  "count": 1
+ }
+}

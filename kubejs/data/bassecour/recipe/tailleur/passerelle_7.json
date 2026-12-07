@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "bassecour:coke_bc"
+ },
+ "result": {
+  "id": "immersiveengineering:coal_coke",
+  "count": 1
+ }
+}

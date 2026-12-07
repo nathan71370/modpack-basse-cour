@@ -1,0 +1,3700 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/almostunified/debug.json"
+hash = "435ad46870d033c8652097d64c6ec592907e5ab6f1877240532a6a1743d4fca5"
+
+[[files]]
+file = "config/almostunified/duplicates.json"
+hash = "b70f57eadf6eec0ce43acd4c441f08feac1432826e04cb8e2736a73997c20c08"
+
+[[files]]
+file = "config/almostunified/placeholders.json"
+hash = "43733b207b9f0238c7a5bec47f19e8fd5bec80499b286e0ac4994671702dfed9"
+
+[[files]]
+file = "config/almostunified/startup.json"
+hash = "37f013c49586db025c17f9fa6657c6f239e0169ebc97ef682ff114a2ede43c5e"
+
+[[files]]
+file = "config/almostunified/tags.json"
+hash = "3f0d92c8abaf95a68ff79bb2ef9169fd598500070de7e5a616b755f9c5123e6f"
+
+[[files]]
+file = "config/almostunified/unification/materials.json"
+hash = "8c71d00046744d4245cfceab563c7af6088d6cd71c641f8d7fa558d33c577514"
+
+[[files]]
+file = "config/defaultoptions/options.txt"
+hash = "1834422a5c493d7aa98cd9d5f240d69eb73a196e7fadfe4dab991f966f7668e1"
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "93188df0df69a961c6d4c15f33d0efa3bcf5ca7a8cdaea62039709d70d59ddee"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/actuallyadditions.snbt"
+hash = "74ff5b114d1281a63c3069519b7bcc8698cab8e557a635316722e54deb780865"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ad_astra.snbt"
+hash = "1b7442157352d0f004577b55bb3217952ee61605b36f7ef4f10ccf105fb6f7fa"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ae2.snbt"
+hash = "5d05aa0fd58ec0e0074e65896fbb5f095a4148945fc7e8380e12c5e6257e827f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/aether.snbt"
+hash = "3106625ea7edef38457caa245d18f00a2e02084e68a8a7fb3c74cc57d5543111"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/apotheosis.snbt"
+hash = "d4674e83835cadde5bc26d6889b80c4285087a5e9ef931d1ad224c68599472a5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
+hash = "06ab36e6545ee2fae88003ff617537ba52be513042c4ad8d27fe0d4e9debb77e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/basse_cour.snbt"
+hash = "79b8e2ff8a251122d4ec3254a237afe0d682a0d02c49c6db99d9f49d1144a263"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bestiaire.snbt"
+hash = "df2df03f6e77830327320f7eb2790c33453835683fd3518df8672b5ae4a3a639"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bienvenue.snbt"
+hash = "63f97cc4f288aef0be582875410c6b726b3530600e1c405e8b7d9ebf301e7b7d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bumblezone.snbt"
+hash = "8d349941572d26d81bd6a53fc6966614714a1b6b022b4531a0a3a14d7e09bc00"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/cataclysm.snbt"
+hash = "6ed65b197a27c64c59b97d341ea35fa2205e8b7c70506737b0a7b3c678d10c2d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/construction.snbt"
+hash = "473934dc05b858dfb7de15e3672ae540a6c2863d56092a147ae90b20ab14956a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create.snbt"
+hash = "024ee37859b98c9bd389bad5178ac88f5a8cc86e6cedbc62da4e6d2ad7afa943"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/cuisine.snbt"
+hash = "8c760e49377fd944ffae3c2e416fce23c5c5c64fbc2922d69be12f33311f647c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/deeperdarker.snbt"
+hash = "80e1a382c5b4740b5a0d619118d2117e325aa26f28ed7832dac48e8e97377d12"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/eidolon.snbt"
+hash = "4856a1d94ce1b40917a0f8bde4f1634ea075c4d18a36c655411be18f6b12ac43"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/enderio.snbt"
+hash = "5160fa9eb5b86bcc62dc7c85fc50cbd31ae4d27abab8e40d0b35e3efc9000c2e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/energie.snbt"
+hash = "c0ad69289d43758f176958982a8e4887fca34fee46c29f1b9f510dd233148a7b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/equipement.snbt"
+hash = "45b08adc657892c70379faa994b2284e942929b2afd468a74de2fe28b764df48"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/evilcraft.snbt"
+hash = "4a458bbd64620bd3d9c1bf80bcecc1b49cf4d3efce9e9b06ae7ed50a4ce15a40"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/filiere_1.snbt"
+hash = "92c0efdf862ce39cdae272ec90b13339a28f4641d2793834210e56cdfb6c0fbd"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/filiere_2.snbt"
+hash = "807faa87de9ca17185ac7e2d72e27052711cc0797038c6fd8501eb56dec8fa41"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/filiere_3.snbt"
+hash = "2a7534dcd83608cf6fe8fc9b14d68f4b9e9341a7ba79b3ee0e5f607cbd52a0e3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/filiere_4.snbt"
+hash = "4c603962252128063014e68634823de8655ff46287a47e7e894a0786e520ff1a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/filiere_5.snbt"
+hash = "4679ac800ae11860b8349d20c7fc27b53874ccc9db38192886535c79600ea137"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/filiere_6.snbt"
+hash = "37006b5c67be3e83e115b7f7c89c0143dfb4921f3b1ef499cdd80f33d89fdf6b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/forbidden_arcanus.snbt"
+hash = "9dca85e2ec783d499fad27cf9fb470ca97e9de59feb0dce905613d047dac3d45"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/immersiveengineering.snbt"
+hash = "bc2d1a22ca43f0a3f9204f85bcb270fa84af17f9df727c5dd1b2b935504712d4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/industrialforegoing.snbt"
+hash = "6457973419c246d50bf9af288be1dea4b629d097c7391fc7be2d6701a2c20214"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/integrateddynamics.snbt"
+hash = "a2a523ed5d1deb870a838f44e6d00547776262c30a6be337d504b46edb7a763a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/irons_spellbooks.snbt"
+hash = "e794b5f5fd52bfced8b4dbb32255ba2646313b3e1dd8c0b6b5404eaa09e1dcf7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/justdirethings.snbt"
+hash = "27ba580af9516b36f944ea62fda7603acd78745ac776737f6803a774701f3d3b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/logistique.snbt"
+hash = "7d27e8caa219e7f8b5ccaf2f5e6eab6253df2f68ca678c46e9dafe264bd29c67"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mahoutsukai.snbt"
+hash = "59a0c9993412cfb446b13316af4f6819d6c5daeba0e56a554f5b3ec1fb204ad4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/malum.snbt"
+hash = "2b72b6f1436a5f7a4ef94ec4b6ad59b91ed6d0bf6d3ae0eeb4b831654c368d08"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mekanism.snbt"
+hash = "cb5f4cf8f1ebdec4bfd819e1d05f101bf42bb03389557e9c6b2a04d4eaa62f08"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/modern_industrialization.snbt"
+hash = "b3be03629fbcb497dfbe1b24629e586a71a83a0fa918feea8cfdb21e4ebefd1c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/monde.snbt"
+hash = "7d3b218b8e20402edec976b4bdbb9d8cc9529dcd80d5ab9b6ebbb12212187aca"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/naturesaura.snbt"
+hash = "d55acbc8301476953e8b36c61f43e55a09c726e0023647dc805be2d968e3531b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/occultism.snbt"
+hash = "886563af6f0a2e61c2222d018fd362c15f99ccef5ae78765fa214aa5d4be156b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/oritech.snbt"
+hash = "1465978cd3176a98a2f000f8d50c46484f35bb87f9410a7eb5ee820bab3cc2b2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/pneumaticcraft.snbt"
+hash = "32eb0c2270f1f92b4b2fba930ab5907450e139a9bd8c82a5bf05d43a8c30686b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/rangement.snbt"
+hash = "00c2c90cdc4fbfa4532e1934803e7f8b0287bdcd0b07e39d39dd9f8d3d6a3924"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/silentgear.snbt"
+hash = "f755bf1bd8c284861f92ded8050342ec20aa8aa1480ec70770635f34c25a2143"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/theurgy.snbt"
+hash = "35fdf26f2c0d4c4e514ac313758bee4c0479364eb7e78c6607aef4c8f432a824"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/twilightforest.snbt"
+hash = "75f6b4a24cc793676153074115e04be7f9879701a9a7cd19d3b5e21f186ba1f1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/undergarden.snbt"
+hash = "ec9cc22de3a047759e0cfc252cde7af9f8564e47035e88928592e01c6941d6b2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/voyage.snbt"
+hash = "9039e736bd1c524fcce26cf7061f79531e7fd21d770f0840dac324c6f78015c3"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "39197a034e458b63f06ec2af81629e6f24639a7d6b56b26a8c91c13f7c3e5933"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "9850f2ca885466be0b07883e36414c1a693ea2efec92e1b3f9801da7702069a1"
+
+[[files]]
+file = "config/ftbquests/quests/lang/fr_fr.snbt"
+hash = "39f6698e3735bc7fe89325e64c94453dcd650263af4217d985c8eeb9c677bfe3"
+
+[[files]]
+file = "config/modular_machinery_reborn/base/fluid_hatch.toml"
+hash = "37d0024c8bca0807f586fc5b100a0a772822d124b368443b814523adf17cdb15"
+
+[[files]]
+file = "crlib/custom/bassecour.json"
+hash = "53d47e02a6a99a98237b39e4413a1f6f2f9468fa32d50ea50c1469c6ee0408da"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/block/bloc_bobine.png"
+hash = "b605c2c4dedecdd83af94f8a7b698fbd2677838e2a5a30eca84055543af412c3"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/block/briques_refractaires.png"
+hash = "a7e80b621df37aac1509b170a44decef041693e7c6f41475dd4757891126ddd7"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/block/carter_acier.png"
+hash = "600ac652aeb27b27642125650ccf87eb5d08d778338f9687936ab69d79b2501d"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/block/carter_composite.png"
+hash = "3365e2bc690470d2d0de32886def2749175ed77b2dd86fc170b976107792f41b"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/block/carter_cupralite.png"
+hash = "5225a485890c842eba4beb85f72925b736c0b44a4d7c2750f9d9ab78f91c7df5"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/block/carter_fonte.png"
+hash = "6d30e8ad22c19846cfe1f958a7b172a1b0265bd4b80c29515a94eb472f2b37e9"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/block/carter_polymere.png"
+hash = "1708601c35ff062df5f1bbb2e3341551f71d676e0110363f05438c7a5839dbb2"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/block/carter_stellaire.png"
+hash = "cf3fe885ee9c1d4b625cc35375d029b550ba6bed33582f96da226a1957598a97"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/acier_axe.png"
+hash = "a3fa94a2ee5149423d83bda3ae1d928e16a5b9c838f901abf999482a2aaec013"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/acier_boots.png"
+hash = "2ecb2071a62d5a940dc6687b618724c2a698292d71b0551f3d34a7c7e87a0e4b"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/acier_brut.png"
+hash = "ebc3d31e898dd4f5206a6892fadd02bb890433ee790c6e81f8cb75103f6522a4"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/acier_chestplate.png"
+hash = "38400d3150b0edfdc34111a6150bf6dac7d2b2bd075101487d0deccb9ace4887"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/acier_gear.png"
+hash = "a07307fdddbb4ecb75dee837d472e83ff37e72b4def834c72d892dc86aafac6a"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/acier_helmet.png"
+hash = "d568350770cf6b0c279b3b2102e179c4e9561b2457de44bf8ef3e2f725d82bdf"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/acier_hoe.png"
+hash = "b41bf2be6e12b3b1e825562be0dd96101672b05477e70c6436ef046cedc0a314"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/acier_ingot.png"
+hash = "5c8de3e859bec1289bbbc1e4a672da940c8533020af46403e7ba444fbb0658d0"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/acier_leggings.png"
+hash = "fe67f3870da2acc1012c2d302e8b95c3b3181c86756f909cf850d1b9a3d2759e"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/acier_pickaxe.png"
+hash = "17375ca581408ec42b1c5cd9adbe8420bb89f954e66a4c3254420b262f0a42ab"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/acier_plate.png"
+hash = "9066bc07c6fdb1eff14a9ecd842293f758ea89285545d046e8a22355cb6785a2"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/acier_rod.png"
+hash = "15bb289d0e482a35241230e3ef747916369593cfd823191162650df0ce01c634"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/acier_shovel.png"
+hash = "b43d33b078b9b32eb7d9ff6f8b62f0bd827596b6affcb53fcb1c0a5b2b85e40a"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/acier_sword.png"
+hash = "bd7671873e08e906effed660ed283aeaceffd6db00f7ca4c081cb37a64fe7615"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/argile_refractaire.png"
+hash = "7d3e2297a6c956800c63cdfb8f63474bf784c5decaff3a99646d955c22a0a22a"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/bobine.png"
+hash = "4ef4d4c6678ac385338760671461ab40db6df28f3115243bef672915cb236ab7"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/brai.png"
+hash = "3ba61d83bf6be2a30b046303280e26f11c70b034684f568bbd1c91fe5249dd5e"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/brique_refractaire.png"
+hash = "5f6921d1a2164c5c9332281c1f01183914b1d7cdd33045121627a00d251df489"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/cable_isole.png"
+hash = "6a310c181a7f910f35fb488a73e8eb2ae5b94efb7bc46467d6c9f8c76fa53968"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/coke_bc.png"
+hash = "d49c02dac295fa2bad2ed66a69adbb126ea3f356cf9778f3baf23a644efa7db6"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/composite_axe.png"
+hash = "f6d89f76f54af0a71931403863e109c6ab5700f40f0acd940ded2a6ce399c967"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/composite_boots.png"
+hash = "530515847ae2b3830bfadf6a8a357d76900acf10fa5f7c39865cfcd1d2b83732"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/composite_chestplate.png"
+hash = "c8c7b511d182c7b72e3e0fa58d9601bf8c56e76d16423ef944b893f166f5ce8b"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/composite_helmet.png"
+hash = "7dbc667d02d8fcb24c4ae587caa3c202ac8a8090db1bae0b8b9fc8434c4ed8ed"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/composite_hoe.png"
+hash = "6b8013e841ea187255756042ddd334cb5823667cd100b47cb18f3d33c2072cd8"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/composite_leggings.png"
+hash = "1fa1f1d7c40c7a3317645331058efcc378aba90524ead7db81ba790a6564cd58"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/composite_pickaxe.png"
+hash = "f35be61004f761cfcb9a649fb52aa1c8fbc36f389457caab2e158c0ed2381dfb"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/composite_shovel.png"
+hash = "5a8036c451e9b9c8edb6aca07f648c2b5998ed4cfdc245792ae47578094542d3"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/composite_sword.png"
+hash = "31e94e6ecb3fb506e8b1cc4d51263bbcf16b0d77f5766c005856c8df8399d0ed"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/cuivre_concasse.png"
+hash = "4473ece853f82797d1c21bf3f84431f045fdae21f2f1fa7c9bd7547f606c7b46"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/cupralite_axe.png"
+hash = "2d6dc02572fffdde3322de4ae63531221abe7c7fc189269c0bafc3842e1737ed"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/cupralite_boots.png"
+hash = "f17ae0a2e5c8c5cd4a8b79b10cde2de8128cee610947e50dde9455def4fe72de"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/cupralite_chestplate.png"
+hash = "347b928449ae885271b09876d76e80641532b5e55375f7528c88c7eb87fc8492"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/cupralite_helmet.png"
+hash = "ac59ff6568dba804670a63df6eef6ad0f29b0efa02511f78306e3467b9cf9f6c"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/cupralite_hoe.png"
+hash = "ef6e90d86a4640f36a5f955f798459ca743ca9d5f50b169dc2da4a1292b24882"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/cupralite_ingot.png"
+hash = "b3db232bf4904829e5af737bae98ff88c31f6e6b8cdd067156c1d22f56da9d46"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/cupralite_leggings.png"
+hash = "8bd0230f2ca152d5705e58b8fa812c54e07c3b764bc994038f888df2df0c713e"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/cupralite_pickaxe.png"
+hash = "d76a9d05c1afe2d3f10dcb04a150f581f20d27d715512b14e61a231f440a4e5c"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/cupralite_plate.png"
+hash = "c97aefcc9411c0c6dcc03ad3bfc258ed06a35eaad98f6162f42f8d6e995ebbbd"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/cupralite_shovel.png"
+hash = "8e1e29c590723cab3b0634f9a27e11abdb8b49203da10f0cf2391315a95e9330"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/cupralite_sword.png"
+hash = "9963552799b48ac45a2631cf72a172a5ca3f6e7f5b22a43e91e8dcf1364de623"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/cupralite_wire.png"
+hash = "9eda6688a907ce0f4e3d3ee879e9fe008f420427295dc529ccbf2c2baa84c4f7"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/fer_concasse.png"
+hash = "18a63b29da955d721c0dac030bcde3b3130e674d654b3744b5081593c2799ca1"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/fibre_carbone.png"
+hash = "b297f1df4f7c5dda057b156d1ccc95997c264946fd7551c9c7d80c18036e6895"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/fonte_axe.png"
+hash = "5d756139047329c005757f2a1f4d07ad1820f267359300fdf3803648ee7d9194"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/fonte_boots.png"
+hash = "717eb818ff0be7cceb28756f36a48bb894f740ac2a43fb2e71fc0725174dbab3"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/fonte_chestplate.png"
+hash = "44fdb72bb064ecd82a3ab49c49d0b028da4a9c994a79bed762a7206a4f4cb471"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/fonte_gear.png"
+hash = "f04fc1a8dcd765c0ecf7a3d0223aa921fdf89417272e6699ccfa28734ba615de"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/fonte_helmet.png"
+hash = "eea3c3e401efc17d85aa8ffc332235e82dbcbf120fc0ef29ffdbac31b83dd898"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/fonte_hoe.png"
+hash = "07f5685f45045e195069d70cfa3d3ed0f3ca1b9976c353f5f9c3e790cafaf023"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/fonte_ingot.png"
+hash = "c831b365840b4e46f16d975cf64091c23cdc234fdbe9992431ce9ac5e78ba0e0"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/fonte_leggings.png"
+hash = "3831f67b852f4587d69e02c6a60f4bb3d8a443c7a1bc1d0284bc362306568ae0"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/fonte_pickaxe.png"
+hash = "e3c74ce646c56e5999fe72f72a6bf31a1e662d852673d298cd8c4570d4da5ad4"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/fonte_plate.png"
+hash = "dddfcbb2c76e73d3b532d806ef5eaa2a2050e2d890afd2a507418ec32756c5a5"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/fonte_rod.png"
+hash = "875dce99b1a470c33bbf75e211c5107dec7335b53752cd0e14206cb19b68cfb1"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/fonte_shovel.png"
+hash = "46f32e35c7470debce0052f33345448c88f6c61b27285646a805fe37685938bd"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/fonte_sword.png"
+hash = "caf20c9d87a23e2c99aa8c0492c45ddb564fdae833feacd4e9255a9a6a401c8a"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/galette.png"
+hash = "aa399ae6d27df6db3e74d159fdc08528ea6caa2d851626daa2137abbbee0de87"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/joint.png"
+hash = "886a31357fdba1a0bcb52e851c7a793dc560ea47ba487143cc3fc3b8845145a9"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/laitier.png"
+hash = "2b271b899c5480f527c14fdc3495728d4a462a8e84d3111aa704ebed096228eb"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/lingot_monocristal.png"
+hash = "3a45c3602092c180e02521acfca7f55baf42694dd61924c5141fcac5431af06c"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/matiere_exotique.png"
+hash = "98f901d65158d3d18bcb7d59a10319d878a4602ac7fd1855cfd7b71f0ede4860"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/matrice_engrenage.png"
+hash = "85b5aa64b2e2f127ddc3a1989d964d3771ac72706dafd1399d40b39f2ef7aaa8"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/matrice_fil.png"
+hash = "012af6334de2618582dd22f172b54a23972115e160f843795c85110f9b3479c5"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/matrice_plaque.png"
+hash = "65f3d87824d98c68bbba0393a8ec6800094181c04f5058fd7ce35b6dbf17500d"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/matrice_tige.png"
+hash = "4df4e4b8034b3926f216660ca20fc394903f37f39cdeb15f55ddef2ce80eb7a2"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/module_chimique.png"
+hash = "8835c4326699bee1684b97c3a0e0ecd2bc7362287fa3a78c4a9817a01d8775ba"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/module_electrique.png"
+hash = "d8a7d1523f6ec222f42f647434c6b0f8758d3264862d3824725002c3356c7ae4"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/module_logique.png"
+hash = "b956664999221001638cb3b36fc28d84aa9ba9a4df7be2fe6525cde41bf020c1"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/module_mecanique.png"
+hash = "5c04c7eb1def07b0b4a4dfe0b92b910113f1a0e628d5f395368af1386407cfe0"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/module_stellaire.png"
+hash = "46269e4a15896d01ec6ee19723077b7b175935db5ca7721dec05bfd80babf58e"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/moteur.png"
+hash = "32309252722a4048c410bbc232e70df9a6f432652d1849148df39115b3c90f7d"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/oeuf_stellaire.png"
+hash = "af70965836430e393075adcd64c6236fc89bf58d94b254f0697c01677cd54c43"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/or_concasse.png"
+hash = "d598e25527e47e397700b6558bd594ad1a89dc2bd7ce81c37611816ef28beeb3"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/polymere.png"
+hash = "220282f48fd0cf2fd16e9d2d20ec08ff9a96e1195f336a5e940208fdc5d1b84d"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/polymere_plate.png"
+hash = "4d09a227830d82ffe088cbeb11debfab03daa8bd78eba34f5acfbcdb074e57de"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/processeur.png"
+hash = "35da1373bc8dff72281468ef54368be4823de05433126bcd5c5c0393ce5094de"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/puce.png"
+hash = "38f2931abfcb499fe337f207ab5bfdcc4bcd0ad2ce03269cf5b40ff7b334ae13"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/silicium_pur.png"
+hash = "bfdcec65a44a11abcf6a98c6d922f6e411b95a79e70e36a9bccaf20ec307edb9"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/stellarite_axe.png"
+hash = "82962d46e539eae26af62e5a3d273ef405db3a12356d749dae79c0158ab88300"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/stellarite_boots.png"
+hash = "22f30c8a604159fcd6f88b06105c2e50d2920b00c81b5f08db337776975476ef"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/stellarite_chestplate.png"
+hash = "eb1c440e5878ed9a854760b4a062f36e64d2f5e3a9d53fdef55f7e9de42ad923"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/stellarite_helmet.png"
+hash = "4120c0e32fdda8bac39801e91cd1ea4f50eb44d101f91441d3de849edf9ab7be"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/stellarite_hoe.png"
+hash = "8670ccbf8b584adf05fad4742a2396493daa616e9612e01fa17688351710dcd0"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/stellarite_ingot.png"
+hash = "d56a6693962f818365e9b755082dbd605c1a8fd27a25f4dc063d5442f8d69520"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/stellarite_leggings.png"
+hash = "f4826a985380f6aa799bc725263920d90dba0bbccfa85dcaeabc8b57c5568eb9"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/stellarite_pickaxe.png"
+hash = "51e5886d86e584324e33a96cd26718fb001d3ae635fe8ce72d169acef0de03c0"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/stellarite_plate.png"
+hash = "ce1caf6ee997b7468c596665686595675624d851bd35e10602dd21f0dbd3df96"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/stellarite_shovel.png"
+hash = "081c5dc59fd329e1fc3e568d34825df9be1303c4eec8507ffe12c15de6377eaa"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/item/stellarite_sword.png"
+hash = "269ace6603c94c8e47ac9aa0896ad72644370d12c0ca1f4bb5b72906e98ce218"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/models/armor/acier_layer_1.png"
+hash = "f9ec7c70c3514bdb1a0a94c97137742de29e826d4a145a03e0c70dfbd3c930bb"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/models/armor/acier_layer_2.png"
+hash = "835117c39c1b1b22fb4006dc1298a7da0ae51ace6c73e5a948e5ceee07211ce4"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/models/armor/composite_layer_1.png"
+hash = "121f799b52aa4e72744914ff34ccb04865ccbde7d0cb27b55828f3f6d0e0481e"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/models/armor/composite_layer_2.png"
+hash = "71e3b7cb0c9c2722cd7bca81f037bffe8ee3e50e69c1c42700815a2f00824128"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/models/armor/cupralite_layer_1.png"
+hash = "9949cfe2ed806df6b51f9c6892caa3300ff298977c71f598eeb95c81d3937ec2"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/models/armor/cupralite_layer_2.png"
+hash = "8f764acd7c521bd0a273adc1af08e4e6dee82081ea078ce3907b18849d4bdadf"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/models/armor/fonte_layer_1.png"
+hash = "599a69e9ebbea97898efdaf9d496a19ed9c6b4b20268e33df9786414e12f1004"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/models/armor/fonte_layer_2.png"
+hash = "4adca0fc6494460234c3a2a16b19df7e30021993e378083203dfa4a0687baa81"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/models/armor/stellarite_layer_1.png"
+hash = "4c993524046b7124ec82d83c53cda303bf28be8708adfe6ff2e4470d344e9266"
+
+[[files]]
+file = "kubejs/assets/bassecour/textures/models/armor/stellarite_layer_2.png"
+hash = "a01820737c24c86ba9af0ddf89fa83e153d895d10372e40366ff95f325454a78"
+
+[[files]]
+file = "kubejs/client_scripts/bassecour_langue.js"
+hash = "f269fc661bcf8f7ff96abcdec2aecf21280b678853465f78f50f6d16786acebb"
+
+[[files]]
+file = "kubejs/client_scripts/bassecour_masques.js"
+hash = "3f776910259839552ae425bf4b5c0779467868816a2f6506d5fb42f61a4fda30"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/accelerateur.json"
+hash = "78fe1f1f32a8f37141c0a958747d295ebfff79ecde10656a13ac932173403102"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/acierie.json"
+hash = "366755c552080f7b238d4d39b157f4336a6ae786260f40e05fc1c25fc8efed83"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/assembleuse.json"
+hash = "ae58018b81b4d7ae82c923d961e985d27a1c8c3b73875f269d1329cff9b71e80"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/atelier_electromecanique.json"
+hash = "5d2f8028fb1c22ac2cb978a6830c167ddd32148530cc9bdc3c50f4b0b1b4e97d"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/autoclave.json"
+hash = "87f04d7c0f9a73d9f616c4b07af7dfc1451dd66cd3fd8e3cf0eb8b70d93e74db"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/bas_fourneau.json"
+hash = "8f8c19c16e6b0dbfdb0f802a9e91568c68f188fd9f1e71cff6d75ee79713fb8d"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/bobineuse.json"
+hash = "f4e6861353968c59b23ae6d94d5e4b0e3d93e56ac927aeebb8c2cb7fe1b8d5ad"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/chambre_plasma.json"
+hash = "cd89c0b8b8495b7338de3a35d85c86c17cf0fbc2e39eacd1700472af39e7d0d2"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/chaudiere.json"
+hash = "9f3dc6978e3a1425f9706b18a4064ca269dd7da9fe0458d287ce62cd26359fa5"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/cokerie.json"
+hash = "97bc7bb71509f97172e4ead71fbe3c95cba687074ad82e2e73bcc35f82cfff75"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/colonne_distillation.json"
+hash = "af4b2b55679565c9b24f6b4eb3257ba540d9f96f2047fb8a40c739747bd5eddd"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/colonne_fractionnement.json"
+hash = "24fe4003d521210c62f14c79a84ea72ebfaeaa0823c51253820668eac7fb6b97"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/concasseur.json"
+hash = "3cf5c66bdc3d2ea5b1ea80fb5ad350b2b6b06815a4a5dcb5635bba2892c8fdff"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/convertisseur.json"
+hash = "96a2857e499ba2c59c80e3778ff085a0b24158b3f081e1a9734413c3faedd3a2"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/couveuse_stellaire.json"
+hash = "40c996917dca0c5d6e1fa9d273a3be57fe893dcf90ea2f69c11a96ae39868153"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/craqueur.json"
+hash = "05a5733f6d3b09865d951c5df6edb9242958d1394db3c80ac9caa9027dbd9344"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/cuve_electrolyse.json"
+hash = "ac0ebfb4a40415cdf9b82466948ac82329eae3ce11e650b8f499c27ed55e6b8e"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/extrudeuse.json"
+hash = "868e442c46eaaf97f8bd7442f273d3c143615dadeb24e14081421eaff6b7ee70"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/fonderie_puces.json"
+hash = "e09212f8a3ddce01b3f98395fce9142e3827a44bf1c578c22d56ab4edafcacc8"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/forge_stellaire.json"
+hash = "507c39175e432f8b9dfba3265671aad2da6bbb9253851af332706d7a693463bf"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/four_arc.json"
+hash = "bcc7721255353fbd079b951ae0deff4033cfacf5d5ffab232789f6f7ad899d69"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/four_chamotte.json"
+hash = "c1ad26a561cf44400feaa072f57ec1357cf6d579550c8a7d6683183ac2f846e3"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/graveur.json"
+hash = "4dcc0b0e291a61a7e8231531f2feeda18e75d8df2d68b0bb695adf1b06e75cf7"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/haut_fourneau.json"
+hash = "83ec3ef4719c8e1109b3aa74b4e63873333e4f9d23ec0bb725d356dc84f4c4fb"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/laminoir.json"
+hash = "6e0a67f11126d4d245194f9afcc7645212d7416baaa1c94f1a1e335c69c60891"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/malaxeur.json"
+hash = "55b6baddb144a9ad173d5e897df58445d889ddcf6555bdaa15bf15fb84d9e6dc"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/martinet.json"
+hash = "bf80c560c00c72c077b05be82cb9e0bce85c745e4bae851a2fb57fb27a54d8ce"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/purificateur.json"
+hash = "49f153b1a7cf48a65344f4865c73b97fd921e04196c7148ccdf4367af52e214a"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/raffinerie.json"
+hash = "fa7459b1c05757095db2b2b077719da8df70e633f9cf700f5ca2d6536dc52221"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/reacteur_chimique.json"
+hash = "b0497fdc323f7f9093d6806efbe0d19322c4e7a14b8e558ab79dd24223ad321e"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/scie_diamant.json"
+hash = "7de9c4bbe330f4fa6e1e27868bbd71dc3150659e16112694b69b115bb297b6a0"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/tireuse_cristal.json"
+hash = "f49acdac6952317aa8474c1120629d848dde23839d9b6acfd6be2ba38e3be1f1"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/trefilerie.json"
+hash = "52645fb773ef646598ff78c96167a45ecb6bdfe24b0680ffcd77b46e2c3a67a3"
+
+[[files]]
+file = "kubejs/data/bassecour/machines/turbine.json"
+hash = "09f0456a856f64a2a2221efb053ad73b73c50a4a505ec28befeff83b45ea1a3c"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/accelerateur.json"
+hash = "9936763877ec9c16268a3a49122d0f663cd0fdc2fcb56147bd384a013b09cc68"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/acierie.json"
+hash = "1633fcff44dd0dc12ab105a0cc1059cb77a607d4aded0c0bdb745118dd85c4cf"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/assembleuse.json"
+hash = "1c19ebfd83c5080b1b1dbb0eaaff70b7feffb83e868933bddf66810e88fa8597"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/atelier_electromecanique.json"
+hash = "568435193833c44fd242952d5a05be424e696e6d7de9b261b3073c7b31fc4009"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/autoclave.json"
+hash = "cee9ac1dbe8b115da2ab8c32514792568ff92de17b5a12e17a11cd5601174438"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/bas_fourneau.json"
+hash = "e2ec40b7d71db8e6e1708b7cff9490950561dc4777fe865074c6d251df896df6"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/bobineuse.json"
+hash = "80d28f84150918a190e18b31fac215b4d932d65813c60dc9a87c99b4f2afea1b"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/chambre_plasma.json"
+hash = "42ee0a2d90b96c531986799efa50f68dd2acf6f583ff2ec957e58c3d9639450d"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/chaudiere.json"
+hash = "2356308abe1b3bb1b7a8705f82b3ab594fa18f413ba3eed7d97f66a028f16015"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/cokerie.json"
+hash = "22ab2ad6b8e9a85c41286488095da355abb14d895cc1e67c8078c417e8b13573"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/colonne_distillation.json"
+hash = "fa750d796af68c179fda80fc4a463d0248decdd5fc483b0c3e508383e28a01b6"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/colonne_fractionnement.json"
+hash = "f676d58611576c81a3c9e7a95d8a0b63cc675fb4ecf8424fadb6f8132b442af5"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/concasseur.json"
+hash = "85c4116710ff60652bd99186d6cbb72fad239d2c1a254a2c241a7b1fe887e1b1"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/convertisseur.json"
+hash = "b0726b3078b2a3434a63743683e65dc4b3450cbd476965121508a4cb72d34794"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/couveuse_stellaire.json"
+hash = "9948892134fa9b929b0983e61a4b86a981dd33674c07a3592ea3fd98bf76d90b"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/craqueur.json"
+hash = "ba9725b70fd01f42f5f13d130da5d613cd538fed8b89072a8941cdc8349ad96d"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/cuve_electrolyse.json"
+hash = "fb98215d5ea02f160b87b1122e836b4b17d240740eb5e190e8440ac01c17a347"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/extrudeuse.json"
+hash = "0bd2369957f49a28fdea631494ad20cd39b55f9f0ab514225ddbf35c483397c9"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/fonderie_puces.json"
+hash = "137dab7f8a03036a2e70ac31fcd72959955ba040c1bdb6897bb1a363230f29c1"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/forge_stellaire.json"
+hash = "b993db2661a04d6e72eea79706b14d6ddf91c042d4ae098c3077a3d5a6b3f8bd"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/four_arc.json"
+hash = "a61954b6cd0d66e7a981440e3691f267f5ad964024c35ff3c006a991981bed44"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/four_chamotte.json"
+hash = "87cf8a8a6894d9b041027d4dff66035f8a005b65fc31e5ce03c06d0562facdb8"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/graveur.json"
+hash = "91f38b9c6c4eb537bf60317d6e69edc15e1e59873959c02e4cb12bc7ffa4c66f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/haut_fourneau.json"
+hash = "e8b65078e5b88fc8136ddc170fbe9373acf1a29e7e6f2ddaa6810864a04ffd55"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/laminoir.json"
+hash = "2393c91d39636837bbd1d48655c61ae471268db59c204d0c9adfde47958f8770"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/malaxeur.json"
+hash = "595c455b272c4621262cbb3a043f649dee2c21b80a0d9aa66738ea4a59dccfb2"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/martinet.json"
+hash = "e257421e45a957d2cf28b3eac883a6e3fc6a55c3a32c02c0e1989c5676fcd999"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/purificateur.json"
+hash = "dad0635b9b686ae107682f9f40a32a78a77cc2d7130ce2083dccaf9bdc21c0fc"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/raffinerie.json"
+hash = "b8f66c998328168125c50acc591c8be5fb3c75efbc3aec1d55242cf8df5233c7"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/reacteur_chimique.json"
+hash = "b4ac19c868ca89422521f143c5b62493186972889448a265ccb149ee9d7f7a69"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/scie_diamant.json"
+hash = "b3cd8c48f58ca17714e2e091da9c2cbbc5b382098ffe40a7e3cce59b3f52cec8"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/tireuse_cristal.json"
+hash = "7139d2066460a2a6554f2bafc210a64b37cccbea62ca31b0d778ec898b2417ff"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/trefilerie.json"
+hash = "cf74319b354f6b94e188ddd5a5afd3d689179567f168fb83fcddca9a847af5aa"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/controleur/turbine.json"
+hash = "69e2afe4f6b8305debfdddaeac6292f3ddab2f411a83f7926e25c02b3e539440"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/acier_axe.json"
+hash = "3cb2758434283d55ce30df67beac3b5207b297bd5b0702b20b6191582c2b3571"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/acier_boots.json"
+hash = "65eebfe021654a34e93496d9985b58ff6b4ce5fcb1a66943ea50f5e233f058da"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/acier_chestplate.json"
+hash = "d4c1891e5f601797e9a4511aba5dd5297007595d88297c1b8023109ae1996621"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/acier_helmet.json"
+hash = "51e275779638ba208984e0fc3972584fb74a6f28a174b60fdddc210b61b83907"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/acier_hoe.json"
+hash = "0c113c41b08cd96dd68c1533a7442755c4f5b8be6f722989571065932e1c398d"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/acier_leggings.json"
+hash = "fb4e723920fe2ef0db16a7622eeb870f42be504140a3c106dad8a964c1b8dddf"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/acier_pickaxe.json"
+hash = "2263e1b7c0c0f69cf50038612b34ed38142058cf8c2306e6b2b7e81101e5dcfb"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/acier_shovel.json"
+hash = "0e5dd981b27c5fb75fe003dd4753fe195f4e500037efe0369681605e078ddbcf"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/acier_sword.json"
+hash = "90daeefbfbb9caa77054dbd8d85014cccbaa4cd4bc651ed0fe31cb0427cdf673"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/composite_axe.json"
+hash = "6afa619a913393e7446408582da97a6800b12d1bcbeac56752cd9127d2572ad7"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/composite_boots.json"
+hash = "f4012745e1d7998ece3ce0b007789166418b564898241182bc6b3f1015a8e1b1"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/composite_chestplate.json"
+hash = "889be04e425345835dbd8325e793921832cb4cd9eaa98bbccfd131703cedaf0c"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/composite_helmet.json"
+hash = "645859da8c76d5744b4fcaf7b6e28f51c78c60bca4f3dd2b91ca774b8dc4869a"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/composite_hoe.json"
+hash = "771da69ff12632b31793d639cb78f1ceac622a5ddc1a936f0b338a11a50b3914"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/composite_leggings.json"
+hash = "045e157a5f26421b53dc413a9c9c191d12bc595f2b3cdbf58cf7a09f7921f7a4"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/composite_pickaxe.json"
+hash = "460ade380252a272bb6469b1d267f8a049695cdbc5f203cd3a666d3af536ef05"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/composite_shovel.json"
+hash = "615e26884c43c07de6fa8d859e2369a6f3db13c53475787fc26a9e5f39fc6293"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/composite_sword.json"
+hash = "259d36fcad81d8ff6b5ed0c81647ada86c7f4c4c9d79920955bc67ff8e596599"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/cupralite_axe.json"
+hash = "bf589ccc197a5768c73cd67ed73e6a5a1186b0501f4ac9c2254a34869bd88fa4"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/cupralite_boots.json"
+hash = "37ac0956e282a9165f9c209fdcf1c83a1c9d3ad6cf9b7f983fe17cd7ba8bc6c5"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/cupralite_chestplate.json"
+hash = "96f8fe0b9f14ffc8eee793c9c39530852aa5396188e6f0bf4e6f9442b34d6da1"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/cupralite_helmet.json"
+hash = "03f330e433768c4e17902e53893fbbedba34a5970842db9ddfac327326a19e21"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/cupralite_hoe.json"
+hash = "bf485b421cde0dec650307031c2093b06ca784e5802a6290bc9772019cbfa98f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/cupralite_leggings.json"
+hash = "ce484321f8973f6fefb11acf00b1c6b94f0653e08c563995e1bfba8f898ae82b"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/cupralite_pickaxe.json"
+hash = "fd3d7ecd8666a56aa101c811a7e5727c692d00f60fe425a65f16310f834c455f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/cupralite_shovel.json"
+hash = "87ce0f1f8a230e5ea8903693e130b971a4e91d5097d1478f145abe909ec52eee"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/cupralite_sword.json"
+hash = "5f075d3db94ba0a159a1bea9c46db52300526d3c53401d9795ed8230abe00206"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/fonte_axe.json"
+hash = "77b33039e4d8b17858810526cf6740e2103b90d756f65d6710612807487fcc46"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/fonte_boots.json"
+hash = "13b8cf8c3bc1e41a53d4739132e8bb0cd1f4c3666a0e1feefba4959a064f2e61"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/fonte_chestplate.json"
+hash = "c92ee61bf6457ca160a32cc5c16bb88a8fac1fb6b8b6c22c23791bb7aa3951de"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/fonte_helmet.json"
+hash = "ad3e5cf8e6a6037e98b58ca2224482e240c87214be0cd710d22d9fb325cc13e2"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/fonte_hoe.json"
+hash = "783b8ff5415cc0f6b3dd5e0c64b1bf65ad80be03f3e2d9aa9f8a8492ebd1105b"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/fonte_leggings.json"
+hash = "626f3c614f7e37902748407b6b9131fad7eef0edb9e68cbfd2ce3a4d8e52fec0"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/fonte_pickaxe.json"
+hash = "eac9ee648dc2f9c3c02ae6cda93886ac8b36da4d10d4f79cbc77b9e08505999e"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/fonte_shovel.json"
+hash = "bf7afe056da36af5276df9245edf46f444653ab399739c02d9f92c272670f586"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/fonte_sword.json"
+hash = "a7deea397b866dc73f7d136bd4a8e6873b48b90911f442179eb702a2d641e486"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/stellarite_axe.json"
+hash = "56e6823a20a096639bb15b705648dbfb8272198e7a0154a5cbba3c24ead8c849"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/stellarite_boots.json"
+hash = "722a67b7bd906ef128b00839828df8760dcd59c788de30241c96d399e91088be"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/stellarite_chestplate.json"
+hash = "0c9a5c8c703c466c0dc5aa00dfbce8eebfb572c3885c4433708b658f2fdb20e2"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/stellarite_helmet.json"
+hash = "dde5cbea9fe95ed2ed4289869fae3a2426eb965d8306cb7f2d7c5d7bc5c538c9"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/stellarite_hoe.json"
+hash = "fd6cc0ebd92816110e582f6c8ae4007492a352fcea0ca08def7f71fca1694a2b"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/stellarite_leggings.json"
+hash = "5a094338b921994ded907b16462130b0cb13928003364f5576700007ad5806d5"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/stellarite_pickaxe.json"
+hash = "049005ec767852391b318da46962c571eaeefda3180bf3feb6e4b456e7fb42c3"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/stellarite_shovel.json"
+hash = "b20f89b5bde1670c44fb7721688c7521dff8116918d03b27dc1a6556385a2636"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/equipement/stellarite_sword.json"
+hash = "dea86d2bd811b7eaaa788a158f7a253b8c6599845530197c8d31c230fcf4b792"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/forme_0.json"
+hash = "4542cd14a44d81009627d7564b86d697101b9279de51ce9626a19421649d7b63"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/forme_1.json"
+hash = "da79de667e97765e79e1c8f2dd4a7d651e6564ed3fe8880772448d5f7a0d0d84"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/forme_10.json"
+hash = "b4c6cf67effa2034ea659b07bf7bdb2d09a18a33b86fbfa8da350071982e0ea4"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/forme_11.json"
+hash = "2509e167751ea7e5cb83519f3921ed6170151491bb03d104ca3bea2eccdfd5aa"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/forme_12.json"
+hash = "20b2e98214a8fc97bd0df16bf135022fb8324a170963566f48a14b20daba0363"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/forme_13.json"
+hash = "74ed10df3abca291268f0c4e0bd41a4f967607ef5281295a769ec2c904a40ef6"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/forme_14.json"
+hash = "4d4a2223074372c2e3cfd6c69b91b86a0cd95a4adf2a05ec513d2b2d9bcc8adf"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/forme_15.json"
+hash = "d6a540b268eb7e28d1ff2977a5e69659c466ac62fdf94b6bb6bb7a26f90e2511"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/forme_16.json"
+hash = "c16cb7fb8c3f418ac72aa46caa193395a34ca6557ae769d4d9258933a41b25b6"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/forme_17.json"
+hash = "bcf1474648b0298e8f6daf8cc3fa1a0648cb768a46ed6bdbff6c79362d2cfb3f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/forme_2.json"
+hash = "eb4bd7552ca94e1f343a71c0748eb5398d200d6640462b9d56283399815bb102"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/forme_3.json"
+hash = "dba222d349f05c94d6d8e8536ee1fc51edf2be56751f1c4bb94e850769a4b546"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/forme_4.json"
+hash = "f3798b510f7cde72b338fdcc23fb0835beaa8842e1b047008f3bc9354e970317"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/forme_5.json"
+hash = "0d99b4d42e5403bde5566b6a9914d05dec81c093f7359de9fd58d1fe9bc5050b"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/forme_6.json"
+hash = "b414016c6dc305ef821a8fa742e679591c523f95fab761da08ed1a9c53ceb7c8"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/forme_7.json"
+hash = "56e2c72820ca09ea4e780ea6ad35bd4432c14163e34a3e4d802b0813049826fd"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/forme_8.json"
+hash = "2849e7bd9e4ec77bda9ba1efebf93a45313bad9db92547705d0474f09ac42856"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/forme_9.json"
+hash = "b5691edec5ea9c2218a0abccc70b2a8e16428acffe4eb691113cd77efd71d301"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/etabli/libre_0.json"
+hash = "922a8b9c67875995ebc362be8f50cfdcd8b57646e7debac6204b76b2e4b47cbe"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/four/blasting_0.json"
+hash = "fdc9603f8a2eeb6f2c44f8fd9e71f4c7c3e09eca6c83135852ca5f08129fdf63"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/four/blasting_1.json"
+hash = "bec5ee727c6503bbd1d4bff067bc00622acdb7619cc899f8a0b53b5a499ef325"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/four/blasting_2.json"
+hash = "06433ab277967893820eb1d38bf9556c07e7278ebc73c039fd4dce63960458b2"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/four/blasting_3.json"
+hash = "8a7094f7b1d1036e60bd8dd7e4f0c7dc628a744ac39e0b8c5cd3ada6ac835a62"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/four/smelting_0.json"
+hash = "0c09f119eca18cc4759f45142206a6ac13d6d0abb1c8ee83818421fae9e858a1"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/four/smelting_1.json"
+hash = "5236f5499768e3b491c212c2937b109400ede0b15fe6cdf6199c839f52ce1548"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/four/smelting_2.json"
+hash = "ded722870036d4aa0136f1daa898707f361880af4fec6187c923c1554ef11699"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/four/smelting_3.json"
+hash = "68877a71b661f6aeefc7f0f562c7f33f530e5ba6960ca57ac578b9cf0f6d0cf2"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/accelerateur_1.json"
+hash = "94533be92beeac6e008c614144e36330191e7bb18932614d5df35b678fefe21e"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/accelerateur_2.json"
+hash = "16783b792b0985f9268395f5789e6e08336e045e37b5c660169264f00966812f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/accelerateur_3.json"
+hash = "1771c6ad7b29b5724c95c6d9954602402a101d4b94bf8b5d73386dd05c75bf8f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/accelerateur_4.json"
+hash = "e33b49ebdca8ada75405609f85a63ef8a6d8cb6e6d9686490f6c3d8e6f3bdf70"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/acierie_1.json"
+hash = "4e6ed6e858e5b3c4c882ecb36e455b4ced04746b6d2065e8eec1bb416cea3547"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/acierie_2.json"
+hash = "26bb54476f470420276a39a269d2fe090ddcc5d6df376ba2593cfcca66ddd3b9"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/acierie_3.json"
+hash = "3c3ac2c0bbfdd1e6a57761a614d4bc4ca08b566ddab8ef57dd2ac071b2194d12"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/assembleuse_1.json"
+hash = "c464edb2e63c77e062107468658dc80352b7ffa66ce28398811987d435ef9c7d"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/assembleuse_2.json"
+hash = "50e3911e4ef5f8580860eaa843f5e6058b59bc5dbab210b263d938150f0310db"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/assembleuse_3.json"
+hash = "e7763c52e410b7a278b59ffa2198c53827ea2f2c389713b2d95b6d5a454c1d42"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/assembleuse_4.json"
+hash = "02882b6afa7f1c575956231ab40b058aa7423f46df9b746fb1df8f17302e2701"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/assembleuse_5.json"
+hash = "f4c035075ea92d3d52e6cb554ac21607e38dfbdc73200c075cf89b5160ef576a"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/atelier_electromecanique_1.json"
+hash = "4aeee34c47c6a8f808ae3a6ab8ca78fcb9dd88f3a0a9690f9d91ab5a0447ac39"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/atelier_electromecanique_2.json"
+hash = "e9f80cd7d6341d4ef7dc363e83f353326bf6969adbeef5f03a9776ed95a26d74"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/autoclave_1.json"
+hash = "4a233f2354934b102010d64e2310db35cd89eadf27c9f54747fe85a5d9c4a719"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/bas_fourneau_1.json"
+hash = "029bf0135bed461e5fa5e86373598496248af1934a348049d1d1d4efb4312ed7"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/bobineuse_1.json"
+hash = "5b7afd604bd257365372cf808e320e82a89b2718ea88c4055552e88bd896a6ac"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/bobineuse_2.json"
+hash = "bcb76c46faffc3e1125bc14160b7803a481e7b4c299d6a39ab89043205cb1cf1"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/bobineuse_3.json"
+hash = "f53a9957e051172e1216075fb05dbcf60229e91a2ec2ffc1aec471a873125cb6"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/chambre_plasma_1.json"
+hash = "c79396c7aaa8675ac69be57fe0454dfe0d23fd344484f6831e95f78da4b8e976"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/chaudiere_1.json"
+hash = "5e906f709adcaeae5d55b6714a13e021025b0755e7aac491a4a8a061b2ccd8cd"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/chaudiere_2.json"
+hash = "f5a370c029d36ce8a1ba3b04104786c88287a00624a6e359eb50b0a4b8f00ed7"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/chaudiere_3.json"
+hash = "011865c85a69dededfec421d2067ebbfcc5c861296f35fad888c5a4557a578ce"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/chaudiere_4.json"
+hash = "4d511ddaddcc972761fd54d7530ca1e562ffba8626b74ded89a7fe8ad84da0dd"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/chaudiere_5.json"
+hash = "7f9b52ebd9baa65a86830398c4e3a71d30d8b84b2cf82e37941cc7ed7d163819"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/cokerie_1.json"
+hash = "5982e4a2915058571a1312a1ae85908ed3aff34234ef0933f2db4e080585ca06"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/cokerie_2.json"
+hash = "bacd99de8a01d6eb92b514c60d248407d39bb744f4c1c207f5fe2c8cb0654087"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/colonne_distillation_1.json"
+hash = "ad3511856be4255af08fa955c6eaf4190254f6d0793901a4f8cf3911b2195ede"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/colonne_fractionnement_1.json"
+hash = "2eb34adf672d570e593240bd8b258e8fe3954aa50a7f4e6ccb0594b419c3bd57"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/concasseur_1.json"
+hash = "f5ddce48a61270ef604c8bc7df312ae74bd2866cdff8e9a7308ec9a4707f330e"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/concasseur_2.json"
+hash = "682243de36c58f034f41d2c240a229f257a001c024300ff3c1583a2512aaa17c"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/concasseur_3.json"
+hash = "de2f37b8d5c510a4c85a62155f9794ba948831fbb19594d879487c6237e3bd35"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/concasseur_4.json"
+hash = "3aefe67f73bd756b634dba053b0fa626decb99f78e543575e21f3d0b38adf233"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/concasseur_5.json"
+hash = "12d83491c9e4c94a7037225966a58908209953ddca2751e274fe8085926b88c0"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/concasseur_6.json"
+hash = "433b924206b2856906cfea5df52f461881cf98b9b38b1f7d6377e1f43b32f639"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/convertisseur_1.json"
+hash = "3bda8bf7d0ce37a985ac95ec950026451e496420a91a36b81ab55bf2b287e1d6"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/couveuse_stellaire_1.json"
+hash = "0c8b0b0f7cbbf19cb345e0a0b86ce7efcb0861a87fa81b31258560cad049d3e0"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/craqueur_1.json"
+hash = "55b5daeddd05a914da1d2c3f9130a0bea9627f0b96641cc28682ad942fc6f3e1"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/cuve_electrolyse_1.json"
+hash = "6c4e50af84c50f17fa3f81633730c2fca1ffb81f16ecfdf1c895934be38852af"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/cuve_electrolyse_2.json"
+hash = "3da71ad618e60f4ad2bb0b38d46422b6f1596c16f3dec32fc74536496a3d8754"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/extrudeuse_1.json"
+hash = "89902f53420eb83280a036a3b522a9bfd2ddb0a23f9f570787f2584bd997b2a0"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/extrudeuse_2.json"
+hash = "d4064e70e10fa02ce98b3923ae2c5aff5d1f4b2ba4b33e748ce94900a5fa2b36"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/extrudeuse_3.json"
+hash = "b16d0b54d932333999d79ffb5ef8c4ee7e4de80365dd77a89c6aba0ca3575c69"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/fonderie_puces_1.json"
+hash = "94f3fdd00bec33647cc553de7180150c99eee5699b352d7eece7535bf96f80ff"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/fonderie_puces_2.json"
+hash = "42d3a6640b9361b85a3261a2beb0456cb117a2747e73249ca60cb05299bccc8c"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/forge_stellaire_1.json"
+hash = "dc46151d19fb62a560a5bb428636017d6dd6b0837bf7c20d9255bf161a0515dc"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/forge_stellaire_2.json"
+hash = "f9934402aeafd1d3254ed5211f4c4e90d3d06400dd277cb1a495f37aea8290be"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/forge_stellaire_3.json"
+hash = "e0b634e60db03a8ee0eef2ee9ace7dee79671cfec99f94d36ce90442e4db0860"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/four_arc_1.json"
+hash = "f16bd4b13cdc5ef12f29a6bd363c1a88f7dfaf5cd9f238c4aba8680a57382438"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/four_arc_2.json"
+hash = "3b468bb1099aedd50a3e4a6bec478589cd11633971b0987281071e83a34ac880"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/four_arc_3.json"
+hash = "c2d47e01e3ada8387180160b04e9e9ed7ae8828361f75a981f63bae32a804399"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/four_arc_4.json"
+hash = "b5fd5ca703cd9b276980c59ce0b47ffe95baf284c5fd461b26bbb8c90b579147"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/four_arc_5.json"
+hash = "8010e05e9c8c68f04002c9c12c9d1a397fd69331739d8548dbf64e7667f53276"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/four_chamotte_1.json"
+hash = "3699018ea8176e0fa57c60df374323bd47121cff92cb0c8caf94e3779e54b65b"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/graveur_1.json"
+hash = "c174e41d94c4509684209814ba5864013286934b4136793b7726d03df3464658"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/graveur_2.json"
+hash = "c399b01c4bc05a1fee8941429c3be4e21623518ea899db6395b207cc325c332e"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/graveur_3.json"
+hash = "bad9823148fb266cb492107ba16c8a470d3d1ebacba1f3bc3d101fb8ca1c7dc5"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/graveur_4.json"
+hash = "ef186c98a92186e42cc7bb7d413d0224e8a5666dd9dd4ab102401d95ab8b678e"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/haut_fourneau_1.json"
+hash = "1fa78f0cb44571c538f3ea91fe80c215f08981fde0be46fa50de0805681f395e"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/haut_fourneau_2.json"
+hash = "1170386c1c23603bf50f705f2ac0d2f58dafd1cffa6130c82d4cd25681478eab"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/laminoir_1.json"
+hash = "ec7150e404e1f91205f8c85d164f33c2dbd69eba879d6d145f2da7939d0932e7"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/laminoir_2.json"
+hash = "75e6014eb7281f40e9b454bf9dc6d89c25705deff8eaa6272c8a5bcaf938c4d7"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/laminoir_3.json"
+hash = "5241b418df55cfb94e589be663f74ddb75f675b4fe91664d376ad20f57ba1129"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/laminoir_4.json"
+hash = "e8ff7a80565da3099b8379a3bb14c47e8474bff927cf94a72ad525f2cda01a6a"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/laminoir_5.json"
+hash = "33868d394870f2b5f2c8f2ac2101f5f66fe4a70c24ee66a8bd77e268ab1dede1"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/laminoir_6.json"
+hash = "003eb3e9e2479256d24e1e09aca7c141dfae1cc56d1949397f34ab6bec9aa74a"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/laminoir_7.json"
+hash = "4a72ff834818faf49bb4a14d3beef721b0cae60838ac4dce4c89ccc7c510febd"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/malaxeur_1.json"
+hash = "ccb5254753d944b662f64f09912eb3bab9c443805769eaaa69229cb8cc88ad5c"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/martinet_1.json"
+hash = "84cfc958134b3f6838acf3bfacdf37ca274b110d14fdbb5286ad4c7a96259441"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/martinet_2.json"
+hash = "ad8b4be32ee9d94673d07893ddb4929c84a5ffa1c48e0f193c5d4864417e1d66"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/martinet_3.json"
+hash = "2385b839459a2fd137ca9b26a632b7a1ab0a526b8a35789305477fb40b9cba81"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/purificateur_1.json"
+hash = "e966940ff9ee45cf1cb97a75d2dae3b206f89f8dd27b0fc1dfc1ba64d8e0573c"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/purificateur_2.json"
+hash = "5cb618c8f1d6be079c59bc1464c09f82eebeaad89c2ea5545b514ad5fd59cf2a"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/raffinerie_1.json"
+hash = "9acc39b52894526f7634479fa6c8d8a6ab7153ecaa3a61d280dfbbd479e5c88e"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/raffinerie_2.json"
+hash = "664ac1a947d3988055a45861a9e54f6be2e8b8670b5a272437157d4aee056422"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/reacteur_chimique_1.json"
+hash = "4f381f187cd8e198e900314da0226d2f1e6c2b53d2fd88a6344620bb664195f2"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/scie_diamant_1.json"
+hash = "7c2654649e47d67992b8ef1e144016a36510c90c85175b27764e184fd02b5f0a"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/tireuse_cristal_1.json"
+hash = "d1d84ccfbada8f4a7a4ac9abda8292a72bd30b6b855412609425a35593cabc8d"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/trefilerie_1.json"
+hash = "6fa295453c3e9f1e90c056fcb9b1cd3822864e5e546b523a7e55e99b93abc5ca"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/trefilerie_2.json"
+hash = "0d2494637c25fa858a5d6d3ad7dd46410fd2b10852d7b235d7353df514bf08be"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/turbine_1.json"
+hash = "b5fce0a6e419a4ee7ec0e39a8cc98b997554aae9c8d51786c3e47aeef00450de"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/turbine_2.json"
+hash = "31c4af6e32607bf3c682920614827e72372c7decde4e737550e99115c9a1f40e"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/machine/turbine_3.json"
+hash = "a9f64da7052bcc4b6506718f6b4afb1ecb6dab190b3a568db48b5bc328a90dbb"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_acier.json"
+hash = "dadb5d764e69711fd368199e8aaee72aff0d67b630bce333bb16a1fe53507c93"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_ambrosium.json"
+hash = "0af58aca72581ec6795a7443a4c1cfbdc170abe9168132250f60e278b7412f51"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_arcane.json"
+hash = "adabaf0c800dc106e0e8c11c75aeaf2fc25e9a4f07ea72a2fb9d6b2bbc6c48d7"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_calcite.json"
+hash = "f8dd2fa06de9e2a0bb47d756cb117f0d0780816d44b28dab87ae12b95ae5a340"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_carminite.json"
+hash = "54e523f717709b252d50bf01180fb0ad0f0bc3bdc05bed011bd7efda820738a5"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_cloggrum.json"
+hash = "65e8b9ad6ea0611292b96f35ffcd37e5e7069f7c0d3b037e974d9c9f91b98d0d"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_coke.json"
+hash = "81c63b916137dcc53f469b386779cfca0f61f76cdedf032f4e15b1aff201af87"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_cupralite.json"
+hash = "470e96e5f4e1d119e544751a9d669bc21f46655d834ea2a8fc3ad46a3e4b8c73"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_exotique.json"
+hash = "642adb3e87a36dff4543ec8083758770103989a8929aeda3d15b01662b2c4ffd"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_fluix.json"
+hash = "eab15dd208cfdf566046e98f6e63259e0a5ae971ca458708ccf48cb3779af58f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_fluorite.json"
+hash = "ffaff00e6d25e83e560d751d453662776909aaa35cea7ed4f6cac561ee9699f4"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_fonte.json"
+hash = "aa23b3aa5d29bdfe5b23e807aac89e296f46bad332f3e765113a06575eb4d9ed"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_froststeel.json"
+hash = "d7f7c3f6f4a1f474a7a9f909a0adeb930f916f9f7ea93616a39ff845bb6f7442"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_gravitite.json"
+hash = "19df3da4de778dfc6873e87cacf2839affda0b0e6983500e1683b5ff40393f02"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_ironwood.json"
+hash = "468e9bdbf0f12f0b0d1d564c5d561ef5ecdb47534348289740f088394e14acb9"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_knightmetal.json"
+hash = "a908b19443253875e02f6a5e52358ec0e05dd2271f303c55473724205683541f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_polymere.json"
+hash = "b6193bf20c48195f3f37776ecacd9daafdc9508763ccbc9b68ade3c6218a84f9"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_regalium.json"
+hash = "46a8560c202305cbddccb33adc3deea5d03e58ccfe7e7570fa3d0372c26c19ad"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_resonarium.json"
+hash = "44c355a1715d78bbae4b7cb4d1f199e67d78c8d516ebfb3d7d8423d57524d347"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_silicium.json"
+hash = "a68e331821f242ea852f75c8544e4a6fa01abbf906668f8ad54b14c115833195"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_skyjade.json"
+hash = "c53239caf302b9a9b00d86a4a4b66df35d48d7477e5d01a2f2007b63df6ae3e2"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_skystone.json"
+hash = "7c0fc678e4193d5baddf0ebfcda56365834f34b12199caf4af17af45cbe50409"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_source.json"
+hash = "c38f12e5922ac5ececda65cb8c2dec4abc9b03dfc1177a5749c00c85a0e84a84"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_steeleaf.json"
+hash = "96dd9a6495d16efede2e0afccc56c42beb6ef25db8c6c3d199bb60814cd4e018"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_stellarite.json"
+hash = "e09e1bfe7fa7b9a1bb7aaee7a9c1343df42ece19fc79871493d26fa1cedaa6a0"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_utherium.json"
+hash = "da06032bffe65b208ae08360d7fc6cd147570ebacacfeec2268b9de34b1b6b3f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/creer_c_bc_zanite.json"
+hash = "aad73118f81b40d3325847d332bac950e5f380e1d92b0fa825c362af9a3df5ac"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_acier.json"
+hash = "6b17fe7162becd10047e1044b4b65866751f72c53c5a82b1ea08b8358be079b0"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_ambrosium.json"
+hash = "92d932547d69ad8aff30ce32918fa1e45b1c89be8dd60b29b12c3d2f43d32f75"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_arcane.json"
+hash = "8f39defff971314ca8229f80afe6b87b1cdfc15c179e8547ae538c562340037c"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_calcite.json"
+hash = "fdec074eca14ea49c61d92999fd45259b689ac3df66c6fbf531f236b263b1b35"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_carminite.json"
+hash = "4eae36784686ce17993c83c11dbededb2e62c70975b9734df65d9561632b7a44"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_cloggrum.json"
+hash = "34aa9e22d2e6979a1762eb4b11de5169b5d1d08d4a9b17aa38232a9ad7091c3a"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_coke.json"
+hash = "03f2f254508be93772de5644ad426460b14ad13413f14394fa05c8bafb687a3b"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_cupralite.json"
+hash = "db77ce856fc79db8c122aabe8c87693414003a62a25b56c2d041e8597a48a996"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_exotique.json"
+hash = "943bb9e592a422217529201a3dff9408cc61363264b4bb5e9bd90a6760115671"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_fluix.json"
+hash = "85f71716bf8cffc3cba857a7ec7ea819af78351a96ad8af4c6c4f9de7f920221"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_fluorite.json"
+hash = "11870fbabe15e4ff28647fe8417aa054d7dddf28b55daef51ea4cf66757e9202"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_fonte.json"
+hash = "578f02946e52b7c7ccbb69bc8b646b666a369bd32acdc330c77f1df9661315b6"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_froststeel.json"
+hash = "3431afb4185a253f47f5d17ad5e1f430b6c01388cc6b195dd5b18ec8bd1455a9"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_gravitite.json"
+hash = "b0ca538af516dec38efc3120ac9571370907e86f17ea72796579cdd4bbd8f964"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_ironwood.json"
+hash = "92e2056c82aef389d0822ee8a164d2b7c97c5d6e664a90bd62d30b7e99dc2c2a"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_knightmetal.json"
+hash = "b4b3e02cc3f7e9b1b72961837a540357f5ad49765bbcff8677093be32ee3732a"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_polymere.json"
+hash = "db42327c66da28ad797679dfb70d33600ddcc082925a787b931e815b1df553f4"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_regalium.json"
+hash = "3cfc426c901a041ec65a3cabd62c823ed7330c9bd883cc173002b5f64735c1af"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_resonarium.json"
+hash = "aae56663d65e64643f4d30b8aa9ecfa4e227e109bb6252920e547584a3048f10"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_silicium.json"
+hash = "99d11653199cb73eed67f6432e98434151c9ec180571a6c5a257ff29f871fedf"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_skyjade.json"
+hash = "afb5b37d0bd08bce738705a3fb5a7d63939bc8a30df4d63d7f22853d93f903ce"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_skystone.json"
+hash = "1313892ade30abd8b7f76ea605fd4b6cc7d3417eab0abe47095b7cc397194c24"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_source.json"
+hash = "4cb8db2439820bbf7837fdf04d10520a7555bb23a6a59e7ecee265651557bee9"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_steeleaf.json"
+hash = "18e71aeb08ce8b41b794c623e11a3b9790bc39004ba0b7d8281406085aba5e77"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_stellarite.json"
+hash = "e86c6f074e8e2eccd92b2f92cc3f9d5434d2c1b658bb7bad9aede9b727833867"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_utherium.json"
+hash = "86b433d5e6f9467d812de67f6bf9904527b95199ffc36f7997e7f883d8d97e84"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/elevage_c_bc_zanite.json"
+hash = "b99bf7792bfd420260156d3c7d3827fe0ad80fa38de62135d1951772114fe66e"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_acier.json"
+hash = "e197b942965802ba2a8db3858a0efb7ab13270465927b4d3baea181ad0876e4f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_ambrosium.json"
+hash = "6335a20e0c417c8483c25f60b136befed5464365e5ef1b287679293d5eac9293"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_arcane.json"
+hash = "c4de7dc9a0d44104633b67e97b92d06483c803e2980a0a840b2ce07916a8f021"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_calcite.json"
+hash = "78ec5146079aa494a1ee7d93ef652b86e6b4c882b531f9bcb02247a55b4bca94"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_carminite.json"
+hash = "3d16462a7d60d29af13860474f66eb435b4c4b877f28fff3c96af26b120abdf4"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_cloggrum.json"
+hash = "df09f14a441de9ff8fb9f0f8385908d355793cfe57eae0e8bff54729bdd70636"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_coke.json"
+hash = "8796ed178c64656e3d17f6bdcdc8c019160d10612b4a61bdc5d373bed65cf306"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_cupralite.json"
+hash = "5b834a3181343e529b59c91dc120db2298a65056afec8eca98e7bb9a7e5b21f8"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_exotique.json"
+hash = "96c776393a937a803ffc261a519c0f12aea62c3c74d85b34a1ac8722281111b8"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_fluix.json"
+hash = "6eece87bf6492187b521ca5afdf05d261e1ea388d73a64843693874b9ddc346f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_fluorite.json"
+hash = "88773d1471849bcd75f8f89616bad55cbcb73ccafaab47f4b277b5510ec0dc98"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_fonte.json"
+hash = "17a2dc72186dd692800077edf565cb2b442e290ddecb60a16c989e7cbef5cb2f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_froststeel.json"
+hash = "9f78972f80a14887579707643f16c632494c25875bf8333182477ca02fc36947"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_gravitite.json"
+hash = "cb8e6ceb6ece06c835d08b40fbff60376b6058d506b716659ab3095eefbbc573"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_ironwood.json"
+hash = "81504c028b25e0682f4ecceb9f95da3d5766b5b948c7e959f95e3f8d4a65bfdd"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_knightmetal.json"
+hash = "947c5a1b96833e8ef324be43d14e48076fe70ba0b595261d244c0dab189b4dbd"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_polymere.json"
+hash = "e08cea58a014d5327d52553ee53d2e87c18d56ef4c2d0369df866a0371952d2e"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_regalium.json"
+hash = "d6adacb4c784fde3158e5cbc3340cedba866ed778fb0200b6ef2f39d51ed01e2"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_resonarium.json"
+hash = "f75ea79518bdd9b84156c5c4ef28981698f9f148cf03c63681e5d3e3b885242c"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_silicium.json"
+hash = "2f8dfe36391f0517f699bc0a0b534099009d21bed8bcb7a0fe635ae78f9a108c"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_skyjade.json"
+hash = "b53ea393cfb815cad610332559b0af14d2599fc4ab4eaac11d883c7c14ca4af7"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_skystone.json"
+hash = "da23ab43952959a38ad6f9d3e2f9084f180f6638a3f903cdf2ec6328b554cb7e"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_source.json"
+hash = "b11022b1b5e486215bad1da876ea968ea39044b07e5acb9f509b9bb1264d29c1"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_steeleaf.json"
+hash = "bb85a4691655f41cd51ad8ed702288b097568a2b123522ecb3a32f6c77f23b88"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_stellarite.json"
+hash = "c03a2ff002ac924a69a57b4d2c07fcf3d3c9525762a1b634670fcd093b8d0a55"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_utherium.json"
+hash = "48ed460449da413e7f010efda350478e68d383ad77986f749dce97edf75dfdeb"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_zanite.json"
+hash = "5c1f072892a61567098a26d2c71f5d0792c8f5a1092b4c2aea8bf5d3d05001d6"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/tailleur/passerelle_0.json"
+hash = "4b6557d18f5d81dcc7d3d5eda79c938a1574d6d118a922e28b10c2bcd51b91da"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/tailleur/passerelle_1.json"
+hash = "c85251581e58cd844beb9985cb6945577cc838b956661b4b71f801b41112e078"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/tailleur/passerelle_2.json"
+hash = "4a3b38bd5ebd3024d6d524246a1e11039b35b3901dd684846611871463315170"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/tailleur/passerelle_3.json"
+hash = "80f05e85b6e064346abfc626b57f7478409004bf1bb54a0b22083e80836917b7"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/tailleur/passerelle_4.json"
+hash = "e158bd40ec6f0ff27eb18163c6e8cb0be8cafe69b1d5c1b4b7dbe3120696bffe"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/tailleur/passerelle_5.json"
+hash = "b978bc509debbf735c592b4381aef49bf64a7cc58fc62a6af6030d52759129cd"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/tailleur/passerelle_6.json"
+hash = "44f50ba8836c1a151c54bb10c3647ec36c57d510d5f4c7f015c8074d60c0bfae"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/tailleur/passerelle_7.json"
+hash = "15a1c206db8e806aed4f3bb057314d1ab48c4b3f3311bb46004a8ba55d557b36"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/tailleur/passerelle_8.json"
+hash = "d2306ce64bd32dd43a2c5af30620e11c5b0441032b7d4815bce4052600b87c7f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/energyinputhatch_big.json"
+hash = "6bbbb2adc1664e8b0798f27a72c79c524f82293ac4412060da58cccdbfddcf46"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/energyinputhatch_huge.json"
+hash = "8dfd8543213dd67c9a4a142fb0b5263d706bb98c1f726ac48b572e83be7dd008"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/energyinputhatch_ludicrous.json"
+hash = "6bd5ccbcdec629d24f0ace6aa6c815b5c6998e891ac3827ece7ad651f0538e6f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/energyinputhatch_normal.json"
+hash = "fcd26b4f83a4ba2f365bfa8e1d76ae60d35a2aef152d39e10931c1a83b432e4a"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/energyinputhatch_reinforced.json"
+hash = "c935d612ded999d35eddfc382aced6f44e19ad38fb37201d3c214807e312894b"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/energyinputhatch_small.json"
+hash = "93c4412fc48720da06389bee7c46f8aea26d71d316a69b943569e8a98797cbec"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/energyinputhatch_tiny.json"
+hash = "cc90e34d0e58a3b7065bb59034fb59ed65a615deb62eead095a65e0749987ea8"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/energyinputhatch_ultimate.json"
+hash = "498866b154356db6a2cd916880bad57ea4a65552450769df757fe99aa0c9e89c"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/energyoutputhatch_big.json"
+hash = "b1c063d4b62e05594486e1f37c94697b9e7c0f87f86679ec485fbaa8c35676ca"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/energyoutputhatch_huge.json"
+hash = "80d6357328fc673d6dd9595a1491e59d64d11c0b24af809276eb215a33d19d72"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/energyoutputhatch_ludicrous.json"
+hash = "c0bda8000af50c7faf9505e96c72ea94eb72988c50c695482d8589a670ac9840"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/energyoutputhatch_normal.json"
+hash = "267b5164021c146c408a8885084409dd2288a5035a2f441971a67ad5b0664f64"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/energyoutputhatch_reinforced.json"
+hash = "b3b6f927b00cbcd261d862bd0f168136bfe492a3e9fc29ddf0254433afa9533b"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/energyoutputhatch_small.json"
+hash = "74d809d4e5a46dfdb65177ef2f227bed8d8ca2a959193c32ea4bb6dcbb5a24be"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/energyoutputhatch_tiny.json"
+hash = "742944c30b77ac136dd31c9fd7c1bd26b65d8a92e964d9690329a3180eb1df75"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/energyoutputhatch_ultimate.json"
+hash = "29788a87a06b33590bd03a3b89c556ef3742862e1cd7c274a8a9991171893f68"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/fluidinputhatch_big.json"
+hash = "fd4e4f45c2d9524dde565d6afa12f129983b4610e28ae3356e03c4718b6b998d"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/fluidinputhatch_huge.json"
+hash = "a1ce906958170d3533e4940670412fae170fda5418b3a68ef4b0a2d211d25066"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/fluidinputhatch_ludicrous.json"
+hash = "07a0c2ff93b3bf00bf4073eda1739b538318486aeb74ded95d6523003b9070ab"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/fluidinputhatch_normal.json"
+hash = "1cfdaeb3ca9f9d6a1ea2fe6bf39ad5b1a5c8c890d33f45ebb31323bb79d811e2"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/fluidinputhatch_reinforced.json"
+hash = "ee247e0d34b089029de31b35011dd92de4e92662d8e129397478fffee908b89e"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/fluidinputhatch_small.json"
+hash = "f55e3c6be0957b4c6c13a8562d1558b8ad0a63a9681bd5ad410a35970df24fce"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/fluidinputhatch_tiny.json"
+hash = "399a338942a1e6e88ede1dfdde53032a5ca6c73b94142e18fd1ae15d3427b27f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/fluidoutputhatch_big.json"
+hash = "791ad531028a2d4119ee322d7881748719f736d8dd807089374fd31eb9d07303"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/fluidoutputhatch_huge.json"
+hash = "0487d03c5145a007b859b5070666cd7dec5312a034422da6d96019ad22f6750a"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/fluidoutputhatch_ludicrous.json"
+hash = "8812101afd3d820d7ecc5a2e6007e2e71b67acd9e4c7c840fee745af063c832e"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/fluidoutputhatch_normal.json"
+hash = "1352d355e0d1dda722d76a51bba1697f00729b3fbc6f3970d16284c7246e29b0"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/fluidoutputhatch_reinforced.json"
+hash = "0b20439ed0f181cddb7585ebbf502345f25120cace9d44dcdcb8293575f5713c"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/fluidoutputhatch_small.json"
+hash = "2fa054c314242afd762bf006ec62a45fbe1020b816b6692fd050258144d4982f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/fluidoutputhatch_tiny.json"
+hash = "09cb8f691c3036c62ce44c6d897128885cccf764078caf373a9edc9ed2e49595"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/inputbus_big.json"
+hash = "5afb7f6db269137581938f5b5fb2f536eec3a28577e57d314073835fc07fbf1c"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/inputbus_huge.json"
+hash = "98ee7a751cc30071ff3c3a4a9fde8b38f0e9d2ccf222adde0a5078d6b9be42c0"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/inputbus_ludicrous.json"
+hash = "f5335d779503fcfcede17d14b00ec5da53dcb74762d8cbb6b908bf112ea32a7f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/inputbus_normal.json"
+hash = "990f2c0e85969f6fabd955e9a8b7fe8813079516270a696f73fdeb33463f01ff"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/inputbus_reinforced.json"
+hash = "cbf8b0bb6bad188d87c6135c06898fe9b961e8fb7bfae2a1e5c6a476c2fa6b48"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/inputbus_small.json"
+hash = "00a4e7c28693ae9f4cead3debd6482b83e2abf49ca95510658523a92e07bf03d"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/inputbus_tiny.json"
+hash = "5db887faae6df6d6467ec2fe5a6607511c17491d8bd90c10fa3ea8af3f48b3d8"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/outputbus_big.json"
+hash = "3d394e6c9240a544d31741db7444e63e3a9b50f554e42a62ea385a4ebd0b6cb7"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/outputbus_huge.json"
+hash = "bb4c93fa355bd7ca2fcc74b4d9400fb6487c74cd4a7afb26b3344f906bb0d2d4"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/outputbus_ludicrous.json"
+hash = "82cd9d0c5cd560bae073f510c5ff400137f81679b10119e74fb210a036dad649"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/outputbus_normal.json"
+hash = "4f98d193b800accc1a83f1c26d210ad1398d21774f2b42f3c2880aed495587db"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/outputbus_reinforced.json"
+hash = "1481fd51a6d14b01829f7b258901cfb8d74ddf6b9197263180ebd90684cc8505"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/outputbus_small.json"
+hash = "039fc9792d875cee38632fd240e481097863921ed79e4b59980023056cd7e19b"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/outputbus_tiny.json"
+hash = "f481bf4bf66e618c59a64f64c354aae33b118147d44cf48909545eacdc79be36"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/parallele_advanced.json"
+hash = "9f5c3eb41865d7c67f046bed5979895eb7aaa5d64efd8c13184d58195aa406e5"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/parallele_basic.json"
+hash = "03b9f9738551d872330950a7592f7b55700a041b12a62a84129a281a6a1049f9"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/parallele_max.json"
+hash = "f3a367f7f1bc85fa1ac88e879af9bc2268a58b804bf49c65778d6bae0a2ac4fc"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/parallele_medium.json"
+hash = "e54845ddfa19eb2a645687bbaf7d5ef589f67e4a3cfb3da2fb4a9936bb117ccd"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/trappe/parallele_ultimate.json"
+hash = "789fdc04858a324994aaada5ded47fb2fd3a03489ef3238e1ca3daea6224cc13"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/r/c_cobblestones.json"
+hash = "1ac3f1a8dc7b6810d1acee3346245ae0e641ad4dff8efb5ab2654444b71a487e"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/r/c_ingots_brass.json"
+hash = "8b0379e8a062bad7a20afccd4335fd5bd217e730910ec500ede100650a517fa5"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/r/c_ingots_copper.json"
+hash = "46c691fe6cdf2fcdff8d2e32d0efd2af353664d19d36bba4503e520e7d024430"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/r/c_ingots_gold.json"
+hash = "26bdb352d4a28faf3e86306f6f840c73bab4effc6152090db423379d423ad919"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/r/c_ingots_iron.json"
+hash = "48c35442dd2838d8144f8d183fc5692b05c588a8153a324decbbc2208d5330ee"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/r/c_ingots_nickel.json"
+hash = "1ee2d01732dfc6cd63edd2109709507a7dae308b59ec19ceef871fd2630bdd1b"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/r/c_ingots_osmium.json"
+hash = "2b0588e35ecd6ae33409a0fc5ae58e6049cc8c8f100c398f290648463f0b872a"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/r/c_ingots_silver.json"
+hash = "ffa0059054861c3d48951a3110d09f7634047937e84f8e91f897cae80190090e"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/r/c_ingots_tin.json"
+hash = "5fcc1a921ef483f4b0acc97a8e7c3ba583e7018ecec040d15876a4181a932b21"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/r/c_ingots_zinc.json"
+hash = "6d63183649dcfcfe86846125c2256b10103570e88b388ee15ddfa0b5783542f9"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/r/c_raw_materials_copper.json"
+hash = "395f58c44eb5748c5b9d6d56e5771f4a6f7b51f23abde45fb8026cc803e3de58"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/r/c_raw_materials_gold.json"
+hash = "1ee01a1a993fcb1a4b7ae4572add47a708106189f18c6fc515607fe97f30c0d9"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/r/c_raw_materials_iron.json"
+hash = "47c750312e7c21c7d3c5d104ab64c1dbf157ff0a53ed544b064a90763cd3bdfe"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/r/c_sands.json"
+hash = "20114563ba530062096d7ec83316a97c1b1f1c36361579ae6773d989d7a7a58b"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/r/minecraft_coals.json"
+hash = "ba81e8de22aa113560fe24fa5e7b4d43dd6a52c4ddc7094d8665fff7123f74b3"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/r/minecraft_logs_that_burn.json"
+hash = "42d466b11120c33d4178d44df553e644e14a7aed0ba3f4f944995753f5a10ac4"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/reparation/acier.json"
+hash = "60bdf304c292e0c14e83ee1f02cfda2b298752dd9bc1ca8c9d99f7c4bd265463"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/reparation/composite.json"
+hash = "c3aedd1b85000826c1c7f168f3cf31f953d3bf00218cda58203e840b18f6b7f1"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/reparation/cupralite.json"
+hash = "32ef7a5f8871bf38ef8449c92f76e28a066ecf8cc9193ee349cd74e9bd74c227"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/reparation/fonte.json"
+hash = "afe4d9b65047d97bd7c4a66ba153818bcd483c72342247a5df803331eb4c1007"
+
+[[files]]
+file = "kubejs/data/bassecour/tags/item/reparation/stellarite.json"
+hash = "b5d1db1e737bd65d2c9057c11982895b96fef50b81a01fd6d4da93c65809846d"
+
+[[files]]
+file = "kubejs/data/c/tags/item/roost/tier2.json"
+hash = "d18ae9a8a072cee3c9e066a5c6ceeb10ac337bcc074069a3ac3311fc6d5d2587"
+
+[[files]]
+file = "kubejs/data/c/tags/item/roost/tier3.json"
+hash = "f02d111d752e9dd3bcdb87306338b274fa7ae171e352c0e9c97da51564344f42"
+
+[[files]]
+file = "kubejs/data/c/tags/item/roost/tier4.json"
+hash = "17b25c60a10d5bc3541a9db871c9574326bf89df44b9e368b2ed8cf3b2b2ef0c"
+
+[[files]]
+file = "kubejs/data/c/tags/item/roost/tier5.json"
+hash = "95d33f05d79b43812e6da7895aef6187cfc33cd69e0de37f77ac5732be71c6f1"
+
+[[files]]
+file = "kubejs/data/c/tags/item/roost/tier6.json"
+hash = "4c2d9302c5c47d6ec3f039e5003212103c8b20dae6b1c4571afe1ee4d7044837"
+
+[[files]]
+file = "kubejs/data/c/tags/item/roost/tier7.json"
+hash = "e328285cc38c53f727308a1d434591350b67edd974b5c1af6875cf86911c8c94"
+
+[[files]]
+file = "kubejs/data/c/tags/item/roost/tier8.json"
+hash = "76973064de5aceb8f1ba918341d572629aebeec57b4baf4840c3103fecbec4c8"
+
+[[files]]
+file = "kubejs/data/c/tags/item/roost/tier9.json"
+hash = "8e94676b26b59014a6ed098ec0030312abbc1a16a36bdab82111a129b2c02324"
+
+[[files]]
+file = "kubejs/data/c/tags/item/roost/tiered.json"
+hash = "25bf1c3815bff19cb3b03aaa7570fd22fb37a7f56416ac689505237482a15ee0"
+
+[[files]]
+file = "kubejs/server_scripts/bassecour_retraits.js"
+hash = "ab0b0d94be9ec9eeed37bc010dde293fdab972fb81889bdf89b7c693f87cf610"
+
+[[files]]
+file = "kubejs/server_scripts/bassecour_vol.js"
+hash = "d36a429a955f95a138146b8c16cdeb1c887e206f45a313be9b6d411a6d19a9c4"
+
+[[files]]
+file = "kubejs/startup_scripts/bassecour_registre.js"
+hash = "d480978672dd1fd20fc2ddeae916766bafc4fd5a6ea0361d8d0ecde794444d78"
+
+[[files]]
+file = "mods/accessories.pw.toml"
+hash = "2017362c793d95887d38b3353abb7c77f212175e82ed848296575ea0e466b7d7"
+metafile = true
+
+[[files]]
+file = "mods/actually-additions.pw.toml"
+hash = "3fd67e682e6c03107722cbe2cae5a0d55f742d9ee32df8471a1d47cbaac77b52"
+metafile = true
+
+[[files]]
+file = "mods/ad-astra.pw.toml"
+hash = "5386763a89493ea2c4ab581e66ace9317641e4c6c5f094769b13e83b1f6be7aa"
+metafile = true
+
+[[files]]
+file = "mods/ae2.pw.toml"
+hash = "e5a4c0315e40bab4b2ba410dd5d2dd8b7662eaea525c1b2e6bebfa35fe3e71c7"
+metafile = true
+
+[[files]]
+file = "mods/aether.pw.toml"
+hash = "cc3f6e6e8f1838d16e47cce9241e32176279673efb1438ff4451ccffa9579b14"
+metafile = true
+
+[[files]]
+file = "mods/almanac.pw.toml"
+hash = "251d6b4f85e9436a0a5a978e35666788065c4352974f01071130107f8812e620"
+metafile = true
+
+[[files]]
+file = "mods/almostunified.pw.toml"
+hash = "3805fe2877cffdae5e7bf74d85069a2535daa39a0f3ed766755be49294a07680"
+metafile = true
+
+[[files]]
+file = "mods/ambientsounds.pw.toml"
+hash = "1801f6f6bf0bd7eaf33544c0ad137f9162aa35239a030efe29a899f5c28bddfa"
+metafile = true
+
+[[files]]
+file = "mods/amendments.pw.toml"
+hash = "c2fb51dbf87b9d684fb3ce3a09bb15d210f8d65bd113e9de0e4d72ac36bf8a11"
+metafile = true
+
+[[files]]
+file = "mods/another-furniture.pw.toml"
+hash = "846290a7a2b0af86414001d097ddc694b58266f8e9f57e3d381fda3e64e81212"
+metafile = true
+
+[[files]]
+file = "mods/apotheosis.pw.toml"
+hash = "e154d7fb16dc7eb6ace7b88b3896955bb66f58c2daafe93c7ae3327ee418a509"
+metafile = true
+
+[[files]]
+file = "mods/apothic-attributes.pw.toml"
+hash = "8f5f05a72596ecc0dd11be483785c8a521e987dc2fe6d2fef212c2a382a0c779"
+metafile = true
+
+[[files]]
+file = "mods/apothic-enchanting.pw.toml"
+hash = "0d3ca07f510b7674932be8e109f394ab23aa4cd1aee04020ea0d509a0d1dd619"
+metafile = true
+
+[[files]]
+file = "mods/apothic-spawners.pw.toml"
+hash = "e3cf8a1207e85580723e384bf59688be26b80373b49c1d64972528cdc0dcac6d"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
+metafile = true
+
+[[files]]
+file = "mods/applied-energistics-2-wireless-terminals.pw.toml"
+hash = "0b00e3fcc86a4ab7744269fc576bb23180a29dc0e44954511907a8b5386e3f53"
+metafile = true
+
+[[files]]
+file = "mods/applied-mekanistics.pw.toml"
+hash = "bd25db756e368a27d83240e4345e4cc26d0237943ef0ca56603db1de4e0818f3"
+metafile = true
+
+[[files]]
+file = "mods/aquaculture.pw.toml"
+hash = "6796a0cc60150693f70ffb1e27ea5e33115b369872c39dad6178cd3a79f99b29"
+metafile = true
+
+[[files]]
+file = "mods/aquamirae.pw.toml"
+hash = "10dc7afc136128d610ab128437036a531169ed44195386403366336fa831dffb"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
+metafile = true
+
+[[files]]
+file = "mods/ars-additions.pw.toml"
+hash = "08f46822b355882721807489cbf64a7e8ac03efc1476136e60acbc8dd7dc2880"
+metafile = true
+
+[[files]]
+file = "mods/ars-creo.pw.toml"
+hash = "e735b472ad5c38359636d5abb84ed1baeb461f72aa19c324c349543823a16188"
+metafile = true
+
+[[files]]
+file = "mods/ars-elemental.pw.toml"
+hash = "484295b8e2fc0cd8311a28303b9d06e75ec31e7fbb9241a25e548936eb34a1c8"
+metafile = true
+
+[[files]]
+file = "mods/ars-nouveau.pw.toml"
+hash = "9e488ed9c3c342d69f985178c7a88c7f91468d2d9c67b10a2b24263f3fab05a7"
+metafile = true
+
+[[files]]
+file = "mods/artifacts.pw.toml"
+hash = "416b7f130791397fb2ceb9e89ce3fd0e870f207c8e40b759c069cb58b7544314"
+metafile = true
+
+[[files]]
+file = "mods/athena-ctm.pw.toml"
+hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
+metafile = true
+
+[[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "039e611740e4495025891315da7e89779e5aee9243591a6b06e2c02b36075abf"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
+metafile = true
+
+[[files]]
+file = "mods/better-advancements.pw.toml"
+hash = "93c4acd165a291c6d1e69c27b05b2747afc926b38a414712263fbc95f42da323"
+metafile = true
+
+[[files]]
+file = "mods/better-combat.pw.toml"
+hash = "438170e7e704a1b8ed67bf0521dc5d77cdeeaabf6f729dba9f8dfdad75330acf"
+metafile = true
+
+[[files]]
+file = "mods/biomes-o-plenty.pw.toml"
+hash = "a4931e5abbec081a08ab3a1d69b2d470596b6361d707a7756f6ad34c0f21f81e"
+metafile = true
+
+[[files]]
+file = "mods/bookshelf-lib.pw.toml"
+hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
+metafile = true
+
+[[files]]
+file = "mods/borninchaos.pw.toml"
+hash = "a2c8cf1a4fc5faed55ca1f8d04f7abaa1c8282b9bcd70e1b3e607181923f48d9"
+metafile = true
+
+[[files]]
+file = "mods/botany-pots.pw.toml"
+hash = "da045434a9f317ecfef588e409566b6679c76eed01ddc3a0652edce203113a68"
+metafile = true
+
+[[files]]
+file = "mods/botany-trees.pw.toml"
+hash = "75ee5511e4bb37c0f13486e2a550bea43dcf630f38201b4c61a1ae284cbccf94"
+metafile = true
+
+[[files]]
+file = "mods/brewin-and-chewin.pw.toml"
+hash = "22d9510588b081cf9905f6549d24bc11012aa8d9c7d38a8619ab9db5ccb7b9a8"
+metafile = true
+
+[[files]]
+file = "mods/building-gadgets.pw.toml"
+hash = "2ddd7b954c4a91910405e392b07f059c010dd092e9da096f381e925595ce741f"
+metafile = true
+
+[[files]]
+file = "mods/carry-on.pw.toml"
+hash = "838dbcb90c93bab58691e82c95045bd97c3e096e3a2680a00cf063e56ce35ce3"
+metafile = true
+
+[[files]]
+file = "mods/catalogue.pw.toml"
+hash = "98db626859ef290e5f7be9084d9f8a4b93ef441a8762ff08cebcf36308b36225"
+metafile = true
+
+[[files]]
+file = "mods/champions-unofficial.pw.toml"
+hash = "3ad12dfd304d01d054083adbf528f5b5669e6ca1e2ec462784d9fd07c4e6c5b7"
+metafile = true
+
+[[files]]
+file = "mods/chipped.pw.toml"
+hash = "24c6c3fe917ffbcef04e788dec3e003d0ed03433bc00f9cf4f23fe9b85636aa7"
+metafile = true
+
+[[files]]
+file = "mods/chunky.pw.toml"
+hash = "1d5cc2b6dcfd1fc3adba4566b1c29b57ff1175316678c1f22e63cbc3e28a5ba0"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "75181b55e0407d1fca1e2f346c6501f919f5109545990ddfb66db9cd1b771f8a"
+metafile = true
+
+[[files]]
+file = "mods/clumps.pw.toml"
+hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
+metafile = true
+
+[[files]]
+file = "mods/combat-roll.pw.toml"
+hash = "9bb81c87fca7a6429a10e18ad8665fb9accd758f53737f1a5543787be8308e51"
+metafile = true
+
+[[files]]
+file = "mods/comforts.pw.toml"
+hash = "36f2f6e74b7dbeccb504572d47006582207544fa234a095093b97adfc7ecd5ac"
+metafile = true
+
+[[files]]
+file = "mods/common-capabilities.pw.toml"
+hash = "2bd9170c8b9275f9e6861bec3a020f4200a388207720428ce5105cd062a1f01d"
+metafile = true
+
+[[files]]
+file = "mods/common-storage-lib.pw.toml"
+hash = "973d189eb0bb8a514bebc50e78bdbcc5f9e7b3d4869b3a9718ca63ca3afff215"
+metafile = true
+
+[[files]]
+file = "mods/connected-glass.pw.toml"
+hash = "376b22883dd4642dee7bf1e727440cb01d87d72293952a1ddf0c2f1c25fa7863"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
+metafile = true
+
+[[files]]
+file = "mods/cooking-for-blockheads.pw.toml"
+hash = "529db3d713e4ab48e128f74841f6f90f0f1aed44b57fdb1cc9475de69b59b77a"
+metafile = true
+
+[[files]]
+file = "mods/copycats.pw.toml"
+hash = "b6b702e432d0a9089ab5ccbf0c83951f6afe1315822c668659b8b04e4f3b99f7"
+metafile = true
+
+[[files]]
+file = "mods/corpse.pw.toml"
+hash = "50f0fe22bec82ed6336a259931394271a1ebb71bb77e682ee233d96134305ccd"
+metafile = true
+
+[[files]]
+file = "mods/crafting-tweaks.pw.toml"
+hash = "b63999aa63a273098f42e22d8d5018c8617b8e2babdffc752d9aad3eefaaa76d"
+metafile = true
+
+[[files]]
+file = "mods/crash-assistant.pw.toml"
+hash = "f13994485d9005720181e64c20c8b20204edea6749030877fdcbe0b6fd6de443"
+metafile = true
+
+[[files]]
+file = "mods/create-deco.pw.toml"
+hash = "67a405e6307f900d168deaa954a4309c3b44a6025e4efd7b8e774b6f9d3a69cd"
+metafile = true
+
+[[files]]
+file = "mods/create-dragons-plus.pw.toml"
+hash = "dcbb37e828a2f915e64a2ef839a742761a553a2e3b923b000ffba95db7503ac3"
+metafile = true
+
+[[files]]
+file = "mods/create-enchantment-industry.pw.toml"
+hash = "5f76bdf0fe120e62cc3ae298e911727fa45c70dd191fd9c2b213029c7601576c"
+metafile = true
+
+[[files]]
+file = "mods/create-mechanical-extruder.pw.toml"
+hash = "6e064a3988937e06dfa307c8c395c73461819f9135197bc30563c6f13d1f1da4"
+metafile = true
+
+[[files]]
+file = "mods/create-new-age.pw.toml"
+hash = "39499039e11a6e0f50542d80af94c172342fdb686f3a59d5ee4457d978a54e75"
+metafile = true
+
+[[files]]
+file = "mods/create.pw.toml"
+hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
+metafile = true
+
+[[files]]
+file = "mods/createaddition.pw.toml"
+hash = "e5052e0fcba9af1e3c6c0734829b441bc5a23012108bf203ca01825ca12ff6b1"
+metafile = true
+
+[[files]]
+file = "mods/creativecore.pw.toml"
+hash = "1eb81b032d31a3e8985cff247e8318dce7993883c32f6f2a37fe0011e16f4105"
+metafile = true
+
+[[files]]
+file = "mods/creeper-overhaul.pw.toml"
+hash = "cd4c4ec6ef26d2b61e0cb0bdd398e8d528b88ebf739fc0898bc8cb2f7a88debb"
+metafile = true
+
+[[files]]
+file = "mods/cristel-lib.pw.toml"
+hash = "08a334ae5565e122d26b819cba16ce784776a10fe100ab2b22de72a5a2bac653"
+metafile = true
+
+[[files]]
+file = "mods/crlib.pw.toml"
+hash = "91590b01c6c8a5e8d5e100ae44972cedf0c0dd58fe982f662c817995decc931c"
+metafile = true
+
+[[files]]
+file = "mods/ct-overhaul-village.pw.toml"
+hash = "c5fca9eb7028486e6d9f71823077465e22946031968f8cc0ede491d317978394"
+metafile = true
+
+[[files]]
+file = "mods/cucumber.pw.toml"
+hash = "b2059d79bf6e41281a26b5b75a8f0cb20804079fe49a22042a26aa5ce28ba7f5"
+metafile = true
+
+[[files]]
+file = "mods/curios.pw.toml"
+hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
+metafile = true
+
+[[files]]
+file = "mods/cyclops-core.pw.toml"
+hash = "60cf7fde58bfdc2cefdad07683c17373dfcbd12dc6860211a6e63b2a8e71c848"
+metafile = true
+
+[[files]]
+file = "mods/deep-aether.pw.toml"
+hash = "e3211d7d54a7203a183ed3b453be5dd52d27f389dbef26dd7e769f20e1dea81f"
+metafile = true
+
+[[files]]
+file = "mods/deeperdarker.pw.toml"
+hash = "a9ecc4476d26e707189e9f988c19f22961c33dfd5e5b4db1dfd6f87c6a81c545"
+metafile = true
+
+[[files]]
+file = "mods/default-options.pw.toml"
+hash = "a6967d761dde867ccc1af53dc9f4e530eb9917a9cb21d0fc15708e8cd2c0f2ba"
+metafile = true
+
+[[files]]
+file = "mods/dungeoncrawl.pw.toml"
+hash = "ea9aa01bef9a96106305fb131a39311e0acd7682ed863e8814cf1cfd5403ac88"
+metafile = true
+
+[[files]]
+file = "mods/dungeons-and-taverns.pw.toml"
+hash = "b9244dca740d333c22f3425991fdd2fd40d3ae12384079a40a6fb7d4bca18a18"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "ae6fd52d8bdcbeca5bbe6db840f22f92c1928fe0fda22017b19612b9b00a245a"
+metafile = true
+
+[[files]]
+file = "mods/easy-villagers.pw.toml"
+hash = "0bdddcb5c48cb5fb1fee738a7dcf0d06bcdaa95c6ec3e2ac85cc87ecad2d26ce"
+metafile = true
+
+[[files]]
+file = "mods/effortless-building.pw.toml"
+hash = "acca756841ee5e088eaec9474758e402247965f3adf6d7ccd612bb715aa836c9"
+metafile = true
+
+[[files]]
+file = "mods/eidolonrepraised.pw.toml"
+hash = "c6646f16421bf0fc33ebee83e6d2e828db829f49e85f8b6ec6bee29aa5735ec9"
+metafile = true
+
+[[files]]
+file = "mods/enchantment-descriptions.pw.toml"
+hash = "88b9e727611f06350c407aeb4ccb41207b5058fef127abe0ff24c13505618aaf"
+metafile = true
+
+[[files]]
+file = "mods/enderio.pw.toml"
+hash = "f0482bc4672da66931ed8b0ddcf734461f85066c4fc85d2a787594efd8756d41"
+metafile = true
+
+[[files]]
+file = "mods/ends-delight.pw.toml"
+hash = "03a2f273597c1d2bef87eaa60af9287d7d54ec68cc0a0d4b5b79e1497b16ad3e"
+metafile = true
+
+[[files]]
+file = "mods/entangled.pw.toml"
+hash = "88cf96c7d670dda6a4a06f28a6e9625cc5ca0a08bceeeed88694b7c44deeb249"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "2245e143a7f25789d22a1807aeb0b240aba3bf542fe280d5759de9c49c48c564"
+metafile = true
+
+[[files]]
+file = "mods/evilcraft.pw.toml"
+hash = "f52c49ff770e2a940a56fa7fbdfa989f12cf97fb442ea8167756d10840d77e0c"
+metafile = true
+
+[[files]]
+file = "mods/experiencelib.pw.toml"
+hash = "2b7322212c48fbc1a635096a51849dbbcbcb532da8feea9678b26d77e9150e46"
+metafile = true
+
+[[files]]
+file = "mods/explorers-compass.pw.toml"
+hash = "0670ca65c7208aa8211883fae30c935f53cad38196aac46723b10e7bbc695113"
+metafile = true
+
+[[files]]
+file = "mods/explorify.pw.toml"
+hash = "133a8fa53146424351e19d604b1d47a100797a3361b8cb3c2ee8971ee84f63b4"
+metafile = true
+
+[[files]]
+file = "mods/extended-ae.pw.toml"
+hash = "03494a76b42b1b79e4d36a93317b8e884cafdb7e08f6103ce47ecd4e4df57645"
+metafile = true
+
+[[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "afd397f0434372e5c3d4d2567f37007d4e2d2b7bdbeda9fd6b563e37934a9f97"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
+metafile = true
+
+[[files]]
+file = "mods/flux-networks.pw.toml"
+hash = "ad8209e472d463c9fcd19ca708fcd9c1a4a1bc69c9f0ca22efeacb414e9ab7a8"
+metafile = true
+
+[[files]]
+file = "mods/forbidden-arcanus.pw.toml"
+hash = "1781b20756b9c2b0bd930e18bbe7cd8c66d822018d95d74b5ffbbfac19aa94ff"
+metafile = true
+
+[[files]]
+file = "mods/fragmentum.pw.toml"
+hash = "54eed6cea4cc28e8859b7b4ed926b88cbf1e156e54af6936379712e5ef3222f9"
+metafile = true
+
+[[files]]
+file = "mods/framedblocks.pw.toml"
+hash = "6d937e4bbf525c3d446fb1fc37cc9909a5a5cbecbd4f4451872bf94dbc06d986"
+metafile = true
+
+[[files]]
+file = "mods/framework.pw.toml"
+hash = "dd0153bc05a3ffc8592dfaf35b4e8014127e6e1b352d7c18462d49a1ed7a5035"
+metafile = true
+
+[[files]]
+file = "mods/friends-and-foes-forge.pw.toml"
+hash = "c9cc02fd0b4808964c9b04f5888bd18da03e8ea2523ac0b0eb30124c0075fdde"
+metafile = true
+
+[[files]]
+file = "mods/fruits-delight.pw.toml"
+hash = "c293050bd81b54250029d6226b041dea3c218a19bde32e9b8b6bccd5b00b95d1"
+metafile = true
+
+[[files]]
+file = "mods/ftb-chunks-forge.pw.toml"
+hash = "fe87173e15a7e2a7543c553708cc3f49a346bcb686cec4977fce6c3efafe4521"
+metafile = true
+
+[[files]]
+file = "mods/ftb-essentials.pw.toml"
+hash = "6fa984dc1b5905ae909b417ed1cd92d6b536ba4832ed8c8d95aa9d424ad789df"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library-forge.pw.toml"
+hash = "1c653566b0cea97e9282c23458a28b7de879e5fd226f5bb3455502adabfc839d"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests-forge.pw.toml"
+hash = "4c973a826e4e866c3fb4d1813ebdf649526af21a332a83856ae4a2fd57362283"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-forge.pw.toml"
+hash = "d1665d3000a0857df2d4ea5d3b3a6c5e2b0a60b0c83f8c0f30f05b5305b1878f"
+metafile = true
+
+[[files]]
+file = "mods/ftb-ultimine-forge.pw.toml"
+hash = "3529bc9c3a7b54933869be1d1d84a948d091c3d6064bbb6b17874d7c153b4dca"
+metafile = true
+
+[[files]]
+file = "mods/ftb-xmod-compat.pw.toml"
+hash = "2cfad52dbc5bd12df95bf3b3f8de574bb7d185a90caaf32829a9b19bc98aebe8"
+metafile = true
+
+[[files]]
+file = "mods/functional-storage.pw.toml"
+hash = "1faf48b7c3887b3b9ccae6999c9ebb36e9424009b8d3be5c4275aa7c0f139bcd"
+metafile = true
+
+[[files]]
+file = "mods/fusion-connected-textures.pw.toml"
+hash = "ed3ea4a28a0e9c706c4d69a9cec0211caa51883068a9df631c53176fc06a4096"
+metafile = true
+
+[[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
+metafile = true
+
+[[files]]
+file = "mods/gateways-to-eternity.pw.toml"
+hash = "677912b683eeda568c6e81d235c2411461c1d212608b5440a79d5abbd2c5fc1d"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
+metafile = true
+
+[[files]]
+file = "mods/get-it-together-drops.pw.toml"
+hash = "1f805479ca7f01f27c1bf662d7d9ccb9e3935e7007e05b469b1072ca09e9e421"
+metafile = true
+
+[[files]]
+file = "mods/glitchcore.pw.toml"
+hash = "e53646f88aeb6bd54c38db50da972abdac91e83c145a8f974107b0ca103b15bc"
+metafile = true
+
+[[files]]
+file = "mods/globalpacks.pw.toml"
+hash = "a7f2ae8ea415e95ce1a3518b66edcaf124d8903ff9101d07331f7fec92b3400f"
+metafile = true
+
+[[files]]
+file = "mods/glodium.pw.toml"
+hash = "8b30d03470cc27030f42b6719cdb8975f163ed336fc8592f0277a4291bb08aec"
+metafile = true
+
+[[files]]
+file = "mods/gravestone-mod.pw.toml"
+hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
+metafile = true
+
+[[files]]
+file = "mods/guideme.pw.toml"
+hash = "afbf995d300c4337cc36704087731f5c9a3d7bc49f9110bcfe72b9c345f24bd7"
+metafile = true
+
+[[files]]
+file = "mods/hammer-lib.pw.toml"
+hash = "31085f8e2bfb954aa83510ed16b72bffa710e8d12a1e78247e27346619917849"
+metafile = true
+
+[[files]]
+file = "mods/handcrafted.pw.toml"
+hash = "0004feab868f7b873c12db05aae0d0dac6c87b497490b48bb66480e7c8d0f340"
+metafile = true
+
+[[files]]
+file = "mods/idas.pw.toml"
+hash = "3dc25a0102e942f55ff18309e1a92461a5a65d4aae588446ee094cddee72720c"
+metafile = true
+
+[[files]]
+file = "mods/illager-invasion.pw.toml"
+hash = "bf9baef8bb1145e580ae8ee57b285e22838e943c56a96ffb424fd02bf99c468e"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
+metafile = true
+
+[[files]]
+file = "mods/immersive-aircraft.pw.toml"
+hash = "60bc5f39269cc9b2f93611526c62a0ce8600dd211c5b683f485e6e921e352686"
+metafile = true
+
+[[files]]
+file = "mods/immersive-paintings.pw.toml"
+hash = "1724d65ad67f1201ecb5814c495eb4d4d69e4dd446d6ce18d9249379ee5e8581"
+metafile = true
+
+[[files]]
+file = "mods/immersiveengineering.pw.toml"
+hash = "91875c996a9958aeea794843fb449915218625f52aaf0234ccd1faffa887e277"
+metafile = true
+
+[[files]]
+file = "mods/incendium.pw.toml"
+hash = "391f5b0b0fcae3ce77be6ab211435228faec79cb92c50d69471c52ba36b139d6"
+metafile = true
+
+[[files]]
+file = "mods/industrial-foregoing.pw.toml"
+hash = "dfd2a6902f2534a7b6816b0c161baca279bf45ef2f9dde0f670c9b4559ccbebe"
+metafile = true
+
+[[files]]
+file = "mods/integrated-api.pw.toml"
+hash = "7e1463746a1d3e03699c4cbe7c772340fdc7e612acb2803aef000bdefb90fece"
+metafile = true
+
+[[files]]
+file = "mods/integrated-crafting.pw.toml"
+hash = "1ff4683a7f381466101ae73a41ac90411e83671235a53cfc0aa51550669dc65b"
+metafile = true
+
+[[files]]
+file = "mods/integrated-dynamics.pw.toml"
+hash = "df32db3a6845d13076dd3b18f902e1d63b592b29b3bcee39cf38aa1ea067ff82"
+metafile = true
+
+[[files]]
+file = "mods/integrated-terminals.pw.toml"
+hash = "e692b4a3f906d228f7501047e6e2c6a5f8060f2cb724803bf04df7e80aeb287a"
+metafile = true
+
+[[files]]
+file = "mods/integrated-tunnels.pw.toml"
+hash = "d313802b0f669ddaef8634e741184c6bd868c98864807b657913295224c33c7e"
+metafile = true
+
+[[files]]
+file = "mods/inventory-sorter.pw.toml"
+hash = "01d2dc33988b6daf0fad9a63b7474832d3876455d1119d6c6e1dde9d203ad718"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
+metafile = true
+
+[[files]]
+file = "mods/irons-lib.pw.toml"
+hash = "7b2a2b43fe954008be6c638acb6c10586af817fa56b124b407dc23563b9675c1"
+metafile = true
+
+[[files]]
+file = "mods/irons-spells-n-spellbooks.pw.toml"
+hash = "d4eb15bbb7ad77b86a1f7c63cf260dd8419892626b8a8eb3055b5373f0569ec6"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "4de3e4a1a49e332c1ad313283e0403c4273b628d634c17a9ff0c9da3d6b67f9a"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
+metafile = true
+
+[[files]]
+file = "mods/just-dire-things.pw.toml"
+hash = "fd6d935a0145a7992c3ba365c66f655c65587c9c812db55adab264144e11ce3f"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-effect-descriptions-jeed.pw.toml"
+hash = "e869a63e93994ff0254ab63c7e5c14a713a0249fb06ed7c0ad35824ec31c8efc"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-professions-jep.pw.toml"
+hash = "bffd4067f92d5d8ed7a8a3acfdae213e9523ba5a518196cbd0a98d05e95fe6b6"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-resources-jer.pw.toml"
+hash = "17823abb92b0fa339dcfaeb73b188eec80fb968ba9f64f47abf8637073c234c6"
+metafile = true
+
+[[files]]
+file = "mods/konkrete.pw.toml"
+hash = "054a1887da4f14b791910660a2a7a2035ac1382461b881a65fe07b224c03735f"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-create.pw.toml"
+hash = "531aa276b74eabc24566c57412527767238c74ee16b9c646dff511f56dba990c"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-mekanism.pw.toml"
+hash = "828f12a754a929bf2e955cf9d0acca4cbe305f172e94c556fe9b0704bcaff7e0"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
+metafile = true
+
+[[files]]
+file = "mods/l_enders-cataclysm.pw.toml"
+hash = "f262b49b1038ef9f67704e0629da6aafa84cf4f760273589f5d73530ca5d74b5"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "ebf0dae777cc19c354a662dc8144009dff7269b2d05624b4591fcb7de56fc14e"
+metafile = true
+
+[[files]]
+file = "mods/laserio.pw.toml"
+hash = "0d7ce37fd00f170025118f0e3fbeef7f4e7147c332b1a5a4e924950eb5e36bc0"
+metafile = true
+
+[[files]]
+file = "mods/lionfish-api.pw.toml"
+hash = "64acab1580ca6edd8b1dd185e914aeee7aa551a88a7cd7f0f9370a82aaadfef6"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
+metafile = true
+
+[[files]]
+file = "mods/lmd.pw.toml"
+hash = "80da9a0429682809b417e1f706aa43d6345b73e3581afe7be50b95b2aa7f2297"
+metafile = true
+
+[[files]]
+file = "mods/lodestone.pw.toml"
+hash = "8590e77951c4fb7c1ac4a52f8e1e0fa0103518b8c64ef3ae55ae654bfd6d2594"
+metafile = true
+
+[[files]]
+file = "mods/lootjs.pw.toml"
+hash = "e42581d8eb65aa947dcbe6edb71b2082e84f31936b01f131758395d88dabc919"
+metafile = true
+
+[[files]]
+file = "mods/lootr.pw.toml"
+hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
+metafile = true
+
+[[files]]
+file = "mods/macaws-bridges.pw.toml"
+hash = "0c961c709297bcc89f2f07e1eb1049e4d21a331adb020f1786e5a9a0883e037c"
+metafile = true
+
+[[files]]
+file = "mods/macaws-doors.pw.toml"
+hash = "b00f8b696187f092a939b7bbbf2ad2f249665776465bac594e2d0f4f37d36dc4"
+metafile = true
+
+[[files]]
+file = "mods/macaws-fences-and-walls.pw.toml"
+hash = "ea28bcac23c070998d1f7df5dcbf248831c33f59067eaf2fd125adfa07c5722c"
+metafile = true
+
+[[files]]
+file = "mods/macaws-furniture.pw.toml"
+hash = "52019f01292cb860fa135485f941fff42f97910267bf122f2f797e31109bb93f"
+metafile = true
+
+[[files]]
+file = "mods/macaws-lights-and-lamps.pw.toml"
+hash = "87366a5d82152829103539d930ad9c0e8edbd5a917f65657db76f718f5296927"
+metafile = true
+
+[[files]]
+file = "mods/macaws-paths-and-pavings.pw.toml"
+hash = "e04b1ac906167721ae2696ec837be362e6d6da252e8bc5c0bac29974fbae0461"
+metafile = true
+
+[[files]]
+file = "mods/macaws-roofs.pw.toml"
+hash = "b5f1c37740051774214d8dd035df9bac68ddd4d8c71ed8949fdaabd5949829de"
+metafile = true
+
+[[files]]
+file = "mods/macaws-stairs.pw.toml"
+hash = "abae13cbccdb8789a929cc4d2f9fc38f93ef6bb9082a87f931fcef1b1695cbe6"
+metafile = true
+
+[[files]]
+file = "mods/macaws-trapdoors.pw.toml"
+hash = "4a1f84dbcd179fa481a4d0e5f45da24415158d373117348d4438eaceff4f5fcc"
+metafile = true
+
+[[files]]
+file = "mods/macaws-windows.pw.toml"
+hash = "450ed5663bf1d12ffddc78eda5aa56cb7808cbdac6db8102d18461361aaa555f"
+metafile = true
+
+[[files]]
+file = "mods/mahou-tsukai.pw.toml"
+hash = "35241e0a2e68fb7a253bda3a1d0eaf8e2597bf4aa4e385a53bc901f00fbe985a"
+metafile = true
+
+[[files]]
+file = "mods/malum.pw.toml"
+hash = "0213b6ecb4784b9f57bf3d66444c61ce357b365c8bef2d10363d0c7f20b86e58"
+metafile = true
+
+[[files]]
+file = "mods/mcjtylib.pw.toml"
+hash = "90336b22eea675a8e61737d52b7cd4f0d4c5c43e4e88a87d5eaab14d9d541779"
+metafile = true
+
+[[files]]
+file = "mods/mechanicals-lib.pw.toml"
+hash = "c9e181185e3177d43fc9bd8d919288ac1bc0ce6b85e7049890f3eb231f5be10d"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-generators.pw.toml"
+hash = "0ec2ceb5602df266d2e07bdc0bc409cdd3d325a6b5136554787779cdf8057a27"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-tools.pw.toml"
+hash = "efafea92ef966ffe7c3c31209b643a9bbcccb3a8a5a02347b49ff50e015980fe"
+metafile = true
+
+[[files]]
+file = "mods/mekanism.pw.toml"
+hash = "42061fd570a0b7a8063c0860056c6391593190caa0f12d3b49105e52a56817fe"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "d7ff27bf5e0c0bd5ede8303d5a41cec193f700292c78c86ad6812a5193f013d9"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "f1fecbcbee6806a14efb3bd38ccf10166b48004967fbe72b6c31224e5e9fc5ea"
+metafile = true
+
+[[files]]
+file = "mods/mining-gadgets.pw.toml"
+hash = "9914ef0b6e1458d4c1e12637209bd89ff8d63f1b2ea48a4077c958cfb3ddfbf7"
+metafile = true
+
+[[files]]
+file = "mods/mob-grinding-utils.pw.toml"
+hash = "ed334bd8ff25757d72ac569a854f0a846b786d7704c2c36ebd95c00b97c7a6fe"
+metafile = true
+
+[[files]]
+file = "mods/modern-industrialization.pw.toml"
+hash = "d3f9033092804e7a0ed1ece589fd3dc5e1301ca2c4869109f92733aacf1fda3f"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
+metafile = true
+
+[[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "baffe975cc50a52d106aa2449dc539f000b339419f5527d85b7fc840efaf9cc1"
+metafile = true
+
+[[files]]
+file = "mods/modular-machinery-reborn.pw.toml"
+hash = "d1c60449fcc367541e6cc0fe678de595280c6e53b8b30293bfa4b7a2dce4d999"
+metafile = true
+
+[[files]]
+file = "mods/modular-routers.pw.toml"
+hash = "2d0e07346e9d59b3839eb3564d5d6a3a53d8bc93d24892a857c5769f239e5c92"
+metafile = true
+
+[[files]]
+file = "mods/moogs-structure-lib.pw.toml"
+hash = "73c5facaa95e5685d45addf7ed78929d889bc90c6754dc568a31a9ad171a7458"
+metafile = true
+
+[[files]]
+file = "mods/moogs-voyager-structures.pw.toml"
+hash = "17f568e56f1038d84fe6e74de974f7ec178dec3c884b09cebb0e651366b88e28"
+metafile = true
+
+[[files]]
+file = "mods/moonlight.pw.toml"
+hash = "bb5f6ca342d78b5ca5a1c1fd0d31f0be6af40c0a9355fd5a75ee275c4b93e1c8"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "e484cc8f8f03940addbb053b09e9efd2804785d95240719b81393942eb3883d3"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
+metafile = true
+
+[[files]]
+file = "mods/mowzies-mobs.pw.toml"
+hash = "02aa4dcb8fa24cffcd2182c66683c2a476a95abf53002373f953a49737a587e3"
+metafile = true
+
+[[files]]
+file = "mods/mutant-monsters.pw.toml"
+hash = "e672245ac368cb42b521a0be668fed61a5b5129d25eec7b8db7722e8f49e2292"
+metafile = true
+
+[[files]]
+file = "mods/my-nethers-delight.pw.toml"
+hash = "cf98a93ea429786de97d9d7b70c72468909e0b9d1799def65b7c29c419c8d362"
+metafile = true
+
+[[files]]
+file = "mods/naturalist.pw.toml"
+hash = "607da40a1b301721af35c07c3ee5eb06f82c2a13722037d0cd7d2584ab2dbe57"
+metafile = true
+
+[[files]]
+file = "mods/natures-aura.pw.toml"
+hash = "4beceb1836667c61a7b566ad25508bf228d2019f1a5c0cd5c4bac16a31901a46"
+metafile = true
+
+[[files]]
+file = "mods/natures-compass.pw.toml"
+hash = "35acdf433fe8f8599f59975e848efdb717663c2c471d3a5dc18743799795a736"
+metafile = true
+
+[[files]]
+file = "mods/noisium.pw.toml"
+hash = "b3e831b3e4d6ddbf23806b0fec6087eca264af1ebc04e747c89024972aaa8607"
+metafile = true
+
+[[files]]
+file = "mods/notenoughcrashes.pw.toml"
+hash = "09ba6db54e6f13fafa1e12a9adcd83db9137617d631288579f520ab11b4bfe9a"
+metafile = true
+
+[[files]]
+file = "mods/nullscape.pw.toml"
+hash = "dcfbfa39abeaba554c2c5323f9b9a3ec58dfc386aca2d237f73948abdbdc7125"
+metafile = true
+
+[[files]]
+file = "mods/occultism.pw.toml"
+hash = "8c23e63e94bb05069e27518d72d9671782892fe284f19a250b825e7bafb9d37f"
+metafile = true
+
+[[files]]
+file = "mods/oceans-delight.pw.toml"
+hash = "7bf7c8369bd28212a1e294c60310ccb72f1eb773630970e6ab106ae666766cd3"
+metafile = true
+
+[[files]]
+file = "mods/ok-zoomer.pw.toml"
+hash = "413494b5ba534461e22545173a8cc6e98b04962a0ee9514498b830b99d4acabe"
+metafile = true
+
+[[files]]
+file = "mods/oritech.pw.toml"
+hash = "d3cd293f0937b39348afb64fd978d9f5f9953ddd41bb65b740478976a09b142d"
+metafile = true
+
+[[files]]
+file = "mods/owo-lib.pw.toml"
+hash = "6514f98b34602b789fc2dbcafe7a67468d1c94d74965a0142a79b7ab23628a9a"
+metafile = true
+
+[[files]]
+file = "mods/packet-fixer.pw.toml"
+hash = "84cb0dcad9ac46d22adba4fb7924951affa6ac5e46027a3b25fa9a0db8d91b2b"
+metafile = true
+
+[[files]]
+file = "mods/pams-harvestcraft-2-food-core.pw.toml"
+hash = "d3b6da00a8b8d72523b695ce09433557b6501c78ed56b9adc96df34c6d2dbaf2"
+metafile = true
+
+[[files]]
+file = "mods/patchouli.pw.toml"
+hash = "d7f360ebb9f009d6dc0b368cd8fa399bdff70c0f6ef931687b2a35137f72715d"
+metafile = true
+
+[[files]]
+file = "mods/paxi.pw.toml"
+hash = "215d597764d5c5db89e700fc3495b72dc0a7f09c975de19dc8c580bde3469a5e"
+metafile = true
+
+[[files]]
+file = "mods/philips-ruins.pw.toml"
+hash = "2488bf19149e671ab9fc63823029b19ebae6c4eeabb7ff748c0be341758a246b"
+metafile = true
+
+[[files]]
+file = "mods/ping-wheel.pw.toml"
+hash = "650330109d21831664d2ff597c7a90200eda69a1efaca4e9b0b6b6297ac3c364"
+metafile = true
+
+[[files]]
+file = "mods/pipez.pw.toml"
+hash = "03c2188c7c5aa4407964fd3bb20074b52eb2adf8897c3a22897cc037446450ce"
+metafile = true
+
+[[files]]
+file = "mods/placebo.pw.toml"
+hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
+metafile = true
+
+[[files]]
+file = "mods/playeranimator.pw.toml"
+hash = "93284ca7f2f23f0bb76d42b797cabf2aea1914ee9825bec82bf6ffe4c60dda0d"
+metafile = true
+
+[[files]]
+file = "mods/pneumaticcraft-repressurized.pw.toml"
+hash = "46838ef65d3c86f6b77f136f525ecf234a0c48fb6bba19a267a179861cc924da"
+metafile = true
+
+[[files]]
+file = "mods/polymorph.pw.toml"
+hash = "d935e4ce118d15c88b10809df85e801f0e9577855f870f3c28e5a0bd5e7fecf6"
+metafile = true
+
+[[files]]
+file = "mods/powah.pw.toml"
+hash = "dc9fec9f7c8410ed73c1d9dec65df90b83af5a62a86e6a33b55dec5641f49f17"
+metafile = true
+
+[[files]]
+file = "mods/prickle.pw.toml"
+hash = "c99c5bac469e8d6ece5aae80f08635e3bbb8367f0c586b6288573c725faefe69"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
+metafile = true
+
+[[files]]
+file = "mods/quark.pw.toml"
+hash = "2b05d3abd5691664ab4c0914f420bcced2fb3097514810e709992a7b5b0f8738"
+metafile = true
+
+[[files]]
+file = "mods/rechiseled.pw.toml"
+hash = "6bee7be8af8f9247fbf84dcd1ec9af2adaa42e55d52ab8a5bfe9b6ff7c94da46"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "195f7b3fc29f010350348c0a89166fff363880e93cb3a0fa5873ef7fce7b5faf"
+metafile = true
+
+[[files]]
+file = "mods/refurbished-furniture.pw.toml"
+hash = "208de52370a896983814bd3f69ed0e2b46ca52d99603656562f3890f96d151da"
+metafile = true
+
+[[files]]
+file = "mods/regions-unexplored.pw.toml"
+hash = "3dcbee513d6df6f3feeca4749a60f0b425fe6b729af700eab5d8dfd50d5c7816"
+metafile = true
+
+[[files]]
+file = "mods/relics-mod.pw.toml"
+hash = "4e7957a021038ebf5a82186e96a173479bfb91b87a369db382d5957007fb9cfd"
+metafile = true
+
+[[files]]
+file = "mods/repurposed-structures-forge.pw.toml"
+hash = "f1aab783c14673d62e516fe43887088d1647b125c92c9b9caabd3574169c8d2c"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-config.pw.toml"
+hash = "27721caca5a03b743bf25888e1d984142948069dace31453f103f94f7f24d2ce"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "c0b066684294c33972d562e0cb08ea17b2d31bcf86cd1d6c63b8e968f0eac7a2"
+metafile = true
+
+[[files]]
+file = "mods/rftools-base.pw.toml"
+hash = "71db46d52e3e458d91d1c01e181e0275b509228cff68174cfb23dbb05f9b7f03"
+metafile = true
+
+[[files]]
+file = "mods/rftools-power.pw.toml"
+hash = "c83951a3652b2998164132f49a9d468412b5cb687d515c7c2b37c4831b06a7b3"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
+metafile = true
+
+[[files]]
+file = "mods/roost-ultimate.pw.toml"
+hash = "18d6362eccd5f1c2ed4256ff30e3c8f04fef080e481533f9e531e45b2c133240"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "ce9ddada6ffd55a512149cc474c6a453281a997a5fdf1b7b4a2cc73f875e704a"
+metafile = true
+
+[[files]]
+file = "mods/serene-seasons.pw.toml"
+hash = "bcaac076ac981463ee57b7469430e5fb7ff99f8e2387681e7ac737ca5d22596b"
+metafile = true
+
+[[files]]
+file = "mods/shatterbyte-lib.pw.toml"
+hash = "3a181c58191972f82c8d5b4f364d206da330acccc0fc4d3a4706d791e3cff7b1"
+metafile = true
+
+[[files]]
+file = "mods/shulkerboxtooltip.pw.toml"
+hash = "0bef7b3dd4758a661d3e6827bd390c12ff8a3ede4a66bb2e01e3c760f02bd509"
+metafile = true
+
+[[files]]
+file = "mods/silent-gear.pw.toml"
+hash = "c2e3b590a63736b18eaaedb85e99ba5474fc194a0ba18ea20eb036cdb59fdfa1"
+metafile = true
+
+[[files]]
+file = "mods/silent-lib.pw.toml"
+hash = "d692170020a2e8b1dd1d0af610a14c25553bae66bb3f7372123115b5c7bc6157"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "6f9502735fcac7a35468358e2aa0fd9333b12df885db3325c472d298ce315a72"
+metafile = true
+
+[[files]]
+file = "mods/simply-swords.pw.toml"
+hash = "f11837c4f049aeb3b7ceb086f4c7b1347bfad1826f47722cbdc8b2b38df0067e"
+metafile = true
+
+[[files]]
+file = "mods/simply-tooltips.pw.toml"
+hash = "bb5dc8ac909aee1955532a65145f7ebfc3a88289610298e821a974fdda5f1822"
+metafile = true
+
+[[files]]
+file = "mods/small-ships.pw.toml"
+hash = "921d02a072ec9644b1557eece1a090f0be59fae479e652b1ba9c5cd16afba8f7"
+metafile = true
+
+[[files]]
+file = "mods/smartbrainlib.pw.toml"
+hash = "6e7ce9c2aee5bb72d2698eb89035c9b2458d20daa0782e1a03cfba7a6647621e"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "b2652a820301e1f47c3e6f37e217a30e9b2560f50823412ac73af7092bcd2233"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
+metafile = true
+
+[[files]]
+file = "mods/solar-flux-reborn.pw.toml"
+hash = "6e22a8b883d01b32bfde11ea4cfbcf5d1343dad493f2eac95af98f5cf6295a37"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "dd945602b75e990a597fda385e5bbeefb2e02c580974d779df286be65f6a0a1d"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "a716161a4dd3d0a6818ad797f6f4e3ee3c4908a57bd87b31094654882aa4bb93"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage-in-motion.pw.toml"
+hash = "b167500c4bd7c1a1c517a5be2b5452ed19270a5d4ae2dd75ab3d7cb648b1988b"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage.pw.toml"
+hash = "6f316d52fbc40ac84d89c417675d65892c70a95818769d53668ed3b7255d3ffc"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "848923e74def7cd3996f95ac7f6a9c3fe47c3030f43ae650a74b0a77df96ee49"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
+metafile = true
+
+[[files]]
+file = "mods/storage-delight.pw.toml"
+hash = "4b559c14c6ce28a32c383587b5f8c0e30f3ffc1ed0015e880eac8e561237588f"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "62bd7012826fdcccf17a089055be67f87fb7335c88e73efc52bc9e51a1bf3188"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "93a4de9315a4bd5f342b66269db83901a24be69371c0a745bb9234726113cb3f"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries.pw.toml"
+hash = "e9f37eb4b771b2eaf99452bfd94c1b202f2a2bc057d41bde404eea02ac76a8c4"
+metafile = true
+
+[[files]]
+file = "mods/tectonic.pw.toml"
+hash = "dd46fad79cf33a00123be0a74c73581da72cd98503ef23822a624a08f4b10ff2"
+metafile = true
+
+[[files]]
+file = "mods/terrablender.pw.toml"
+hash = "15962183bec2468058c70e87aa32e902a08489b0f86741088cdc9aa958ba4931"
+metafile = true
+
+[[files]]
+file = "mods/terralith.pw.toml"
+hash = "da7ee99189ad35aac094919fe33cac647d98533b23c228f10d4811f08989e2b8"
+metafile = true
+
+[[files]]
+file = "mods/the-bumblezone.pw.toml"
+hash = "4035465bf59f3f412efc649487c5d0021796b2e801788a701df24bdc100fb660"
+metafile = true
+
+[[files]]
+file = "mods/the-twilight-forest.pw.toml"
+hash = "9088f93a00bc3242f0239a7115bdcbc4480e19c6120f5396fb3af27d77abda3e"
+metafile = true
+
+[[files]]
+file = "mods/the-undergarden.pw.toml"
+hash = "cf08653612ce37b29ebabf07c5dfce80c493927d4cb7760d68a361738fb54d1d"
+metafile = true
+
+[[files]]
+file = "mods/theurgy.pw.toml"
+hash = "8202c50a65e4b2ba83cefc187b6be986a504d1bce6799d2b243dead18b61949d"
+metafile = true
+
+[[files]]
+file = "mods/tips.pw.toml"
+hash = "75ae1758ad2f9e85fc4c54767e41b872142d39b86c07b015e212f8097d56995d"
+metafile = true
+
+[[files]]
+file = "mods/titanium.pw.toml"
+hash = "5470216185196c191b399caccd0d2f6f3c49325b04500b170aa6cb75d639dd19"
+metafile = true
+
+[[files]]
+file = "mods/toast-control.pw.toml"
+hash = "fa20fcc5ccc407316719932b62a59b7caa6829c28c28b7fd149ea82aa838b68f"
+metafile = true
+
+[[files]]
+file = "mods/torchmaster.pw.toml"
+hash = "08aa1a2574bde997cb575648a6ff67b630b68f3783849579b8399ffb3a3829dc"
+metafile = true
+
+[[files]]
+file = "mods/towns-and-towers.pw.toml"
+hash = "a9afe82b3d1b4975dd9f8b3272898450aeb29365678b3779059977301f88c101"
+metafile = true
+
+[[files]]
+file = "mods/trash-cans.pw.toml"
+hash = "27dadd4dde0fb4a173c20bec47353083030cce226af17b4f189a0edd252a6d7b"
+metafile = true
+
+[[files]]
+file = "mods/trashslot.pw.toml"
+hash = "c1e0c805d5ccd49535a6820aa8a2461a516437f90312fcadd393f928e3ce7bf2"
+metafile = true
+
+[[files]]
+file = "mods/valhelsia-core.pw.toml"
+hash = "f05197caaa06d6cf3807ae2d81928c4f5eff1336597b863207c6320ab7f2e4b0"
+metafile = true
+
+[[files]]
+file = "mods/waystones.pw.toml"
+hash = "13cf7527bae1c7fee5228544367577fb7fc56cb85d2e02dd0d2afc30857e91f7"
+metafile = true
+
+[[files]]
+file = "mods/when-dungeons-arise-seven-seas.pw.toml"
+hash = "6817acd8f1a98c3e7c00e61507a9178fa9c7398b356f6e92704656a712157dcd"
+metafile = true
+
+[[files]]
+file = "mods/when-dungeons-arise.pw.toml"
+hash = "485906ff55a5d6ad06070abb80663d6adadc3e4b32f8b52240d8596e7aaef9fa"
+metafile = true
+
+[[files]]
+file = "mods/xnet.pw.toml"
+hash = "a2b4754d864847ac01289377600a3b8b132c4aa56016eca56d95015226ab0230"
+metafile = true
+
+[[files]]
+file = "mods/yeetus-experimentus.pw.toml"
+hash = "5e25dccab496945a5f19bb82383e0ebf98452ffc14cd25c7e0259cc44312281a"
+metafile = true
+
+[[files]]
+file = "mods/yungs-api.pw.toml"
+hash = "dde31f05114c72cb2f58e522417487730b872e456f77fdd02c032c9235791f6c"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-desert-temples.pw.toml"
+hash = "c2cb28859e7bcc0eb4ce59c5792f90fa5f8ab8865f5867ba26a5a345ec60b498"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-dungeons.pw.toml"
+hash = "1496ffa30020676979e65921b91e583a2fdc77e50001e2ed55f99edf1a0ae880"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-end-island.pw.toml"
+hash = "03d964cba45be30fbcbef52f89f3953185737f55c8934d12e199b67194c2b368"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-jungle-temples.pw.toml"
+hash = "c2dc09f214e7c1cecca6cf434776c2616f6d36bd27c06a6b39f985da0453a4f5"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-mineshafts.pw.toml"
+hash = "e839608ebc974e9e7819adc7bf29132ea86fc41b46af540fe0fa39b2007b2439"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-nether-fortresses.pw.toml"
+hash = "50c1731148d91a4ef05cfc47f759ca8fb3dad254e15ce4ecc5732d6fbfa68637"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-ocean-monuments.pw.toml"
+hash = "a2d7176026abf4a68a663b375811a603c508f36062cc7fb5b45416e1462682a8"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-strongholds.pw.toml"
+hash = "03084966c05070b5c4b17cd89234f3c0d813940a2d76b405a6699deac10a0ab8"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-witch-huts.pw.toml"
+hash = "9854b699d5a067c46ac99b1dedeeb529bff3fc18dd079e29b438c4cbf9725f68"
+metafile = true
+
+[[files]]
+file = "mods/yungs-bridges.pw.toml"
+hash = "c5e5f5aed37edd8073ec736e179b6159530ff497f4fe4c4dfaf954c810910433"
+metafile = true
+
+[[files]]
+file = "mods/yungs-extras.pw.toml"
+hash = "cfb7ce4c2b00cedd2e61f7d345b824d6bcc1471021668d2319ee2e4079108639"
+metafile = true
+
+[[files]]
+file = "mods/zeta.pw.toml"
+hash = "4a7817ccda08202a8eeb61e696b4be8e6e9c5ea144c535940f78bade1032bb55"
+metafile = true
+
+[[files]]
+file = "resourcepacks/mob-grinding-utils-vanillafied.pw.toml"
+hash = "742dfde4fa49b58df6fde050d102e5ff574832b692f0f7a7f3050aab65966f58"
+metafile = true

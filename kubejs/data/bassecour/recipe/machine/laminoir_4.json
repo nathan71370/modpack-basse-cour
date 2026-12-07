@@ -1,0 +1,71 @@
+{
+ "type": "modular_machinery_reborn:machine_recipe",
+ "machine": "bassecour:laminoir",
+ "time": 60,
+ "width": 176,
+ "height": 90,
+ "priority": 3,
+ "progressData": {
+  "position": {
+   "x": 86,
+   "y": 10
+  }
+ },
+ "requirements": [
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "tag": "bassecour:r/c_ingots_iron"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 8,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:matrice_plaque"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 26,
+    "y": 8
+   },
+   "chance": 0
+  },
+  {
+   "type": "modular_machinery_reborn:fluid",
+   "mode": "input",
+   "fluid": {
+    "fluid": "bassecour:vapeur",
+    "amount": 100
+   },
+   "position": {
+    "x": 44,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "output",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "create:iron_sheet"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 116,
+    "y": 8
+   }
+  }
+ ]
+}

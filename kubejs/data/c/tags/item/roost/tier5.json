@@ -1,0 +1,21 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "chicken_roost:c_bc_cupralite",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_skyjade",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_froststeel",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_fluix",
+   "required": false
+  }
+ ]
+}

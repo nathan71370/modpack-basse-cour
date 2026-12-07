@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PP ",
+  " R ",
+  " R "
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:fibre_carbone"
+  },
+  "R": {
+   "item": "bassecour:acier_rod"
+  }
+ },
+ "result": {
+  "id": "bassecour:composite_hoe",
+  "count": 1
+ }
+}

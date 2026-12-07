@@ -1,0 +1,13 @@
+{
+ "type": "chicken_roost:roost_output",
+ "food": {
+  "tag": "c:seeds/tier9orup"
+ },
+ "chicken": {
+  "item": "chicken_roost:c_bc_stellarite"
+ },
+ "time": 20,
+ "output": {
+  "item": "bassecour:stellarite_ingot"
+ }
+}

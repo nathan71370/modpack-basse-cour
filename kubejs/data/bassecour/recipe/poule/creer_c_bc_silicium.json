@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "chicken_roost:c_quartz"
+  },
+  {
+   "item": "bassecour:silicium_pur"
+  },
+  {
+   "item": "bassecour:silicium_pur"
+  },
+  {
+   "item": "bassecour:silicium_pur"
+  },
+  {
+   "item": "bassecour:silicium_pur"
+  },
+  {
+   "item": "bassecour:silicium_pur"
+  },
+  {
+   "item": "bassecour:silicium_pur"
+  },
+  {
+   "item": "bassecour:silicium_pur"
+  },
+  {
+   "item": "bassecour:silicium_pur"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_bc_silicium",
+  "count": 1
+ }
+}

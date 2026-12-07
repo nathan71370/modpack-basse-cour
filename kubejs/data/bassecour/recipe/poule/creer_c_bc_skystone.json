@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "chicken_roost:c_obsidian"
+  },
+  {
+   "item": "ae2:sky_stone_block"
+  },
+  {
+   "item": "ae2:sky_stone_block"
+  },
+  {
+   "item": "ae2:sky_stone_block"
+  },
+  {
+   "item": "ae2:sky_stone_block"
+  },
+  {
+   "item": "ae2:sky_stone_block"
+  },
+  {
+   "item": "ae2:sky_stone_block"
+  },
+  {
+   "item": "ae2:sky_stone_block"
+  },
+  {
+   "item": "ae2:sky_stone_block"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_bc_skystone",
+  "count": 1
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "P P",
+  "P P"
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:fibre_carbone"
+  }
+ },
+ "result": {
+  "id": "bassecour:composite_boots",
+  "count": 1
+ }
+}

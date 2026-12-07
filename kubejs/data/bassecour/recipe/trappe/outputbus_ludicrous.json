@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "modular_machinery_reborn:outputbus_huge"
+  },
+  {
+   "item": "bassecour:fibre_carbone"
+  },
+  {
+   "item": "bassecour:fibre_carbone"
+  },
+  {
+   "item": "bassecour:fibre_carbone"
+  },
+  {
+   "item": "bassecour:fibre_carbone"
+  }
+ ],
+ "result": {
+  "id": "modular_machinery_reborn:outputbus_ludicrous",
+  "count": 1
+ }
+}

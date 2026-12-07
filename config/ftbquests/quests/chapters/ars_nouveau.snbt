@@ -1,0 +1,1514 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ars_nouveau"
+	group: "123F4BF85F513DED"
+	icon: {
+		id: "ars_nouveau:archmage_spell_book"
+	}
+	id: "1E1B5495E08EB7B2"
+	order_index: 23
+	quest_links: [ ]
+	quests: [
+		{
+			id: "10707B261C367548"
+			rewards: [
+				{
+					id: "5B88DBB59540DED5"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 8
+					id: "579449679C963E4B"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0ED325D3D460669E"
+					item: {
+						count: 1
+						id: "ars_nouveau:worn_notebook"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"10707B261C367548"
+			]
+			id: "1C525DB5012B817B"
+			rewards: [
+				{
+					id: "11559BA18918D1C5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "625FE22D76EF5280"
+					item: {
+						count: 1
+						id: "ars_nouveau:novice_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1C525DB5012B817B"
+				"3BEBB9F739859812"
+			]
+			id: "5833F345D3691DDC"
+			rewards: [
+				{
+					id: "42E3210FAE56D84A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "027DFF206DEF49EB"
+					item: {
+						count: 1
+						id: "ars_nouveau:scribes_table"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"525F116C5BD3AFCA"
+			]
+			id: "51605CAE1A513764"
+			rewards: [
+				{
+					id: "39B74EDA3BE03C3F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "0D4BBE37CE44F64F"
+					item: {
+						count: 1
+						id: "ars_nouveau:sourcestone"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"51605CAE1A513764"
+				"5F67906886F47C4A"
+			]
+			id: "29E3140D72F54041"
+			rewards: [
+				{
+					id: "6E35B37722BB055F"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2EAD4D38A00C2F53"
+					item: {
+						count: 1
+						id: "ars_nouveau:enchanting_apparatus"
+					}
+					type: "item"
+				}
+				{
+					id: "0A880BF1B1303BDD"
+					item: {
+						count: 1
+						id: "ars_nouveau:arcane_core"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "164E29466C640CB1"
+					item: {
+						count: 1
+						id: "ars_nouveau:arcane_pedestal"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"29E3140D72F54041"
+			]
+			id: "76891AC25FD114BC"
+			rewards: [
+				{
+					id: "15EBD0FB8469BA68"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "050CCD9257FF33C1"
+					item: {
+						count: 1
+						id: "ars_nouveau:apprentice_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"29E3140D72F54041"
+			]
+			id: "351B26D3E7242ECC"
+			rewards: [
+				{
+					id: "198A18FDDDC71EBA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3DE27702E9594122"
+					item: {
+						count: 1
+						id: "ars_nouveau:ritual_brazier"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"76891AC25FD114BC"
+			]
+			id: "48816B9BE84D66FF"
+			rewards: [
+				{
+					id: "5EB0B805E7D33EFE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 2L
+					id: "7298CE2DB76281FE"
+					item: {
+						count: 1
+						id: "ars_nouveau:wilden_horn"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2D1F991AE11C1AF0"
+					item: {
+						count: 1
+						id: "ars_nouveau:wilden_wing"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "691C4601A5FF5E3B"
+					item: {
+						count: 1
+						id: "ars_nouveau:wilden_spike"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"48816B9BE84D66FF"
+				"351B26D3E7242ECC"
+			]
+			id: "1EA42D32D08970E0"
+			rewards: [
+				{
+					id: "331ECAB89D7A2ABD"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "53D08E8B9EE2C2D2"
+					item: {
+						count: 1
+						id: "ars_nouveau:ritual_wilden_summon"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1EA42D32D08970E0"
+			]
+			id: "64CAEC40185B764F"
+			rewards: [
+				{
+					id: "06DFAD4E59F2CA30"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "ars_nouveau:wilden_boss"
+					id: "7D522FAAFDC046C1"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "6D00B202FE0DB04C"
+					item: {
+						count: 1
+						id: "ars_nouveau:wilden_tribute"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"64CAEC40185B764F"
+			]
+			id: "495FD9242E3C881B"
+			rewards: [
+				{
+					id: "492933DDCBB99F3F"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "63E627CDA54BC92F"
+					item: {
+						count: 1
+						id: "ars_nouveau:archmage_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"10707B261C367548"
+			]
+			id: "3BEBB9F739859812"
+			rewards: [
+				{
+					id: "1525287C78B38A65"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "7880D43D8B61582B"
+					item: {
+						count: 1
+						id: "ars_nouveau:archwood_planks"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3BEBB9F739859812"
+			]
+			id: "44EE24DF2D42B018"
+			rewards: [
+				{
+					id: "6B93E1BDC993E5C0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "4F14B293339E488A"
+					item: {
+						count: 1
+						id: "ars_nouveau:imbuement_chamber"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"44EE24DF2D42B018"
+			]
+			id: "525F116C5BD3AFCA"
+			rewards: [
+				{
+					id: "38F58C2B3E08FFE2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "0AA7209F2BF7F738"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "0BC87CBB6DCD3F99"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3BEBB9F739859812"
+			]
+			id: "5F67906886F47C4A"
+			rewards: [
+				{
+					id: "7045EA4F7EA83B7A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "3D95D5CB6B7F2EC5"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_jar"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5F67906886F47C4A"
+			]
+			id: "14CCA4131FF41B54"
+			rewards: [
+				{
+					id: "52E49DBC892E36C6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "0F9E2C8141740E95"
+					item: {
+						count: 1
+						id: "ars_nouveau:volcanic_sourcelink"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"5F67906886F47C4A"
+			]
+			id: "12F99E80490F6371"
+			rewards: [
+				{
+					id: "1E30D0627C994DFD"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5A2438D84A6C3671"
+					item: {
+						count: 1
+						id: "ars_nouveau:agronomic_sourcelink"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"5F67906886F47C4A"
+			]
+			id: "7BB41929A643F854"
+			optional: true
+			rewards: [
+				{
+					id: "55C3039CE7B64363"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "6591B70C39DCC6B8"
+					item: {
+						count: 1
+						id: "ars_nouveau:vitalic_sourcelink"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"29E3140D72F54041"
+			]
+			id: "5E48883885C55D72"
+			rewards: [
+				{
+					id: "7785C83244D79853"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "160F3D4FD555BF75"
+					item: {
+						count: 1
+						id: "ars_nouveau:dominion_wand"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5E48883885C55D72"
+			]
+			id: "17B268EBDFDE4C89"
+			rewards: [
+				{
+					id: "18A843FD5C70DFC1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7B91D641E29C3F9E"
+					item: {
+						count: 1
+						id: "ars_nouveau:relay"
+					}
+					type: "item"
+				}
+				{
+					id: "4600974A24650EB8"
+					item: {
+						count: 1
+						id: "ars_nouveau:relay_splitter"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"44EE24DF2D42B018"
+				"29E3140D72F54041"
+			]
+			id: "1F02C8A000ADACDA"
+			rewards: [
+				{
+					id: "76D0322E222D1838"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "760A0DEF80AD6B7E"
+					item: {
+						count: 1
+						id: "ars_nouveau:earth_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "25CA79585D7E4AE0"
+					item: {
+						count: 1
+						id: "ars_nouveau:fire_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "5A9D64E1A00E7175"
+					item: {
+						count: 1
+						id: "ars_nouveau:water_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "1F73F95FDF7C6421"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"1F02C8A000ADACDA"
+			]
+			id: "0DCB3F07787A0EBE"
+			rewards: [
+				{
+					id: "351E4B8C7EF1B507"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1BEFD60C0CE6F610"
+					item: {
+						count: 1
+						id: "ars_nouveau:abjuration_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "20EFC74CA31E3200"
+					item: {
+						count: 1
+						id: "ars_nouveau:conjuration_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "12897B05B452DFB0"
+					item: {
+						count: 1
+						id: "ars_nouveau:manipulation_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5833F345D3691DDC"
+			]
+			id: "2EE007CFA4094C98"
+			rewards: [
+				{
+					id: "3566BFDC4C799634"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "27D7EEA46D2A511D"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_projectile"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"2EE007CFA4094C98"
+			]
+			id: "257F56D68DA35453"
+			rewards: [
+				{
+					id: "7AB686B6586882E1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "353DC2DCE24283B6"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_break"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"257F56D68DA35453"
+			]
+			id: "5ABA1035EF296D74"
+			rewards: [
+				{
+					id: "53296AFE072CFF9D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "4134E01A2A5E435D"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_amplify"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"257F56D68DA35453"
+				"1F02C8A000ADACDA"
+			]
+			id: "42FB334AF9995F34"
+			rewards: [
+				{
+					id: "3787978B929B7A7B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "090C2EBE709A0621"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_harm"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"029DD9B7A84F0782"
+				"2EE007CFA4094C98"
+			]
+			id: "072F9FC72FEFEFCF"
+			rewards: [
+				{
+					id: "6636E6CF36B52042"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2DC85BE5DCBDBB23"
+					item: {
+						count: 1
+						id: "ars_nouveau:spell_parchment"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"29E3140D72F54041"
+			]
+			id: "046B7DAD585B47D7"
+			rewards: [
+				{
+					id: "426A866DFCC94B7C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "663084768AEFEE78"
+					item: {
+						count: 1
+						id: "ars_nouveau:magebloom"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"046B7DAD585B47D7"
+			]
+			id: "029DD9B7A84F0782"
+			rewards: [
+				{
+					id: "0AE74D14D38EC633"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "7C3FC6A03577456D"
+					item: {
+						count: 1
+						id: "ars_nouveau:magebloom_fiber"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"029DD9B7A84F0782"
+			]
+			id: "5CD1E2D9ADA57067"
+			rewards: [
+				{
+					id: "4EB89E0149353467"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "5EF35BD68216C5D2"
+					item: {
+						count: 1
+						id: "ars_nouveau:blank_thread"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"029DD9B7A84F0782"
+			]
+			id: "7E4529808CDFAF30"
+			rewards: [
+				{
+					id: "025E7FB09ABF75F1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "19B0CAB95C6B200A"
+					item: {
+						count: 1
+						id: "ars_nouveau:arcanist_robes"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"7E4529808CDFAF30"
+			]
+			id: "4C6C3A428DF9295D"
+			rewards: [
+				{
+					id: "085D55AF0CE29D9D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "582B01201B6FC5F7"
+					item: {
+						count: 1
+						id: "ars_nouveau:sorcerer_robes"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"4C6C3A428DF9295D"
+			]
+			id: "225DE6A83814FD72"
+			rewards: [
+				{
+					id: "771F07069DA30DB1"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "68FD8D6C54FA2706"
+					item: {
+						count: 1
+						id: "ars_nouveau:battlemage_robes"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"5CD1E2D9ADA57067"
+				"7E4529808CDFAF30"
+			]
+			id: "37C41C3415193081"
+			rewards: [
+				{
+					id: "3D7E9DBD901C6868"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "5D149348EED3655B"
+					item: {
+						count: 1
+						id: "ars_nouveau:alteration_table"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"37C41C3415193081"
+				"0DCB3F07787A0EBE"
+			]
+			id: "324D0C55A8701F29"
+			rewards: [
+				{
+					id: "363371223C48811F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1E9FA3AA6E5A396A"
+					item: {
+						count: 1
+						id: "ars_nouveau:thread_spellpower"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"029DD9B7A84F0782"
+			]
+			id: "3C249C47928323EF"
+			optional: true
+			rewards: [
+				{
+					id: "466B191C3A496052"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "4DBAA34B547B88BE"
+					item: {
+						count: 1
+						id: "ars_elemental:curio_bag"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"072F9FC72FEFEFCF"
+			]
+			id: "0550A1CA639751A8"
+			rewards: [
+				{
+					id: "1B1EC63A326E0BE7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "143116ACC77BF0D3"
+					item: {
+						count: 1
+						id: "ars_nouveau:basic_spell_turret"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"0550A1CA639751A8"
+			]
+			id: "126AE1A61E276872"
+			rewards: [
+				{
+					id: "2E9F8248224295EB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2A2AE3CAF806AAB7"
+					item: {
+						count: 1
+						id: "ars_nouveau:spell_turret"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"79A0D1A2F6B4F950"
+			]
+			id: "536130C8794CEFE9"
+			optional: true
+			rewards: [
+				{
+					id: "2D74FE74ABC463ED"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "07F3651A5449630C"
+					item: {
+						count: 1
+						id: "ars_creo:starbuncle_wheel"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"5E48883885C55D72"
+			]
+			id: "79A0D1A2F6B4F950"
+			rewards: [
+				{
+					id: "4619F6877FC39736"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "79E4BDF4047AB758"
+					item: {
+						count: 1
+						id: "ars_nouveau:starbuncle_charm"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"79A0D1A2F6B4F950"
+				"48816B9BE84D66FF"
+			]
+			id: "132432D0B6C5C006"
+			rewards: [
+				{
+					id: "4FE7EC65638AFB0C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "45D764661B8C2A85"
+					item: {
+						count: 1
+						id: "ars_nouveau:drygmy_charm"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"79A0D1A2F6B4F950"
+			]
+			id: "6D9E6A4EB3877490"
+			rewards: [
+				{
+					id: "0C939C94D900FEFF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "4D959BDB7658D9DF"
+					item: {
+						count: 1
+						id: "ars_nouveau:whirlisprig_charm"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"6D9E6A4EB3877490"
+				"0DCB3F07787A0EBE"
+			]
+			id: "33B52847E82412A7"
+			rewards: [
+				{
+					id: "0AC8542E3E33C960"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "04CBD1BD03706B44"
+					item: {
+						count: 1
+						id: "ars_nouveau:wixie_charm"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"351B26D3E7242ECC"
+				"79A0D1A2F6B4F950"
+			]
+			id: "15161DAAB65D3872"
+			rewards: [
+				{
+					id: "626A18CBF298B15F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "324BD136850C2E72"
+					item: {
+						count: 1
+						id: "ars_nouveau:ritual_binding"
+					}
+					type: "item"
+				}
+				{
+					id: "12F1BFB62AA3E839"
+					type: "checkmark"
+				}
+			]
+			x: 18.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"351B26D3E7242ECC"
+			]
+			id: "6E9B1B4A17DFCA6E"
+			rewards: [
+				{
+					id: "4FBFC60A2353E126"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1DC02325DDD49027"
+					item: {
+						count: 1
+						id: "ars_nouveau:ritual_awakening"
+					}
+					type: "item"
+				}
+				{
+					id: "568998A9831DACC7"
+					item: {
+						count: 1
+						id: "ars_nouveau:amethyst_golem_charm"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"29E3140D72F54041"
+			]
+			id: "37C61A7F73C802D2"
+			rewards: [
+				{
+					id: "05E6430D3D117A80"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5438CA936BC6A6E3"
+					item: {
+						count: 1
+						id: "ars_nouveau:storage_lectern"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0F6C0EDC6A3089C6"
+					item: {
+						count: 1
+						id: "ars_nouveau:repository"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"029DD9B7A84F0782"
+				"525F116C5BD3AFCA"
+			]
+			id: "5A5B82C0F298C091"
+			optional: true
+			rewards: [
+				{
+					id: "63F76C1FD5634164"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2B331F5550A2FA39"
+					item: {
+						count: 1
+						id: "ars_nouveau:warp_scroll"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5F67906886F47C4A"
+			]
+			id: "7D9335EE6F533A38"
+			optional: true
+			rewards: [
+				{
+					id: "4460745AB503BBC2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "03F69F525371A1D6"
+					item: {
+						count: 1
+						id: "ars_additions:handy_haversack"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"17B268EBDFDE4C89"
+			]
+			id: "68BD8B29EC76D43E"
+			optional: true
+			rewards: [
+				{
+					id: "4F2D837509F09182"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "36400BC09EB2956D"
+					item: {
+						count: 1
+						id: "ars_additions:ender_source_jar"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"64CAEC40185B764F"
+				"0DCB3F07787A0EBE"
+			]
+			id: "0AD9399D70008E1E"
+			rewards: [
+				{
+					id: "10722E543AB4E4F6"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "30DCEE417CB16916"
+					item: {
+						count: 1
+						id: "ars_elemental:mark_of_mastery"
+					}
+					type: "item"
+				}
+			]
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1F02C8A000ADACDA"
+				"76891AC25FD114BC"
+			]
+			id: "7CCBD437B2D91118"
+			rewards: [
+				{
+					id: "38BDBBAA7A4E3E5E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1904AA426ADC7751"
+					item: {
+						count: 1
+						id: "ars_elemental:lesser_fire_focus"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"0AD9399D70008E1E"
+				"7CCBD437B2D91118"
+			]
+			id: "65976738E0D0BB84"
+			rewards: [
+				{
+					id: "13174B38157A1230"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "1825FD940E079134"
+					item: {
+						count: 1
+						id: "ars_elemental:fire_focus"
+					}
+					type: "item"
+				}
+			]
+			x: 22.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"0AD9399D70008E1E"
+				"225DE6A83814FD72"
+			]
+			id: "64AAFC900763BE4E"
+			rewards: [
+				{
+					id: "7D1991BAD2D84167"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "64415B8E6758B384"
+					item: {
+						count: 1
+						id: "ars_elemental:fire_robes"
+					}
+					type: "item"
+				}
+			]
+			x: 22.0d
+			y: 2.0d
+		}
+	]
+}

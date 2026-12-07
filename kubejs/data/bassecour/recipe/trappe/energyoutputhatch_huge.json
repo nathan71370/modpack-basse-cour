@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "modular_machinery_reborn:energyoutputhatch_big"
+  },
+  {
+   "item": "bassecour:polymere_plate"
+  },
+  {
+   "item": "bassecour:polymere_plate"
+  },
+  {
+   "item": "bassecour:polymere_plate"
+  },
+  {
+   "item": "bassecour:polymere_plate"
+  }
+ ],
+ "result": {
+  "id": "modular_machinery_reborn:energyoutputhatch_huge",
+  "count": 1
+ }
+}

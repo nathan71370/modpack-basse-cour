@@ -1,0 +1,58 @@
+{
+ "type": "modular_machinery_reborn:machine_recipe",
+ "machine": "bassecour:four_chamotte",
+ "time": 120,
+ "width": 176,
+ "height": 90,
+ "priority": 2,
+ "progressData": {
+  "position": {
+   "x": 86,
+   "y": 10
+  }
+ },
+ "requirements": [
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:argile_refractaire"
+    },
+    "count": 4
+   },
+   "position": {
+    "x": 8,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "tag": "bassecour:r/minecraft_coals"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 26,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "output",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:brique_refractaire"
+    },
+    "count": 4
+   },
+   "position": {
+    "x": 116,
+    "y": 8
+   }
+  }
+ ]
+}

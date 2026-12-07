@@ -1,0 +1,11 @@
+tools/
+modlist/
+docs/
+server/
+dist/
+.boot-test/
+README.md
+.gitignore
+.pytest_cache/
+notes/
+prism/

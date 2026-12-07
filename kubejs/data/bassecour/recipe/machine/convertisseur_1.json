@@ -1,0 +1,71 @@
+{
+ "type": "modular_machinery_reborn:machine_recipe",
+ "machine": "bassecour:convertisseur",
+ "time": 160,
+ "width": 176,
+ "height": 90,
+ "priority": 2,
+ "progressData": {
+  "position": {
+   "x": 86,
+   "y": 10
+  }
+ },
+ "requirements": [
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:acier_brut"
+    },
+    "count": 2
+   },
+   "position": {
+    "x": 8,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:fluid",
+   "mode": "input",
+   "fluid": {
+    "fluid": "bassecour:vapeur",
+    "amount": 500
+   },
+   "position": {
+    "x": 26,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "output",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:acier_ingot"
+    },
+    "count": 2
+   },
+   "position": {
+    "x": 116,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "output",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:laitier"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 134,
+    "y": 8
+   },
+   "chance": 0.3
+  }
+ ]
+}

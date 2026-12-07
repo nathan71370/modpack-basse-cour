@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "chicken_roost:c_obsidian"
+  },
+  {
+   "item": "aether:enchanted_gravitite"
+  },
+  {
+   "item": "aether:enchanted_gravitite"
+  },
+  {
+   "item": "aether:enchanted_gravitite"
+  },
+  {
+   "item": "aether:enchanted_gravitite"
+  },
+  {
+   "item": "aether:enchanted_gravitite"
+  },
+  {
+   "item": "aether:enchanted_gravitite"
+  },
+  {
+   "item": "aether:enchanted_gravitite"
+  },
+  {
+   "item": "aether:enchanted_gravitite"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_bc_gravitite",
+  "count": 1
+ }
+}

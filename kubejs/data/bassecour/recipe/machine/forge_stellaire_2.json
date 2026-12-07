@@ -1,0 +1,65 @@
+{
+ "type": "modular_machinery_reborn:machine_recipe",
+ "machine": "bassecour:forge_stellaire",
+ "time": 200,
+ "width": 176,
+ "height": 90,
+ "priority": 2,
+ "progressData": {
+  "position": {
+   "x": 86,
+   "y": 10
+  }
+ },
+ "requirements": [
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:stellarite_ingot"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 8,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:fluid",
+   "mode": "input",
+   "fluid": {
+    "fluid": "bassecour:plasma",
+    "amount": 100
+   },
+   "position": {
+    "x": 26,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "output",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:stellarite_plate"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 116,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:energy_per_tick",
+   "mode": "input",
+   "amount": 6000,
+   "position": {
+    "x": 8,
+    "y": 66
+   }
+  }
+ ]
+}

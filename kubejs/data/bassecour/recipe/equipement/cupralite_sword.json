@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " P ",
+  " P ",
+  " R "
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:cupralite_plate"
+  },
+  "R": {
+   "item": "bassecour:acier_rod"
+  }
+ },
+ "result": {
+  "id": "bassecour:cupralite_sword",
+  "count": 1
+ }
+}

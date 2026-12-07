@@ -1,0 +1,36 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "C0C",
+  "3X1",
+  "C2C"
+ ],
+ "key": {
+  "C": {
+   "item": "bassecour:carter_acier"
+  },
+  "0": {
+   "item": "bassecour:cupralite_plate"
+  },
+  "1": {
+   "item": "minecraft:redstone"
+  },
+  "2": {
+   "item": "bassecour:cupralite_plate"
+  },
+  "3": {
+   "item": "minecraft:redstone"
+  },
+  "X": {
+   "item": "minecraft:cauldron"
+  }
+ },
+ "result": {
+  "id": "modular_machinery_reborn:controller",
+  "count": 1,
+  "components": {
+   "modular_machinery_reborn:machine": "bassecour:cuve_electrolyse"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "C0C",
+  "3X1",
+  "C2C"
+ ],
+ "key": {
+  "C": {
+   "item": "bassecour:carter_fonte"
+  },
+  "0": {
+   "item": "bassecour:fonte_plate"
+  },
+  "1": {
+   "item": "minecraft:coal"
+  },
+  "2": {
+   "item": "bassecour:fonte_plate"
+  },
+  "3": {
+   "item": "minecraft:coal"
+  },
+  "X": {
+   "item": "minecraft:furnace"
+  }
+ },
+ "result": {
+  "id": "modular_machinery_reborn:controller",
+  "count": 1,
+  "components": {
+   "modular_machinery_reborn:machine": "bassecour:cokerie"
+  }
+ }
+}

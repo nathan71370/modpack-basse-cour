@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "chicken_roost:c_gold"
+  },
+  {
+   "item": "undergarden:regalium_crystal"
+  },
+  {
+   "item": "undergarden:regalium_crystal"
+  },
+  {
+   "item": "undergarden:regalium_crystal"
+  },
+  {
+   "item": "undergarden:regalium_crystal"
+  },
+  {
+   "item": "undergarden:regalium_crystal"
+  },
+  {
+   "item": "undergarden:regalium_crystal"
+  },
+  {
+   "item": "undergarden:regalium_crystal"
+  },
+  {
+   "item": "undergarden:regalium_crystal"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_bc_regalium",
+  "count": 1
+ }
+}

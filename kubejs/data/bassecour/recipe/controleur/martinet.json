@@ -1,0 +1,36 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "C0C",
+  "3X1",
+  "C2C"
+ ],
+ "key": {
+  "C": {
+   "item": "bassecour:briques_refractaires"
+  },
+  "0": {
+   "item": "bassecour:fonte_ingot"
+  },
+  "1": {
+   "item": "minecraft:stick"
+  },
+  "2": {
+   "item": "bassecour:fonte_ingot"
+  },
+  "3": {
+   "item": "minecraft:stick"
+  },
+  "X": {
+   "item": "minecraft:anvil"
+  }
+ },
+ "result": {
+  "id": "modular_machinery_reborn:controller",
+  "count": 1,
+  "components": {
+   "modular_machinery_reborn:machine": "bassecour:martinet"
+  }
+ }
+}

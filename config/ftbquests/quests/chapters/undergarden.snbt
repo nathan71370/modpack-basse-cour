@@ -1,0 +1,939 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "undergarden"
+	group: "3D91A434372A0F8F"
+	icon: {
+		id: "undergarden:catalyst"
+	}
+	id: "231B8557545F4F5D"
+	order_index: 36
+	quest_links: [ ]
+	quests: [
+		{
+			id: "79D6A27D7BFEC382"
+			rewards: [
+				{
+					id: "304D85AA58E43F96"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 4
+					id: "36E69BC1A964FC5A"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0543A48D9AB24A12"
+					item: {
+						count: 1
+						id: "undergarden:catalyst"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"79D6A27D7BFEC382"
+			]
+			id: "33B7F50EF7037084"
+			rewards: [
+				{
+					id: "06D5F4EE9A350591"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					dimension: "undergarden:undergarden"
+					id: "4D5EBBA34454AAB7"
+					type: "dimension"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"33B7F50EF7037084"
+			]
+			id: "5DEB5536256879A5"
+			rewards: [
+				{
+					id: "439E8C44E49FE015"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "13FA925C796C42DE"
+					item: {
+						count: 1
+						id: "undergarden:cloggrum_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5DEB5536256879A5"
+			]
+			id: "4C75D62353FF0000"
+			rewards: [
+				{
+					id: "15ABEE2BDB5AA8A2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7BCECDD6AFE77EC5"
+					item: {
+						count: 1
+						id: "undergarden:cloggrum_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4C75D62353FF0000"
+			]
+			id: "122EBE9A5B7BB7CC"
+			rewards: [
+				{
+					id: "55C1E5BD2EED58F5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "4857E8F50773BFB0"
+					item: {
+						count: 1
+						id: "undergarden:froststeel_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"122EBE9A5B7BB7CC"
+			]
+			id: "5F021D871E3CE817"
+			rewards: [
+				{
+					id: "79E024456974AAA0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					count: 16L
+					id: "499AA69933E0A5D1"
+					item: {
+						count: 1
+						id: "undergarden:dreadrock"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5F021D871E3CE817"
+			]
+			id: "5D59134C4ED70F71"
+			rewards: [
+				{
+					id: "3629EBABB0CBF4CC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "524110CBEAABCABB"
+					item: {
+						count: 1
+						id: "undergarden:rogdorium"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5D59134C4ED70F71"
+				"03526086AE67E798"
+			]
+			id: "0511C7DA8C74B97B"
+			rewards: [
+				{
+					id: "29855865DB618D07"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "52BEF2E806D15D8F"
+					item: {
+						count: 1
+						id: "undergarden:infuser"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0511C7DA8C74B97B"
+			]
+			id: "63CB6CBBDFD1EE63"
+			rewards: [
+				{
+					id: "3C1A36F1F7A9EA6C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5936E389B96C783B"
+					item: {
+						count: 1
+						id: "undergarden:utherium_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"63CB6CBBDFD1EE63"
+			]
+			id: "50AFD00FFC0105A7"
+			rewards: [
+				{
+					id: "0B36474CDC7F6F9E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "792AA5FD7D105AD9"
+					item: {
+						count: 1
+						id: "undergarden:utherium_sword"
+					}
+					type: "item"
+				}
+				{
+					id: "71FEEB1C279EE8B1"
+					item: {
+						count: 1
+						id: "undergarden:utherium_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"63CB6CBBDFD1EE63"
+			]
+			id: "0F663DE0045EB96C"
+			rewards: [
+				{
+					id: "0A67E69E8EF9EFA1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					entity: "undergarden:forgotten"
+					id: "103F6E4E11764E1C"
+					type: "kill"
+					value: 3L
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0F663DE0045EB96C"
+			]
+			id: "7FC18BEBABFC8CA3"
+			rewards: [
+				{
+					id: "20F42C45F83F11CC"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "undergarden:forgotten_guardian"
+					id: "18B2B99AB086FE10"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7FC18BEBABFC8CA3"
+			]
+			id: "26E90164BACED578"
+			rewards: [
+				{
+					id: "69798A284DD3A1D9"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "61F80A5FA07702D7"
+					item: {
+						count: 1
+						id: "undergarden:forgotten_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0F663DE0045EB96C"
+			]
+			id: "2F4B6DDBC6241D18"
+			rewards: [
+				{
+					id: "7FC65206FEE12685"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "40F102526FCBCC0E"
+					item: {
+						count: 1
+						id: "undergarden:forgotten_upgrade_smithing_template"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"2F4B6DDBC6241D18"
+				"26E90164BACED578"
+			]
+			id: "74A7D979B374B0D7"
+			optional: true
+			rewards: [
+				{
+					id: "48A9D62C4E9F76B5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "14FD68EF65C9E857"
+					item: {
+						count: 1
+						id: "undergarden:forgotten_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			x: 22.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"74A7D979B374B0D7"
+			]
+			id: "5FBAF8710A152D88"
+			optional: true
+			rewards: [
+				{
+					id: "1FE4CBC36B137DA7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "01C8047E7917EE99"
+					item: {
+						count: 1
+						id: "undergarden:forgotten_battleaxe"
+					}
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"26E90164BACED578"
+			]
+			id: "0A604D313FB284E7"
+			optional: true
+			rewards: [
+				{
+					id: "29AB50DC27D85256"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "6DC1110FB4BEAAC6"
+					item: {
+						count: 1
+						id: "undergarden:forgotten_block"
+					}
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"33B7F50EF7037084"
+			]
+			id: "21C1173AA927FDFB"
+			rewards: [
+				{
+					id: "1485955946CB0AB8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "537A64DAC0B141D5"
+					item: {
+						count: 1
+						id: "undergarden:underbeans"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"21C1173AA927FDFB"
+			]
+			id: "10F81048CBCC9D95"
+			optional: true
+			rewards: [
+				{
+					id: "38438180CEEDD854"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "731E07E84A18D1B4"
+					item: {
+						count: 1
+						id: "undergarden:gloomgourd"
+					}
+					type: "item"
+				}
+				{
+					id: "711A24EF2592FEF6"
+					item: {
+						count: 1
+						id: "undergarden:gloomgourd_pie"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"21C1173AA927FDFB"
+			]
+			id: "376B0295198D6306"
+			optional: true
+			rewards: [
+				{
+					id: "50901F7A81D1472E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "526C705C0DFA9EFC"
+					item: {
+						count: 1
+						id: "undergarden:ditchbulb_paste"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"33B7F50EF7037084"
+			]
+			id: "551E8795B7674ECB"
+			rewards: [
+				{
+					id: "0DD5A438BFC40DD1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "2DED3BF2AC89536E"
+					item: {
+						count: 1
+						id: "undergarden:twistytwig"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"551E8795B7674ECB"
+			]
+			id: "21895DEED2B818D4"
+			rewards: [
+				{
+					id: "281CC92BE747964F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "6FD74F125F8472CF"
+					item: {
+						count: 1
+						id: "undergarden:slingshot"
+					}
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "370B83C6B999DBFA"
+					item: {
+						count: 1
+						id: "undergarden:depthrock_pebble"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"21895DEED2B818D4"
+			]
+			id: "6458B82E17F8BF6B"
+			optional: true
+			rewards: [
+				{
+					id: "3C754F7754D9DD42"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "68A6410B28C64BF0"
+					item: {
+						count: 1
+						id: "undergarden:blisterbomb"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"4C75D62353FF0000"
+			]
+			id: "43FAADF18131AB40"
+			rewards: [
+				{
+					id: "408C18C990ACA40C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					entity: "undergarden:rotling"
+					id: "2567E97E68961FD2"
+					type: "kill"
+					value: 3L
+				}
+				{
+					count: 9L
+					id: "56BB58324D2BB320"
+					item: {
+						count: 1
+						id: "undergarden:utheric_shard"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"43FAADF18131AB40"
+			]
+			id: "1BAD6B5CCA2EA4D1"
+			rewards: [
+				{
+					id: "027B1E6DBCEEED77"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "3067CEF6C2E44B21"
+					item: {
+						count: 1
+						id: "undergarden:shard_torch"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"43FAADF18131AB40"
+			]
+			id: "03526086AE67E798"
+			rewards: [
+				{
+					id: "5A2BA0F483A755D3"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "04F3905C1636FFB3"
+					item: {
+						count: 1
+						id: "undergarden:utheric_cluster"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"1BAD6B5CCA2EA4D1"
+			]
+			id: "79669B15F777FD5B"
+			optional: true
+			rewards: [
+				{
+					id: "588ABE7577948A0F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					entity: "undergarden:rotbeast"
+					id: "0C406F7346B1D311"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"33B7F50EF7037084"
+			]
+			id: "11F3BFDB0A7F5B61"
+			optional: true
+			rewards: [
+				{
+					id: "089899A6246A037B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "435911ADFB49DC7D"
+					item: {
+						count: 1
+						id: "undergarden:gwibling_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"33B7F50EF7037084"
+			]
+			id: "59DF2CE0A81D9B6B"
+			optional: true
+			rewards: [
+				{
+					id: "0E11D4CD75FE78E8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "16EF37CD381D78DD"
+					item: {
+						count: 1
+						id: "undergarden:denizen_mask"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5DEB5536256879A5"
+			]
+			id: "3B13BCB297ECB3FB"
+			rewards: [
+				{
+					id: "1D6908B0CE49E9D2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "49550A9B3C98B8C5"
+					item: {
+						count: 1
+						id: "undergarden:regalium_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"122EBE9A5B7BB7CC"
+			]
+			id: "1BF72B68D3B1307C"
+			optional: true
+			rewards: [
+				{
+					id: "7735168894FF70B0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "33AA5D8684584A17"
+					item: {
+						count: 1
+						id: "undergarden:brute_tusk"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4C75D62353FF0000"
+			]
+			id: "7E5DE82AFA5BBE17"
+			rewards: [
+				{
+					id: "201B64DCF18DC3BC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "002C502111515C20"
+					item: {
+						count: 1
+						id: "undergarden:cloggrum_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "5316A4FC53718380"
+					item: {
+						count: 1
+						id: "undergarden:cloggrum_shield"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"122EBE9A5B7BB7CC"
+			]
+			id: "7C8EF35BE2BE46EB"
+			optional: true
+			rewards: [
+				{
+					id: "1AB057E54DB82691"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "75A6F4D08063ADA7"
+					item: {
+						count: 1
+						id: "undergarden:froststeel_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5D59134C4ED70F71"
+			]
+			id: "311789DDBD2E2B8F"
+			optional: true
+			rewards: [
+				{
+					id: "6E3E6E0D60082DDD"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "328734BF2D89FBD8"
+					item: {
+						count: 1
+						id: "undergarden:spear"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+	]
+}

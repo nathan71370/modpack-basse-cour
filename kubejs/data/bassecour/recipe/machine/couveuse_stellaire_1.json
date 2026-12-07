@@ -1,0 +1,219 @@
+{
+ "type": "modular_machinery_reborn:machine_recipe",
+ "machine": "bassecour:couveuse_stellaire",
+ "time": 12000,
+ "width": 176,
+ "height": 90,
+ "priority": 13,
+ "progressData": {
+  "position": {
+   "x": 86,
+   "y": 10
+  }
+ },
+ "requirements": [
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "minecraft:egg"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 8,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:stellarite_ingot"
+    },
+    "count": 64
+   },
+   "position": {
+    "x": 26,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:module_stellaire"
+    },
+    "count": 8
+   },
+   "position": {
+    "x": 44,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:module_logique"
+    },
+    "count": 8
+   },
+   "position": {
+    "x": 62,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:module_chimique"
+    },
+    "count": 16
+   },
+   "position": {
+    "x": 8,
+    "y": 26
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:module_electrique"
+    },
+    "count": 16
+   },
+   "position": {
+    "x": 26,
+    "y": 26
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:module_mecanique"
+    },
+    "count": 32
+   },
+   "position": {
+    "x": 44,
+    "y": 26
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "twilightforest:hydra_trophy"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 62,
+    "y": 26
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "twilightforest:ur_ghast_trophy"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 8,
+    "y": 44
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "twilightforest:snow_queen_trophy"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 26,
+    "y": 44
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "cataclysm:cursium_ingot"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 44,
+    "y": 44
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "mowziesmobs:ice_crystal"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 62,
+    "y": 44
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:fluid",
+   "mode": "input",
+   "fluid": {
+    "fluid": "bassecour:plasma",
+    "amount": 16000
+   },
+   "position": {
+    "x": 8,
+    "y": 62
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "output",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:oeuf_stellaire"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 116,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:energy_per_tick",
+   "mode": "input",
+   "amount": 40000,
+   "position": {
+    "x": 8,
+    "y": 66
+   }
+  }
+ ]
+}

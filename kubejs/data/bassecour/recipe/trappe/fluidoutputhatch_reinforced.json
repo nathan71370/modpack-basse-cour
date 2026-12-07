@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "modular_machinery_reborn:fluidoutputhatch_normal"
+  },
+  {
+   "item": "bassecour:acier_plate"
+  },
+  {
+   "item": "bassecour:acier_plate"
+  },
+  {
+   "item": "bassecour:acier_plate"
+  },
+  {
+   "item": "bassecour:acier_plate"
+  }
+ ],
+ "result": {
+  "id": "modular_machinery_reborn:fluidoutputhatch_reinforced",
+  "count": 1
+ }
+}

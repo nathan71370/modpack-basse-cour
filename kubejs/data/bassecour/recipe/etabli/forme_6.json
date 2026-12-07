@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " P ",
+  "PCP",
+  " P "
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:acier_plate"
+  },
+  "C": {
+   "item": "bassecour:carter_fonte"
+  }
+ },
+ "result": {
+  "id": "bassecour:carter_acier",
+  "count": 4
+ }
+}

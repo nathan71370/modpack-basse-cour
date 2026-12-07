@@ -1,0 +1,1118 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "logistique"
+	group: "00178C1792EB523E"
+	icon: {
+		id: "pipez:universal_pipe"
+	}
+	id: "303FA4F87F949065"
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "pipez:universal_pipe"
+			}
+			id: "609D0F21AAE70A5C"
+			rewards: [
+				{
+					id: "7031C686305A5F99"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 16
+					id: "43F37AECF91E6BA4"
+					item: {
+						count: 1
+						id: "pipez:item_pipe"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "28E22F1D37659075"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"609D0F21AAE70A5C"
+			]
+			id: "2682EFFB7B3FB3BD"
+			rewards: [
+				{
+					id: "551764D65C4AC6A7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 16L
+					id: "1BEC68DBF95B84AB"
+					item: {
+						count: 1
+						id: "pipez:item_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "614F2E4A0EEC55EE"
+					item: {
+						count: 1
+						id: "pipez:wrench"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"2682EFFB7B3FB3BD"
+			]
+			id: "335711A6F0C6F8B4"
+			rewards: [
+				{
+					id: "2F5B1A602A3A6302"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "0ACAF88AD7547063"
+					item: {
+						count: 1
+						id: "pipez:fluid_pipe"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3CC03289CCBCACB8"
+					item: {
+						count: 1
+						id: "pipez:energy_pipe"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"335711A6F0C6F8B4"
+			]
+			id: "382D30FC0C350AD5"
+			optional: true
+			rewards: [
+				{
+					id: "2C7D8E5F1DCE7E33"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1E169A9BA06A5B5B"
+					item: {
+						count: 1
+						id: "pipez:gas_pipe"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"335711A6F0C6F8B4"
+			]
+			id: "10ABD4C0A4AAF160"
+			rewards: [
+				{
+					id: "6A5EF99C6CD46041"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "4BF5E98D76A1DD12"
+					item: {
+						count: 1
+						id: "pipez:universal_pipe"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"2682EFFB7B3FB3BD"
+			]
+			id: "2B7FACCA4FCC5A3B"
+			rewards: [
+				{
+					id: "1A918922C004FC6D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "178ED42DBCBF5FFD"
+					item: {
+						count: 1
+						id: "pipez:basic_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "3002873DB12916F0"
+					item: {
+						count: 1
+						id: "pipez:improved_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"2B7FACCA4FCC5A3B"
+			]
+			id: "516DABC1F495307A"
+			optional: true
+			rewards: [
+				{
+					id: "165450F1CCA21999"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "468C9613BEB86F91"
+					item: {
+						count: 1
+						id: "pipez:advanced_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "2B1DE05C58F3309C"
+					item: {
+						count: 1
+						id: "pipez:ultimate_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"2B7FACCA4FCC5A3B"
+			]
+			id: "68136FB8A3161BA4"
+			optional: true
+			rewards: [
+				{
+					id: "4609179991E7140C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2D0395E2BB76534E"
+					item: {
+						count: 1
+						id: "pipez:filter_destination_tool"
+					}
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"609D0F21AAE70A5C"
+			]
+			id: "0049C3A7D959A826"
+			rewards: [
+				{
+					id: "1D1952D1956643E8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "56DE05A9F5ED4308"
+					item: {
+						count: 1
+						id: "laserio:logic_chip"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"0049C3A7D959A826"
+			]
+			id: "1D3DFEBE42593F03"
+			rewards: [
+				{
+					id: "5217D488AC63A166"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 4L
+					id: "01E7027C98AFC22E"
+					item: {
+						count: 1
+						id: "laserio:laser_node"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"1D3DFEBE42593F03"
+			]
+			id: "72D38E09840EDFA3"
+			rewards: [
+				{
+					id: "49EA1FC557D88694"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "35ADD1882FDF058A"
+					item: {
+						count: 1
+						id: "laserio:laser_wrench"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"72D38E09840EDFA3"
+			]
+			id: "7EEF8FE9C9F31CC3"
+			rewards: [
+				{
+					id: "56CB3062B409ACE3"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "4CCCAF0E23A8F067"
+					item: {
+						count: 1
+						id: "laserio:card_item"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"7EEF8FE9C9F31CC3"
+			]
+			id: "39EC484C7CF70955"
+			rewards: [
+				{
+					id: "7BBD0E6A68916971"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "30668D95B96DE410"
+					item: {
+						count: 1
+						id: "laserio:filter_basic"
+					}
+					type: "item"
+				}
+				{
+					id: "53F33B26299D8B44"
+					item: {
+						count: 1
+						id: "laserio:filter_tag"
+					}
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"7EEF8FE9C9F31CC3"
+			]
+			id: "6428C4FA6FD23299"
+			rewards: [
+				{
+					id: "20FBD4F6A8CF8E93"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "318F1D1245CE9ADB"
+					item: {
+						count: 1
+						id: "laserio:card_fluid"
+					}
+					type: "item"
+				}
+				{
+					id: "53522E47A9AD651F"
+					item: {
+						count: 1
+						id: "laserio:card_energy"
+					}
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"6428C4FA6FD23299"
+			]
+			id: "6BEDD0E1FB114DF5"
+			optional: true
+			rewards: [
+				{
+					id: "20A7B7315AA77272"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "469F65E5EB6E9296"
+					item: {
+						count: 1
+						id: "laserio:overclocker_card"
+					}
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"609D0F21AAE70A5C"
+			]
+			id: "44A95303F0AACF9B"
+			rewards: [
+				{
+					id: "6873E12B2337DD45"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4CC5C92A89B0ECD9"
+					item: {
+						count: 1
+						id: "rftoolsbase:machine_frame"
+					}
+					type: "item"
+				}
+				{
+					id: "64A068E4F96BDC55"
+					item: {
+						count: 1
+						id: "xnet:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"44A95303F0AACF9B"
+			]
+			id: "4EA05096D807FAA3"
+			rewards: [
+				{
+					id: "483694E432CA539C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "25FB135B42126DE2"
+					item: {
+						count: 1
+						id: "xnet:netcable_red"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0C6E67124FCFF19C"
+					item: {
+						count: 1
+						id: "xnet:connector_red"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4EA05096D807FAA3"
+			]
+			icon: {
+				id: "xnet:controller"
+			}
+			id: "3C4BF3565D4081DC"
+			rewards: [
+				{
+					id: "40251D35531F2A75"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1EA06906028EFA6B"
+					type: "checkmark"
+				}
+			]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C4BF3565D4081DC"
+			]
+			id: "40387C342A663242"
+			rewards: [
+				{
+					id: "267F4DDF6F7E65CC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "38A299A4473B53A8"
+					item: {
+						count: 1
+						id: "xnet:advanced_connector_red"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"40387C342A663242"
+			]
+			id: "3F47FCFEC388C6DC"
+			rewards: [
+				{
+					id: "696E6C2725366F2B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "40F2502CBDCA7AF8"
+					item: {
+						count: 1
+						id: "xnet:router"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2F138EAE9769A3A8"
+					item: {
+						count: 1
+						id: "xnet:netcable_routing"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0BAD9267295547F4"
+					item: {
+						count: 1
+						id: "xnet:connector_routing"
+					}
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3F47FCFEC388C6DC"
+			]
+			id: "2FCCA4DD28560B6E"
+			optional: true
+			rewards: [
+				{
+					id: "0DEB42296527B8CE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "6296258DD00212DA"
+					item: {
+						count: 1
+						id: "xnet:wireless_router"
+					}
+					type: "item"
+				}
+				{
+					id: "26F6BFF3B831BF51"
+					item: {
+						count: 1
+						id: "xnet:antenna_base"
+					}
+					type: "item"
+				}
+				{
+					id: "6D3289685DF23683"
+					item: {
+						count: 1
+						id: "xnet:antenna"
+					}
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"609D0F21AAE70A5C"
+			]
+			id: "2E015B7E582F1376"
+			rewards: [
+				{
+					id: "4CA2E6B119BB814F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "2256656E875AD379"
+					item: {
+						count: 1
+						id: "modularrouters:modular_router"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "52E704C59388E9D6"
+					item: {
+						count: 1
+						id: "modularrouters:blank_module"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"2E015B7E582F1376"
+			]
+			id: "27A700EABA39C0D2"
+			rewards: [
+				{
+					id: "5729A1F79CA1CB52"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "07B85B91DB3F3A10"
+					item: {
+						count: 1
+						id: "modularrouters:sender_module_1"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"27A700EABA39C0D2"
+			]
+			id: "1F92AD20BCE7FA9B"
+			rewards: [
+				{
+					id: "5DE67657C19D5E3F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "71EE77987CE0F13C"
+					item: {
+						count: 1
+						id: "modularrouters:puller_module_1"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1F92AD20BCE7FA9B"
+			]
+			id: "302A3C193A254127"
+			rewards: [
+				{
+					id: "1D30EA1DFF73BC09"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "2A1BAFA5090C15A0"
+					item: {
+						count: 1
+						id: "modularrouters:speed_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "5C8439EF800979CF"
+					item: {
+						count: 1
+						id: "modularrouters:stack_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"302A3C193A254127"
+			]
+			id: "2924F61DEF5190F4"
+			optional: true
+			rewards: [
+				{
+					id: "5F45BE01C29240E9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2C32E4293C471123"
+					item: {
+						count: 1
+						id: "modularrouters:bulk_item_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"302A3C193A254127"
+			]
+			id: "3AE6E0C8A7DEB2D0"
+			rewards: [
+				{
+					id: "7B905B2E6A19B0B1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "65843676AF0EE81D"
+					item: {
+						count: 1
+						id: "modularrouters:breaker_module"
+					}
+					type: "item"
+				}
+				{
+					id: "7716201408D29117"
+					item: {
+						count: 1
+						id: "modularrouters:placer_module"
+					}
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3AE6E0C8A7DEB2D0"
+			]
+			id: "4B0B1CC2B38D14C8"
+			optional: true
+			rewards: [
+				{
+					id: "13A67499D0462361"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "66920C79B2BA42B5"
+					item: {
+						count: 1
+						id: "modularrouters:extruder_module_1"
+					}
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3AE6E0C8A7DEB2D0"
+			]
+			id: "750B68C6E10D737A"
+			optional: true
+			rewards: [
+				{
+					id: "1EE1E118C24AD76A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3A931B905158C96B"
+					item: {
+						count: 1
+						id: "modularrouters:vacuum_module"
+					}
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"609D0F21AAE70A5C"
+			]
+			id: "3F45203C846ACEDF"
+			rewards: [
+				{
+					id: "6EE9B71A445A5E7F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6AA87E101B3239F0"
+					item: {
+						count: 1
+						id: "entangled:block"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"3F45203C846ACEDF"
+			]
+			id: "3AA35D2A282C0C47"
+			rewards: [
+				{
+					id: "73B5205AE0D5727B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3D69B0AE7877DE06"
+					item: {
+						count: 1
+						id: "entangled:item"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"609D0F21AAE70A5C"
+			]
+			id: "285A5DC865E1617A"
+			rewards: [
+				{
+					id: "768F001692390BCD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 16L
+					id: "700732A79647D382"
+					item: {
+						count: 1
+						id: "fluxnetworks:flux_dust"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"285A5DC865E1617A"
+			]
+			id: "73D1B4DF2481C32D"
+			rewards: [
+				{
+					id: "0F6B9A411FEC9070"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "095D358D9FA8EB56"
+					item: {
+						count: 1
+						id: "fluxnetworks:flux_core"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5BB87FFCF6AD30D6"
+					item: {
+						count: 1
+						id: "fluxnetworks:flux_block"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"73D1B4DF2481C32D"
+			]
+			id: "0F4AF19C39972620"
+			rewards: [
+				{
+					id: "33F5EA3E2B5C1E17"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3A57FAA2DD1CEE41"
+					item: {
+						count: 1
+						id: "fluxnetworks:flux_plug"
+					}
+					type: "item"
+				}
+				{
+					id: "68BF74167ED4D43D"
+					item: {
+						count: 1
+						id: "fluxnetworks:flux_point"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"0F4AF19C39972620"
+			]
+			id: "62D922C4A826AE4E"
+			rewards: [
+				{
+					id: "6078767EB71DC7B9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3EBC8C4FF4A8B09C"
+					item: {
+						count: 1
+						id: "fluxnetworks:basic_flux_storage"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"62D922C4A826AE4E"
+			]
+			id: "0FFB44E2C47396F5"
+			rewards: [
+				{
+					id: "1831ABE22C160630"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "49CB3220892C1106"
+					item: {
+						count: 1
+						id: "fluxnetworks:flux_controller"
+					}
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"0F4AF19C39972620"
+			]
+			id: "6C14CE06A248C769"
+			optional: true
+			rewards: [
+				{
+					id: "0C80868ADCFBEC4F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "533132C286B1649B"
+					item: {
+						count: 1
+						id: "fluxnetworks:flux_configurator"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 10.0d
+		}
+	]
+}

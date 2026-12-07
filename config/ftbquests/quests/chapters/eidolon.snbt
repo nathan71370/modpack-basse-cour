@@ -1,0 +1,1269 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "eidolon"
+	group: "123F4BF85F513DED"
+	icon: {
+		id: "eidolon_repraised:codex"
+	}
+	id: "210AFB29066EE001"
+	order_index: 31
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6FC48577FEF3B88D"
+			rewards: [
+				{
+					id: "2BF6A4E8FE2CFFF6"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 8
+					id: "6AD1F24183B50DCC"
+					item: {
+						count: 1
+						id: "minecraft:rotten_flesh"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7026A2E703C4E890"
+					item: {
+						count: 1
+						id: "eidolon_repraised:codex"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6FC48577FEF3B88D"
+			]
+			id: "261B069D66CDA378"
+			rewards: [
+				{
+					id: "4E601773CFB70A45"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "29AC8B39E2B66165"
+					item: {
+						count: 1
+						id: "mekanism:ingot_lead"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"6FC48577FEF3B88D"
+			]
+			id: "6A949A8B60A13E86"
+			rewards: [
+				{
+					id: "0CE65190565145AA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "603AC56A90819B07"
+					item: {
+						count: 1
+						id: "immersiveengineering:ingot_silver"
+					}
+					type: "item"
+				}
+				{
+					id: "10827D257EDECC3A"
+					item: {
+						count: 1
+						id: "eidolon_repraised:silver_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"261B069D66CDA378"
+			]
+			id: "6ADE41238A86C356"
+			rewards: [
+				{
+					id: "22E94B962624E22E"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 4
+					id: "67686815242234A8"
+					item: {
+						count: 1
+						id: "eidolon_repraised:pewter_blend"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 8L
+					id: "03E74E2287C05C69"
+					item: {
+						count: 1
+						id: "eidolon_repraised:pewter_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"6ADE41238A86C356"
+			]
+			id: "3E37A87E5148114C"
+			rewards: [
+				{
+					id: "18A4A5C48C738F0C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "70EB54E85AB75BD4"
+					item: {
+						count: 1
+						id: "eidolon_repraised:pewter_inlay"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3E37A87E5148114C"
+			]
+			id: "74E3E43BD1466C3B"
+			rewards: [
+				{
+					id: "1A629871437DAC98"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "36FA636CCEFE7A97"
+					item: {
+						count: 1
+						id: "eidolon_repraised:worktable"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6FC48577FEF3B88D"
+			]
+			id: "3D0C980EB364870B"
+			rewards: [
+				{
+					id: "510541D78026475F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "3BB669B3CCBA06D5"
+					item: {
+						count: 1
+						id: "eidolon_repraised:enchanted_ash"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"6ADE41238A86C356"
+			]
+			id: "661EEC459334E8A1"
+			rewards: [
+				{
+					id: "2AD4E00CFFF23B7B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6379E2D269201159"
+					item: {
+						count: 1
+						id: "eidolon_repraised:crucible"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"661EEC459334E8A1"
+				"3D0C980EB364870B"
+			]
+			id: "664DD23C6B521C9C"
+			rewards: [
+				{
+					id: "0916F482E84C21B4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "2A47240420C95792"
+					item: {
+						count: 1
+						id: "eidolon_repraised:ender_calx"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6DBB3E425F026A1A"
+					item: {
+						count: 1
+						id: "eidolon_repraised:magicians_wax"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "335E13D30344A99F"
+					item: {
+						count: 1
+						id: "eidolon_repraised:magic_candle"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"661EEC459334E8A1"
+				"3D0C980EB364870B"
+				"6A949A8B60A13E86"
+			]
+			id: "3E03FADA7765B7B9"
+			rewards: [
+				{
+					id: "54D5A423443C396C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2D5A09DDF13ABB08"
+					item: {
+						count: 1
+						id: "eidolon_repraised:parchment"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "59D8D4A0B2970148"
+					item: {
+						count: 1
+						id: "eidolon_repraised:magic_ink"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"6ADE41238A86C356"
+			]
+			id: "5A55DCECAD08CC44"
+			rewards: [
+				{
+					id: "11294E4FD2EBEFBF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "4BCFB1E98C06A198"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "5A770822517C5870"
+					item: {
+						count: 1
+						id: "eidolon_repraised:brazier"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "03C475DEC9EEB56E"
+					item: {
+						count: 1
+						id: "eidolon_repraised:stone_hand"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6FD3680F597EC3E3"
+					item: {
+						count: 1
+						id: "eidolon_repraised:soul_shard"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"5A55DCECAD08CC44"
+				"661EEC459334E8A1"
+			]
+			id: "384C9797DC789AEC"
+			rewards: [
+				{
+					id: "551528BC0C2C9EE3"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 6L
+					id: "713F86128289DB1E"
+					item: {
+						count: 1
+						id: "eidolon_repraised:arcane_gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "093C893A361082D4"
+					item: {
+						count: 1
+						id: "eidolon_repraised:gold_inlay"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6FC48577FEF3B88D"
+			]
+			id: "52B166F1C383B564"
+			rewards: [
+				{
+					id: "4C387557EC8B9EB6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					entity: "eidolon_repraised:zombie_brute"
+					id: "126F598D08847AD1"
+					type: "kill"
+					value: 3L
+				}
+				{
+					id: "1E897C4EBB9F7238"
+					item: {
+						count: 1
+						id: "eidolon_repraised:zombie_heart"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"52B166F1C383B564"
+				"661EEC459334E8A1"
+			]
+			id: "017EAAAD135A8074"
+			rewards: [
+				{
+					id: "57AAF25250045E30"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1729B050664D33E0"
+					item: {
+						count: 1
+						id: "eidolon_repraised:death_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"5A55DCECAD08CC44"
+				"661EEC459334E8A1"
+			]
+			id: "3D39A35B2793AD6D"
+			rewards: [
+				{
+					id: "2919E8CD6615D1F1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "5C4C511CDD0E9E02"
+					item: {
+						count: 1
+						id: "eidolon_repraised:lesser_soul_gem"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"017EAAAD135A8074"
+				"3D39A35B2793AD6D"
+			]
+			id: "4DC75910066C196A"
+			rewards: [
+				{
+					id: "0D69895B223FB1FF"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					count: 2L
+					id: "122E6F7557DFB2E3"
+					item: {
+						count: 1
+						id: "eidolon_repraised:shadow_gem"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"6FC48577FEF3B88D"
+			]
+			id: "4744FE408604B60E"
+			rewards: [
+				{
+					id: "6826CDD37DA239EA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					count: 3L
+					id: "1FC6225B2814FED9"
+					item: {
+						count: 1
+						id: "eidolon_repraised:wooden_altar"
+					}
+					type: "item"
+				}
+				{
+					id: "42711C74FDE74427"
+					item: {
+						count: 1
+						id: "eidolon_repraised:straw_effigy"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"4744FE408604B60E"
+			]
+			id: "191BD9F655716E29"
+			rewards: [
+				{
+					id: "4BF5E917A4D902D1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1E5470EFE7D3F859"
+					type: "checkmark"
+				}
+			]
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"191BD9F655716E29"
+				"384C9797DC789AEC"
+			]
+			id: "383520831B656C24"
+			rewards: [
+				{
+					id: "14AFECE2EB33357D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5CD60E970CB08960"
+					item: {
+						count: 1
+						id: "eidolon_repraised:goblet"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"191BD9F655716E29"
+				"384C9797DC789AEC"
+				"6A949A8B60A13E86"
+			]
+			id: "6ACF17E9F0AAEEB5"
+			rewards: [
+				{
+					id: "0462C93B93CE06A6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "6B43D2C88276A703"
+					item: {
+						count: 1
+						id: "eidolon_repraised:censer"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"74E3E43BD1466C3B"
+			]
+			id: "2F772E8301C54361"
+			rewards: [
+				{
+					id: "36C16269D01B021E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "06E8D922C2059AFC"
+					item: {
+						count: 1
+						id: "eidolon_repraised:athame"
+					}
+					type: "item"
+				}
+				{
+					id: "76E4B1505BBFF2BE"
+					item: {
+						count: 1
+						id: "eidolon_repraised:oanna_bloom"
+					}
+					type: "item"
+				}
+			]
+			x: -8.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"383520831B656C24"
+				"3E37A87E5148114C"
+			]
+			id: "0C01A033149B4287"
+			rewards: [
+				{
+					id: "5F3A91B142977077"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "63EB948D9E33A8EF"
+					item: {
+						count: 1
+						id: "eidolon_repraised:unholy_symbol"
+					}
+					type: "item"
+				}
+			]
+			x: -8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"0C01A033149B4287"
+				"384C9797DC789AEC"
+			]
+			id: "559E8683134F9421"
+			rewards: [
+				{
+					id: "1B0FF67AF0556BF3"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 3L
+					id: "1933FFEE0366C0F7"
+					item: {
+						count: 1
+						id: "eidolon_repraised:stone_altar"
+					}
+					type: "item"
+				}
+				{
+					id: "7136386C5AE71F4B"
+					item: {
+						count: 1
+						id: "eidolon_repraised:unholy_effigy"
+					}
+					type: "item"
+				}
+			]
+			x: -10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"191BD9F655716E29"
+				"3E03FADA7765B7B9"
+			]
+			id: "26E32D5DF83A016E"
+			rewards: [
+				{
+					id: "6747C7B317797026"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "055A3872078B6944"
+					item: {
+						count: 1
+						id: "eidolon_repraised:scriptorium"
+					}
+					type: "item"
+				}
+				{
+					id: "250E864B4A1DE39A"
+					item: {
+						count: 1
+						id: "eidolon_repraised:chant_scroll"
+					}
+					type: "item"
+				}
+			]
+			x: -10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"74E3E43BD1466C3B"
+				"0C01A033149B4287"
+				"0491A0B98E45A806"
+			]
+			id: "3B6F053441CB589B"
+			rewards: [
+				{
+					id: "7F1977F11E5C35FC"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "7ACE73D88AEB6037"
+					item: {
+						count: 1
+						id: "eidolon_repraised:reaper_scythe"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6FC48577FEF3B88D"
+			]
+			id: "0491A0B98E45A806"
+			rewards: [
+				{
+					id: "06A8AA25B062DC80"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					entity: "eidolon_repraised:wraith"
+					id: "02F80B94D3719A1C"
+					type: "kill"
+					value: 3L
+				}
+				{
+					id: "4AADBA61EA42CB62"
+					item: {
+						count: 1
+						id: "eidolon_repraised:wraith_heart"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"3B6F053441CB589B"
+				"4DC75910066C196A"
+			]
+			id: "47485723B2834153"
+			rewards: [
+				{
+					id: "67C20D4E56D3A3EC"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "34F8E5138420CF68"
+					item: {
+						count: 1
+						id: "eidolon_repraised:deathbringer_scythe"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"4DC75910066C196A"
+				"384C9797DC789AEC"
+			]
+			id: "52E7E48CE2C81CE1"
+			rewards: [
+				{
+					id: "5619434C6B7BAC02"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "4FB9DE6CF8A87EB2"
+					item: {
+						count: 1
+						id: "eidolon_repraised:soulfire_wand"
+					}
+					type: "item"
+				}
+				{
+					id: "673D5ACBAD325993"
+					item: {
+						count: 1
+						id: "eidolon_repraised:necrotic_focus"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"0491A0B98E45A806"
+				"3D39A35B2793AD6D"
+			]
+			id: "053813D8E4633016"
+			rewards: [
+				{
+					id: "458BFA4743F33CA3"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "668AB87729324E93"
+					item: {
+						count: 1
+						id: "eidolon_repraised:bonechill_wand"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6A949A8B60A13E86"
+			]
+			id: "1F8CDE8DF99B900A"
+			optional: true
+			rewards: [
+				{
+					id: "239D544D91F40504"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					entity: "eidolon_repraised:necromancer"
+					id: "1E89FC0928F24D37"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"4DC75910066C196A"
+				"0C01A033149B4287"
+			]
+			id: "12EDE20989829190"
+			rewards: [
+				{
+					id: "5AB0D19A8F7696B9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "19239B86BE8967C5"
+					item: {
+						count: 1
+						id: "eidolon_repraised:wicked_weave"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"12EDE20989829190"
+			]
+			id: "7AD6F7E581335534"
+			rewards: [
+				{
+					id: "007BC051A3036560"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "32A5B4B0E171EA27"
+					item: {
+						count: 1
+						id: "eidolon_repraised:warlock_hat"
+					}
+					type: "item"
+				}
+				{
+					id: "61747481702287FA"
+					item: {
+						count: 1
+						id: "eidolon_repraised:warlock_cloak"
+					}
+					type: "item"
+				}
+				{
+					id: "267765DF209A02FD"
+					item: {
+						count: 1
+						id: "eidolon_repraised:warlock_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"384C9797DC789AEC"
+			]
+			id: "4EDE56347D8BA21B"
+			rewards: [
+				{
+					id: "42E0668374FC715A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "65311666852CF16E"
+					item: {
+						count: 1
+						id: "eidolon_repraised:basic_amulet"
+					}
+					type: "item"
+				}
+				{
+					id: "250D8B008485E432"
+					item: {
+						count: 1
+						id: "eidolon_repraised:basic_belt"
+					}
+					type: "item"
+				}
+				{
+					id: "6CCF3AD7CA4430AB"
+					item: {
+						count: 1
+						id: "eidolon_repraised:basic_ring"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4EDE56347D8BA21B"
+				"3D39A35B2793AD6D"
+			]
+			id: "2FB7D9525FB01655"
+			rewards: [
+				{
+					id: "2A48E86D81AB9CBC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "602CC1E69DD863C1"
+					item: {
+						count: 1
+						id: "eidolon_repraised:gravity_belt"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"2FB7D9525FB01655"
+				"12EDE20989829190"
+			]
+			id: "71327CBDB4FB09E6"
+			rewards: [
+				{
+					id: "0557A5AA28854E06"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "573901A07361E5F1"
+					item: {
+						count: 1
+						id: "eidolon_repraised:raven_cloak"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"3B6F053441CB589B"
+				"384C9797DC789AEC"
+			]
+			id: "7427C9443F258ED2"
+			rewards: [
+				{
+					id: "52A8D40BDCBFE4EF"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "250C8DC63AF877F5"
+					item: {
+						count: 1
+						id: "eidolon_repraised:soul_enchanter"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"0491A0B98E45A806"
+				"3E03FADA7765B7B9"
+			]
+			id: "12AB07078CBB5065"
+			rewards: [
+				{
+					id: "2F97FE066E2C2889"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "eidolon_repraised:giant_skeleton"
+					id: "4C37E00F1D321F82"
+					type: "kill"
+					value: 1L
+				}
+				{
+					count: 4L
+					id: "7C25D4988DB22EDC"
+					item: {
+						count: 1
+						id: "eidolon_repraised:imbued_bones"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"12AB07078CBB5065"
+				"7427C9443F258ED2"
+			]
+			id: "3006A2EB1D0D86F2"
+			rewards: [
+				{
+					id: "40495A65EEC93BDF"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4965EED9ABFF311E"
+					item: {
+						count: 1
+						id: "eidolon_repraised:bonelord_helm"
+					}
+					type: "item"
+				}
+				{
+					id: "618DBFF84904FF26"
+					item: {
+						count: 1
+						id: "eidolon_repraised:bonelord_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "5CE41CB15B36320F"
+					item: {
+						count: 1
+						id: "eidolon_repraised:bonelord_greaves"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"4EDE56347D8BA21B"
+				"053813D8E4633016"
+			]
+			id: "16E002036F96183F"
+			rewards: [
+				{
+					id: "2A8993A45C9B1A92"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5B445CC6830BB28A"
+					item: {
+						count: 1
+						id: "eidolon_repraised:soulbone_amulet"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"559E8683134F9421"
+			]
+			id: "63BC7383E9799A3B"
+			optional: true
+			rewards: [
+				{
+					id: "03FD6697F52749D5"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "52A1E8168850CDA7"
+					item: {
+						count: 1
+						id: "eidolon_repraised:sapping_sword"
+					}
+					type: "item"
+				}
+			]
+			x: -10.0d
+			y: 3.0d
+		}
+	]
+}

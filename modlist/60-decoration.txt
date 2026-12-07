@@ -1,0 +1,32 @@
+# Décoration et construction
+mr:chipped
+mr:rechiseled
+mr:macaws-bridges
+mr:macaws-doors
+mr:macaws-fences-and-walls
+mr:macaws-furniture
+mr:macaws-lights-and-lamps
+mr:macaws-paths-and-pavings
+mr:macaws-roofs
+mr:macaws-trapdoors
+mr:macaws-windows
+mr:macaws-stairs
+mr:handcrafted
+mr:another-furniture
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:decorative-blocks
+mr:quark
+mr:framedblocks
+mr:connected-glass
+# retiré 2026-12-07 (un tiers des blocs du jeu, mémoire) : mr:every-compat
+mr:moonlight
+mr:fusion-connected-textures
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:xtones-reworked
+mr:immersive-paintings
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:chisels-and-bits
+mr:comforts
+# mauvais slug Modrinth (2026-12-07) : mr:refurbished-furniture
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:beautify-refabricated
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:domum-ornamentum
+mr:create-deco
+mr:effortless-building
+cf:refurbished-furniture

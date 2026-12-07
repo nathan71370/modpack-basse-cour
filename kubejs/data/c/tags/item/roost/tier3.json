@@ -1,0 +1,21 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "chicken_roost:c_bc_fonte",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_coke",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_ironwood",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_ambrosium",
+   "required": false
+  }
+ ]
+}

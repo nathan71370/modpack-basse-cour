@@ -1,0 +1,69 @@
+{
+ "registryName": "bassecour:colonne_fractionnement",
+ "localizedName": "Fractionating Column",
+ "color": "#FFE08A3C",
+ "structure": {
+  "machine_key": "m",
+  "pattern": [
+   [
+    "aaa",
+    "aca",
+    "aaa"
+   ],
+   [
+    "ama",
+    "cxc",
+    "aca"
+   ],
+   [
+    "aca",
+    "cxc",
+    "aca"
+   ],
+   [
+    "aca",
+    "cxc",
+    "aca"
+   ],
+   [
+    "aca",
+    "cxc",
+    "aca"
+   ],
+   [
+    "aca",
+    "cxc",
+    "aca"
+   ],
+   [
+    "aca",
+    "cxc",
+    "aca"
+   ],
+   [
+    "aca",
+    "cxc",
+    "aca"
+   ],
+   [
+    "aaa",
+    "aca",
+    "aaa"
+   ]
+  ],
+  "keys": {
+   "a": "bassecour:carter_cupralite",
+   "c": {
+    "not": false,
+    "ingredient": [
+     "bassecour:carter_cupralite",
+     "#modular_machinery_reborn:itembus",
+     "#modular_machinery_reborn:fluidhatch",
+     "#modular_machinery_reborn:energyhatch",
+     "#modular_machinery_reborn:parallelhatch"
+    ]
+   },
+   "x": "minecraft:copper_block"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "chicken_roost:c_copper"
+  },
+  {
+   "item": "undergarden:raw_cloggrum"
+  },
+  {
+   "item": "undergarden:raw_cloggrum"
+  },
+  {
+   "item": "undergarden:raw_cloggrum"
+  },
+  {
+   "item": "undergarden:raw_cloggrum"
+  },
+  {
+   "item": "undergarden:raw_cloggrum"
+  },
+  {
+   "item": "undergarden:raw_cloggrum"
+  },
+  {
+   "item": "undergarden:raw_cloggrum"
+  },
+  {
+   "item": "undergarden:raw_cloggrum"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_bc_cloggrum",
+  "count": 1
+ }
+}

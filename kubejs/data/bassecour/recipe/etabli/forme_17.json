@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PGP",
+  "GRG",
+  "PGP"
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:fonte_plate"
+  },
+  "G": {
+   "item": "bassecour:fonte_gear"
+  },
+  "R": {
+   "item": "minecraft:redstone"
+  }
+ },
+ "result": {
+  "id": "oritech:machine_core_1",
+  "count": 2
+ }
+}

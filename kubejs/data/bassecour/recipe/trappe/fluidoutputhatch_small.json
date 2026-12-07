@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "modular_machinery_reborn:fluidoutputhatch_tiny"
+  },
+  {
+   "item": "bassecour:brique_refractaire"
+  },
+  {
+   "item": "bassecour:brique_refractaire"
+  },
+  {
+   "item": "bassecour:brique_refractaire"
+  },
+  {
+   "item": "bassecour:brique_refractaire"
+  }
+ ],
+ "result": {
+  "id": "modular_machinery_reborn:fluidoutputhatch_small",
+  "count": 1
+ }
+}

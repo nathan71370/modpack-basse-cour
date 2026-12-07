@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "chicken_roost:c_emerald"
+  },
+  {
+   "item": "deep_aether:skyjade"
+  },
+  {
+   "item": "deep_aether:skyjade"
+  },
+  {
+   "item": "deep_aether:skyjade"
+  },
+  {
+   "item": "deep_aether:skyjade"
+  },
+  {
+   "item": "deep_aether:skyjade"
+  },
+  {
+   "item": "deep_aether:skyjade"
+  },
+  {
+   "item": "deep_aether:skyjade"
+  },
+  {
+   "item": "deep_aether:skyjade"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_bc_skyjade",
+  "count": 1
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "chicken_roost:c_bc_fonte",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_coke",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_ironwood",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_ambrosium",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_acier",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_steeleaf",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_zanite",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_cloggrum",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_source",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_arcane",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_fluorite",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_skystone",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_cupralite",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_skyjade",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_froststeel",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_fluix",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_polymere",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_knightmetal",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_carminite",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_gravitite",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_utherium",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_regalium",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_silicium",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_resonarium",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_exotique",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_stellarite",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_calcite",
+   "required": false
+  }
+ ]
+}

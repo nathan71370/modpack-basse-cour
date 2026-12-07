@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "chicken_roost:c_iron"
+  },
+  {
+   "item": "twilightforest:raw_ironwood"
+  },
+  {
+   "item": "twilightforest:raw_ironwood"
+  },
+  {
+   "item": "twilightforest:raw_ironwood"
+  },
+  {
+   "item": "twilightforest:raw_ironwood"
+  },
+  {
+   "item": "twilightforest:raw_ironwood"
+  },
+  {
+   "item": "twilightforest:raw_ironwood"
+  },
+  {
+   "item": "twilightforest:raw_ironwood"
+  },
+  {
+   "item": "twilightforest:raw_ironwood"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_bc_ironwood",
+  "count": 1
+ }
+}

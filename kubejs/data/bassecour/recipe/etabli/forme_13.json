@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "SFS",
+  "FMF",
+  "SFS"
+ ],
+ "key": {
+  "S": {
+   "item": "ae2:smooth_sky_stone_block"
+  },
+  "F": {
+   "item": "ae2:fluix_crystal"
+  },
+  "M": {
+   "item": "bassecour:module_electrique"
+  }
+ },
+ "result": {
+  "id": "ae2:controller",
+  "count": 1
+ }
+}

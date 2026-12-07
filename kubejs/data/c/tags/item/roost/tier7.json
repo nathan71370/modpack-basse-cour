@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "chicken_roost:c_bc_silicium",
+   "required": false
+  },
+  {
+   "id": "chicken_roost:c_bc_resonarium",
+   "required": false
+  }
+ ]
+}

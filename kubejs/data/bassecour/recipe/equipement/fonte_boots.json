@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "P P",
+  "P P"
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:fonte_plate"
+  }
+ },
+ "result": {
+  "id": "bassecour:fonte_boots",
+  "count": 1
+ }
+}

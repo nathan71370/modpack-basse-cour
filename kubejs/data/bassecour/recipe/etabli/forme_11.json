@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PL",
+  "  "
+ ],
+ "key": {
+  "P": {
+   "item": "minecraft:paper"
+  },
+  "L": {
+   "item": "minecraft:lapis_lazuli"
+  }
+ },
+ "result": {
+  "id": "modular_machinery_reborn:blueprint",
+  "count": 1
+ }
+}

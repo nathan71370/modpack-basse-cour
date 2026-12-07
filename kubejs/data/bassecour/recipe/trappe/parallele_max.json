@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " M ",
+  "PHP",
+  " P "
+ ],
+ "key": {
+  "M": {
+   "item": "bassecour:module_logique"
+  },
+  "P": {
+   "item": "bassecour:fibre_carbone"
+  },
+  "H": {
+   "item": "modular_machinery_reborn:parallel_hatch_advanced"
+  }
+ },
+ "result": {
+  "id": "modular_machinery_reborn:parallel_hatch_max",
+  "count": 1
+ }
+}

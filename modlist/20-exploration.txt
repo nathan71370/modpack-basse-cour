@@ -1,0 +1,53 @@
+# Exploration : dimensions, structures, terrain
+# mauvais slug Modrinth (2026-12-07) : mr:the-twilight-forest
+mr:aether
+mr:deep-aether
+mr:undergarden
+mr:ad-astra
+mr:deeperdarker
+mr:the-bumblezone
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:blue-skies
+mr:terralith
+mr:tectonic
+mr:incendium
+mr:nullscape
+mr:yungs-better-dungeons
+mr:yungs-better-mineshafts
+mr:yungs-better-strongholds
+mr:yungs-better-nether-fortresses
+mr:yungs-better-ocean-monuments
+mr:yungs-better-desert-temples
+mr:yungs-better-jungle-temples
+mr:yungs-better-witch-huts
+mr:yungs-better-end-island
+mr:yungs-bridges
+mr:yungs-extras
+mr:when-dungeons-arise
+mr:when-dungeons-arise-seven-seas
+mr:dungeons-and-taverns
+mr:explorify
+mr:towns-and-towers
+mr:repurposed-structures-neoforge
+mr:moogs-voyager-structures
+mr:ct-overhaul-village
+mr:idas
+mr:philips-ruins
+mr:dungeon-crawl
+mr:waystones
+mr:natures-compass
+mr:explorers-compass
+mr:lootr
+mr:artifacts
+mr:relics-mod
+mr:friends-and-foes-forge
+mr:naturalist
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:alexs-mobs
+mr:biomes-o-plenty
+mr:regions-unexplored
+mr:serene-seasons
+mr:supplementaries
+mr:amendments
+mr:small-ships
+mr:immersive-aircraft
+cf:the-twilight-forest
+mr:integrated-api

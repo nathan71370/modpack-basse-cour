@@ -1,0 +1,1006 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "evilcraft"
+	group: "123F4BF85F513DED"
+	icon: {
+		id: "evilcraft:blood_infuser"
+	}
+	id: "78EDE80DE43A1A7E"
+	order_index: 29
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4E7E31B68E594D78"
+			rewards: [
+				{
+					id: "18510421DC302809"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 4
+					id: "21279E5EEE948832"
+					item: {
+						count: 1
+						id: "evilcraft:dark_gem"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 8L
+					id: "74A0DF0BC9CC8DA9"
+					item: {
+						count: 1
+						id: "evilcraft:dark_gem"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4E7E31B68E594D78"
+			]
+			id: "14CB519D1D9B4DBC"
+			rewards: [
+				{
+					id: "52307D5DC760EDDB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "723309668D46D245"
+					item: {
+						count: 1
+						id: "evilcraft:origins_of_darkness"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"4E7E31B68E594D78"
+			]
+			id: "393940407F82F14E"
+			optional: true
+			rewards: [
+				{
+					id: "74AC26FFCD14C041"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "5534320BFB7B4734"
+					item: {
+						count: 1
+						id: "evilcraft:weather_container"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"4E7E31B68E594D78"
+			]
+			id: "53D43CFCC7E691D4"
+			rewards: [
+				{
+					id: "7545F3675474AEB2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "41FED3131B2EA106"
+					item: {
+						count: 1
+						id: "evilcraft:dark_gem_crushed"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"4E7E31B68E594D78"
+			]
+			id: "717D828D46637DD5"
+			rewards: [
+				{
+					id: "38BC94DC58B7F56B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "32A8941F244D8F00"
+					item: {
+						count: 1
+						id: "evilcraft:dark_spike"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4E7E31B68E594D78"
+			]
+			id: "35EDE3371A2EE19E"
+			rewards: [
+				{
+					id: "3BA91E6916523A47"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "37CF5EFBCDCE03BA"
+					item: {
+						count: 1
+						id: "evilcraft:dark_tank"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"717D828D46637DD5"
+			]
+			id: "0C648AAEB1AA9F51"
+			rewards: [
+				{
+					id: "0C13091158F22C82"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "236C15E80EBADEA3"
+					item: {
+						count: 1
+						id: "evilcraft:blood_extractor"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"717D828D46637DD5"
+			]
+			id: "0BE0F2E7F0E378C4"
+			rewards: [
+				{
+					id: "2B62A4E587E89FB0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1A4E2947EBD2433D"
+					item: {
+						count: 1
+						id: "evilcraft:spiked_plate"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"0BE0F2E7F0E378C4"
+				"136A2F3B8FB4F00A"
+			]
+			id: "65B3BF511A64255A"
+			rewards: [
+				{
+					id: "0277BE1F99E20F1C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "12500F0A1ECE0C3A"
+					item: {
+						count: 1
+						id: "evilcraft:sanguinary_pedestal_0"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"0C648AAEB1AA9F51"
+			]
+			id: "0134709BE7A20C61"
+			rewards: [
+				{
+					id: "7946B33E95159970"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "6FD5CEA0E0AA0268"
+					item: {
+						count: 1
+						id: "evilcraft:hardened_blood_shard"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"0C648AAEB1AA9F51"
+			]
+			id: "136A2F3B8FB4F00A"
+			rewards: [
+				{
+					id: "37BCBF7EE27D12B5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "2AC70F39FB636331"
+					item: {
+						count: 1
+						id: "evilcraft:dark_power_gem"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0134709BE7A20C61"
+				"136A2F3B8FB4F00A"
+			]
+			id: "3B6300E8213CEF39"
+			rewards: [
+				{
+					id: "109311287E5BEEE8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2391B60656173556"
+					item: {
+						count: 1
+						id: "evilcraft:blood_infusion_core"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3B6300E8213CEF39"
+			]
+			id: "7AC63206DA3F4B8A"
+			rewards: [
+				{
+					id: "0C3987B3F57A289F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3F8FF66DBD4F9F6E"
+					item: {
+						count: 1
+						id: "evilcraft:blood_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3B6300E8213CEF39"
+			]
+			id: "39F7EEF96296FD5E"
+			rewards: [
+				{
+					id: "50A6322357B756E3"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			tasks: [
+				{
+					id: "172B39E773C2FED1"
+					item: {
+						count: 1
+						id: "evilcraft:blood_infuser"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3B6300E8213CEF39"
+			]
+			id: "0963561CE295A642"
+			rewards: [
+				{
+					id: "03239559E110E08C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "78399A6EA1830ABF"
+					item: {
+						count: 1
+						id: "evilcraft:purifier"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"39F7EEF96296FD5E"
+			]
+			id: "2B5BD3E9C6341ADC"
+			rewards: [
+				{
+					id: "190320F27B91EA8E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "452DC244CC99F18A"
+					item: {
+						count: 1
+						id: "evilcraft:undead_log"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2302AA1643C84130"
+					item: {
+						count: 1
+						id: "evilcraft:dark_stick"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"5CC59E65543E84FB"
+			]
+			id: "3849519E256748FB"
+			optional: true
+			rewards: [
+				{
+					id: "01013C7C9D351E67"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "49BAD27A540BD077"
+					item: {
+						count: 1
+						id: "evilcraft:entangled_chalice"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"39F7EEF96296FD5E"
+				"53D43CFCC7E691D4"
+			]
+			id: "3FB78EBCBD1A6DFA"
+			rewards: [
+				{
+					id: "07D6C13EED9A292B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2F41D35F271872A8"
+					item: {
+						count: 1
+						id: "evilcraft:bowl_of_promises_tier1"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"3FB78EBCBD1A6DFA"
+			]
+			id: "3977C8DC34205658"
+			rewards: [
+				{
+					id: "60E9ECBB4AEA8610"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "56F50A617B7D1387"
+					item: {
+						count: 1
+						id: "evilcraft:promise_acceptor_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"3977C8DC34205658"
+			]
+			id: "12DD0671B1D835D3"
+			rewards: [
+				{
+					id: "085DBE1EE74CD4A8"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1B2B3C447564A3A7"
+					item: {
+						count: 1
+						id: "evilcraft:promise_tier_1"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"12DD0671B1D835D3"
+			]
+			id: "735BC7C780705AF0"
+			rewards: [
+				{
+					id: "13AB097FA49B9D7D"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2DC695744B6AF059"
+					item: {
+						count: 1
+						id: "evilcraft:promise_tier_2"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"735BC7C780705AF0"
+			]
+			id: "5CC59E65543E84FB"
+			rewards: [
+				{
+					id: "02560D753AED97E5"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "713B2710726CD447"
+					item: {
+						count: 1
+						id: "evilcraft:promise_tier_3"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"12DD0671B1D835D3"
+			]
+			id: "6490FA8676C9187F"
+			rewards: [
+				{
+					id: "7C0F7D7517C756E1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "7405426F6737BEDD"
+					item: {
+						count: 1
+						id: "evilcraft:promise_speed_0"
+					}
+					type: "item"
+				}
+				{
+					id: "4DFC20ACE58073D3"
+					item: {
+						count: 1
+						id: "evilcraft:promise_efficiency_0"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"6490FA8676C9187F"
+			]
+			id: "3292F380682E9F68"
+			optional: true
+			rewards: [
+				{
+					id: "247DEB1326513D0A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "31E24B8D037C0717"
+					item: {
+						count: 1
+						id: "evilcraft:effortless_ring"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"53D43CFCC7E691D4"
+			]
+			id: "4AA2D97BD2A1C022"
+			rewards: [
+				{
+					id: "3CEEF8CF18ADDC66"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "0E832AEBD598B76B"
+					item: {
+						count: 1
+						id: "evilcraft:vengeance_ring"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"4AA2D97BD2A1C022"
+			]
+			id: "73881B4F1AA5C201"
+			rewards: [
+				{
+					id: "74C6A5F772DA20C1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "0F457E428EB1F9FC"
+					item: {
+						count: 1
+						id: "evilcraft:vengeance_focus"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"73881B4F1AA5C201"
+			]
+			id: "031EB8624646DFA3"
+			rewards: [
+				{
+					id: "24A6063BDFA765E5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "503E46805FD73DC9"
+					item: {
+						count: 1
+						id: "evilcraft:box_of_eternal_closure"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"031EB8624646DFA3"
+				"3B6300E8213CEF39"
+			]
+			id: "2C45E007445C1B82"
+			rewards: [
+				{
+					id: "1DD44D8B3C7A48AF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1584D81188B4C279"
+					item: {
+						count: 1
+						id: "evilcraft:spirit_reanimator"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"73881B4F1AA5C201"
+				"39F7EEF96296FD5E"
+			]
+			id: "7F8C6DF48524F45B"
+			rewards: [
+				{
+					id: "0BB234BA5A4A05D7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2B5597D68B993206"
+					item: {
+						count: 1
+						id: "evilcraft:piercing_vengeance_focus"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"7F8C6DF48524F45B"
+			]
+			id: "1048C6212431DFEF"
+			rewards: [
+				{
+					id: "53D55740074521B6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "232FAD53CAEE360B"
+					item: {
+						count: 1
+						id: "evilcraft:vengeance_essence_materialized"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"735BC7C780705AF0"
+				"031EB8624646DFA3"
+			]
+			id: "160B4330D0FCC0FE"
+			rewards: [
+				{
+					id: "7BAE954C72F6467D"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "727485986826C367"
+					item: {
+						count: 1
+						id: "evilcraft:spirit_furnace"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "30C159ECA649F844"
+					item: {
+						count: 1
+						id: "evilcraft:dark_blood_brick"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2B5BD3E9C6341ADC"
+				"39F7EEF96296FD5E"
+			]
+			id: "06BC2BE041646294"
+			rewards: [
+				{
+					id: "14F920621FAF5DDA"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "42535C741385F690"
+					item: {
+						count: 1
+						id: "evilcraft:broom"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"39F7EEF96296FD5E"
+			]
+			id: "18830E6424520B26"
+			rewards: [
+				{
+					id: "388022A263F50E1B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "4D6036ABBAD3009C"
+					item: {
+						count: 1
+						id: "evilcraft:blood_pearl_of_teleportation"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"2B5BD3E9C6341ADC"
+			]
+			id: "64DCE7F1F33BA1AB"
+			rewards: [
+				{
+					id: "60E9CC1B27E3F99D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "49B64F81DC8A2447"
+					item: {
+						count: 1
+						id: "evilcraft:vein_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"2B5BD3E9C6341ADC"
+			]
+			id: "4D525000930563A8"
+			rewards: [
+				{
+					id: "67815CFA9457B1A0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3382915D0A6B4FEE"
+					item: {
+						count: 1
+						id: "evilcraft:vengeance_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"5CC59E65543E84FB"
+				"1048C6212431DFEF"
+			]
+			id: "25CF9C4B968FC491"
+			rewards: [
+				{
+					id: "61822D2D2F69B70C"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "2353C6DB58172822"
+					item: {
+						count: 1
+						id: "evilcraft:garmonbozia"
+					}
+					type: "item"
+				}
+			]
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"25CF9C4B968FC491"
+				"4AA2D97BD2A1C022"
+			]
+			id: "55293D81550A3ED7"
+			optional: true
+			rewards: [
+				{
+					id: "7F62D8A032882865"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5508DFB293224DE9"
+					item: {
+						count: 1
+						id: "evilcraft:spectral_glasses"
+					}
+					type: "item"
+				}
+			]
+			x: 22.0d
+			y: 2.5d
+		}
+	]
+}

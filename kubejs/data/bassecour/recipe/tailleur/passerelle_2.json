@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "bassecour:polymere_plate"
+ },
+ "result": {
+  "id": "industrialforegoing:plastic",
+  "count": 1
+ }
+}

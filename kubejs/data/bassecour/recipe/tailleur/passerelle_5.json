@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "bassecour:polymere_plate"
+ },
+ "result": {
+  "id": "immersiveengineering:plate_duroplast",
+  "count": 1
+ }
+}

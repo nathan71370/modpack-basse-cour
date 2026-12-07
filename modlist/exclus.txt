@@ -1,0 +1,5 @@
+# Slugs interdits. Une entrée finissant par * est un préfixe.
+mystical-agriculture*   # production de ressources par graines : refus de Nathan
+mystical-agradditions   # extension de Mystical Agriculture
+mysticalagriculture*    # autre forme du slug
+gregtech*               # trop long, moins abouti sur 1.21.1

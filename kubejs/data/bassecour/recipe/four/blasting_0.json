@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:blasting",
+ "category": "misc",
+ "ingredient": {
+  "item": "bassecour:argile_refractaire"
+ },
+ "result": {
+  "id": "bassecour:brique_refractaire"
+ },
+ "experience": 0.1,
+ "cookingtime": 100
+}

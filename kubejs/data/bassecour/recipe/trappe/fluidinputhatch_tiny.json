@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "bassecour:briques_refractaires"
+  },
+  {
+   "item": "minecraft:bucket"
+  },
+  {
+   "item": "minecraft:hopper"
+  }
+ ],
+ "result": {
+  "id": "modular_machinery_reborn:fluidinputhatch_tiny",
+  "count": 1
+ }
+}

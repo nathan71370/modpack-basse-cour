@@ -1,0 +1,18 @@
+# Magie
+mr:ars-nouveau
+# mauvais slug Modrinth (2026-12-07) : mr:ars-elemental
+mr:ars-creo
+mr:ars-additions
+mr:irons-spells-n-spellbooks
+mr:occultism
+mr:forbidden-arcanus
+mr:malum
+# introuvable en 1.21.1 NeoForge (2026-12-07) : mr:botania
+mr:theurgy
+mr:evilcraft
+mr:natures-aura
+mr:mahou-tsukai
+mr:eidolon-repraised
+cf:ars-elemental
+cf:lodestone
+mr:irons-lib

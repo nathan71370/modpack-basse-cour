@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "chicken_roost:c_redstone"
+  },
+  {
+   "item": "twilightforest:carminite"
+  },
+  {
+   "item": "twilightforest:carminite"
+  },
+  {
+   "item": "twilightforest:carminite"
+  },
+  {
+   "item": "twilightforest:carminite"
+  },
+  {
+   "item": "twilightforest:carminite"
+  },
+  {
+   "item": "twilightforest:carminite"
+  },
+  {
+   "item": "twilightforest:carminite"
+  },
+  {
+   "item": "twilightforest:carminite"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_bc_carminite",
+  "count": 1
+ }
+}

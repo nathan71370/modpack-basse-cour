@@ -1,0 +1,13 @@
+name = "Basse-Cour"
+author = "Nathan"
+version = "0.4.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "ceb4c7f253d68ea461b2e6ffbb7ef0d220054f65bd9f51c3cb131f4e27755fb2"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

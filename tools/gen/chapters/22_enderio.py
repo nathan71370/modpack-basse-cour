@@ -1,0 +1,373 @@
+"""Onglet Ender IO."""
+
+CHAPTER = dict(
+    id="enderio",
+    group="tech",
+    title=("Ender IO", "Ender IO"),
+    subtitle=("Alliages, conduits et machines à âmes", "Alloys, conduits and soul machines"),
+    icon="enderio:void_chassis",
+    quests=[
+        # --- Démarrage -------------------------------------------------------
+        dict(key="grains", x=0, y=0, shape="hexagon", size=1.5,
+             title=("Grains d'infini", "Grains of Infinity"),
+             desc=[("Tout Ender IO commence par cette poussière. Allume un feu sur de la bedrock dans le monde "
+                    "normal : en s'éteignant, il laisse des grains d'infini.",
+                    "All of Ender IO starts with this dust. Light a fire on bedrock in the Overworld: when it burns "
+                    "out, it leaves grains of infinity."),
+                   ("Le feu sur de l'ardoise des abîmes marche aussi, moins souvent, et la change en pierre. Prends "
+                    "un briquet et une bonne réserve de patience.",
+                    "Fire on deepslate works too, less often, and turns it into cobblestone. Bring a flint and steel "
+                    "and some patience.")],
+             tasks=[("item", "enderio:grains_of_infinity", 16)],
+             rewards=[("xp", 50)]),
+        dict(key="liant", x=0, y=2,
+             title=("Liant à conduits", "Conduit Binder"),
+             desc=[("Gravier, sable et argile donnent un composite, qui cuit au four en liant à conduits. Il entoure "
+                    "tous les conduits et quelques blocs de voyage.",
+                    "Gravel, sand and clay make a composite, which smelts into conduit binder. It wraps every conduit "
+                    "and a few travel blocks."),
+                   ("Fais-en une grosse fournée d'un coup : on en consomme beaucoup.",
+                    "Make a big batch at once: you will use a lot.")],
+             tasks=[("item", "enderio:conduit_binder", 32)],
+             deps=["grains"]),
+        dict(key="yeta", x=0, y=-2,
+             title=("Clé Yeta", "Yeta Wrench"),
+             desc=[("La clé d'Ender IO : elle tourne les machines, règle les faces des conduits et démonte proprement "
+                    "les blocs du mod (accroupi + clic droit).",
+                    "Ender IO's wrench: it rotates machines, sets conduit faces and cleanly dismantles the mod's "
+                    "blocks (sneak + right-click).")],
+             tasks=[("item", "enderio:yeta_wrench")],
+             deps=["grains"]),
+        dict(key="condensateur", x=2, y=-2,
+             title=("Condensateur de base", "Basic Capacitor"),
+             desc=[("Les machines d'Ender IO ne démarrent pas sans un condensateur dans leur emplacement dédié. "
+                    "Celui-ci se fait avec du cuivre, des pépites d'or et des grains d'infini.",
+                    "Ender IO machines will not run without a capacitor in their dedicated slot. This one uses "
+                    "copper, gold nuggets and grains of infinity."),
+                   ("Un meilleur condensateur rend la machine plus rapide et moins gourmande. Les coffres des donjons "
+                    "en cachent parfois d'étranges, aux bonus aléatoires.",
+                    "A better capacitor makes the machine faster and less hungry. Dungeon chests sometimes hide odd "
+                    "ones with random bonuses.")],
+             tasks=[("item", "enderio:basic_capacitor", 4)],
+             deps=["grains"]),
+        dict(key="chassis", x=2, y=0, shape="square",
+             title=("Châssis du vide", "Void Chassis"),
+             desc=[("Fer et grains d'infini : c'est la carcasse de toutes les machines de base d'Ender IO.",
+                    "Iron and grains of infinity: the frame of every basic Ender IO machine."),
+                   ("Garde-en deux ou trois d'avance, les premières machines en réclament chacune un.",
+                    "Keep two or three spare, each of the first machines needs one.")],
+             tasks=[("item", "enderio:void_chassis", 3)],
+             deps=["grains"]),
+        dict(key="stirling", x=4, y=0,
+             title=("Générateur Stirling", "Stirling Generator"),
+             desc=[("Il brûle n'importe quel combustible solide pour produire de l'énergie. C'est ta première "
+                    "source de courant pour Ender IO.",
+                    "It burns any solid fuel to make energy. It is your first power source for Ender IO."),
+                   ("N'oublie pas de lui mettre un condensateur. Un meilleur condensateur augmente sa production.",
+                    "Do not forget to give it a capacitor. A better capacitor raises its output.")],
+             tasks=[("item", "enderio:stirling_generator")],
+             deps=["chassis", "condensateur"],
+             rewards=[("xp", 100)]),
+        dict(key="banque", x=4, y=-2,
+             title=("Banque de condensateurs", "Capacitor Bank"),
+             desc=[("Un stockage d'énergie qui fusionne avec ses voisins de même niveau en un seul grand réservoir.",
+                    "An energy storage block that merges with neighbours of the same tier into one big buffer."),
+                   ("Place-la entre tes générateurs et tes machines pour ne rien perdre la nuit.",
+                    "Put it between your generators and machines so nothing is lost overnight.")],
+             tasks=[("item", "enderio:basic_capacitor_bank")],
+             deps=["condensateur"]),
+        dict(key="fondoir", x=6, y=0, shape="hexagon", size=1.25,
+             title=("Le fondoir à alliages", "Alloy Smelter"),
+             desc=[("La machine centrale d'Ender IO : elle fond deux ou trois ingrédients en un alliage. Elle sait "
+                    "aussi cuire comme un four ; règle son mode dans l'interface.",
+                    "The core Ender IO machine: it melts two or three ingredients into an alloy. It can also smelt "
+                    "like a furnace; set its mode in the interface."),
+                   ("Pense à son condensateur et à du courant constant.",
+                    "Remember its capacitor and a steady power supply.")],
+             tasks=[("item", "enderio:alloy_smelter")],
+             deps=["stirling"],
+             rewards=[("xp", 150)]),
+        dict(key="sag", x=6, y=-2,
+             title=("Broyeur SAG", "SAG Mill"),
+             desc=[("Il broie les minerais en poudres (plus de lingots à la cuisson) et le sable en silicium. Il "
+                    "donne aussi parfois des grains d'infini à partir de pierre des abîmes taillée.",
+                    "It grinds ores into dusts (more ingots when smelted) and sand into silicon. It sometimes gives "
+                    "grains of infinity from cobbled deepslate."),
+                   ("Ajoute une bille de broyage en alliage pour augmenter les rendements.",
+                    "Add an alloy grinding ball to raise the yields.")],
+             tasks=[("item", "enderio:sag_mill")],
+             deps=["stirling"]),
+        dict(key="crafter", x=4, y=-4,
+             title=("L'assembleur", "Crafter"),
+             desc=[("Un établi automatique : donne-lui une recette fantôme, des ingrédients et du courant, il "
+                    "fabrique en boucle.",
+                    "An automatic crafting table: give it a ghost recipe, ingredients and power, and it crafts in a "
+                    "loop."),
+                   ("Il demande du silicium, que le broyeur SAG tire du sable.",
+                    "It needs silicon, which the SAG mill pulls from sand.")],
+             tasks=[("item", "enderio:crafter")],
+             deps=["sag", "chassis"],
+             optional=True),
+        # --- Alliages ----------------------------------------------------------
+        dict(key="conducteur", x=8, y=0,
+             title=("Alliage conducteur", "Conductive Alloy"),
+             desc=[("Fer et cuivre au fondoir. Le premier alliage, base des conduits d'énergie et de fluides.",
+                    "Iron and copper in the alloy smelter. The first alloy, base of energy and fluid conduits.")],
+             tasks=[("item", "enderio:conductive_alloy_ingot", 16)],
+             deps=["fondoir"]),
+        dict(key="redstone", x=8, y=2,
+             title=("Alliage de redstone", "Redstone Alloy"),
+             desc=[("Cuivre et redstone. Il sert aux conduits de redstone et à plusieurs machines (cuve, trémie à "
+                    "impulsion, machine à peindre).",
+                    "Copper and redstone. It goes into redstone conduits and several machines (vat, impulse hopper, "
+                    "painting machine).")],
+             tasks=[("item", "enderio:redstone_alloy_ingot", 8)],
+             deps=["fondoir"]),
+        dict(key="pulsant", x=8, y=-2,
+             title=("Alliage pulsant", "Pulsating Alloy"),
+             desc=[("Fer et perle de l'Ender. Indispensable pour les conduits d'objets et les cristaux pulsants.",
+                    "Iron and an ender pearl. Essential for item conduits and pulsating crystals."),
+                   ("Les endermen deviennent vite tes meilleurs amis.",
+                    "Endermen soon become your best friends.")],
+             tasks=[("item", "enderio:pulsating_alloy_ingot", 8)],
+             deps=["fondoir"]),
+        dict(key="energetique", x=10, y=0,
+             title=("Alliage énergétique", "Energetic Alloy"),
+             desc=[("Alliage conducteur, or et redstone. Il améliore les conduits et les condensateurs.",
+                    "Conductive alloy, gold and redstone. It upgrades conduits and capacitors.")],
+             tasks=[("item", "enderio:energetic_alloy_ingot", 8)],
+             deps=["conducteur"]),
+        dict(key="vibrant", x=12, y=0, shape="diamond",
+             title=("Alliage vibrant", "Vibrant Alloy"),
+             desc=[("Alliage énergétique, perle de l'Ender et poudre de glowstone. Le meilleur alliage « électrique » "
+                    "du mod : conduits ender, condensateur octadique, cristaux vibrants.",
+                    "Energetic alloy, ender pearl and glowstone dust. The mod's best \"electric\" alloy: ender "
+                    "conduits, octadic capacitor, vibrant crystals.")],
+             tasks=[("item", "enderio:vibrant_alloy_ingot", 8)],
+             deps=["energetique"],
+             rewards=[("xp", 150)]),
+        dict(key="acier_sombre", x=6, y=2,
+             title=("Acier sombre", "Dark Steel"),
+             desc=[("Fer, charbon et obsidienne au fondoir. Un métal très résistant pour les outils, les barreaux et "
+                    "l'obsidienne renforcée.",
+                    "Iron, coal and obsidian in the alloy smelter. A very tough metal for tools, bars and reinforced "
+                    "obsidian.")],
+             tasks=[("item", "enderio:dark_steel_ingot", 16)],
+             deps=["fondoir"]),
+        dict(key="epee", x=6, y=4,
+             title=("Épée en acier sombre", "Dark Steel Sword"),
+             desc=[("Une bonne épée, et parfois une tête de mob en bonus quand elle achève un monstre. Les têtes de "
+                    "zombie et d'enderman serviront plus loin.",
+                    "A good sword, which sometimes drops a mob head when it finishes a monster. Zombie and enderman "
+                    "heads are needed further on.")],
+             tasks=[("item", "enderio:dark_steel_sword")],
+             deps=["acier_sombre"],
+             optional=True),
+        dict(key="enchanteur", x=4, y=4,
+             title=("L'enchanteur", "Enchanter"),
+             desc=[("Il fabrique des livres enchantés précis à partir d'ingrédients et d'expérience, sans hasard.",
+                    "It makes specific enchanted books from ingredients and experience, with no randomness."),
+                   ("Regarde dans JEI/EMI quels ingrédients donnent quel enchantement.",
+                    "Check JEI/EMI to see which ingredients give which enchantment.")],
+             tasks=[("item", "enderio:enchanter")],
+             deps=["acier_sombre"],
+             optional=True),
+        dict(key="acier_end", x=8, y=4,
+             title=("Acier de l'End", "End Steel"),
+             desc=[("Acier sombre, pierre de l'End et obsidienne. Le métal le plus solide d'Ender IO, à garder pour "
+                    "la fin.",
+                    "Dark steel, end stone and obsidian. Ender IO's toughest metal, for the late game."),
+                   ("Il faut être allé dans l'End, ou demander à une poule.",
+                    "You need to have visited the End, or ask a chicken.")],
+             tasks=[("item", "enderio:end_steel_ingot", 8)],
+             deps=["acier_sombre"]),
+        # --- Énergie avancée ----------------------------------------------------
+        dict(key="double", x=10, y=-4,
+             title=("Condensateur double couche", "Double-Layer Capacitor"),
+             desc=[("Deux condensateurs de base, de l'alliage énergétique et de la poudre de charbon. Mets-le dans "
+                    "tes machines : elles iront nettement plus vite.",
+                    "Two basic capacitors, energetic alloy and coal dust. Put it in your machines: they will run "
+                    "noticeably faster.")],
+             tasks=[("item", "enderio:double_layer_capacitor", 2)],
+             deps=["condensateur", "energetique"]),
+        dict(key="octadic", x=12, y=-4,
+             title=("Condensateur octadique", "Octadic Capacitor"),
+             desc=[("Le meilleur condensateur fabricable : deux doubles couches, de la glowstone et de l'alliage "
+                    "vibrant.",
+                    "The best craftable capacitor: two double-layer capacitors, glowstone and vibrant alloy."),
+                   ("Réserve-le aux machines les plus lentes, comme le lieur d'âmes.",
+                    "Save it for the slowest machines, like the soul binder.")],
+             tasks=[("item", "enderio:octadic_capacitor")],
+             deps=["double", "vibrant"]),
+        dict(key="banque_avancee", x=10, y=-6,
+             title=("Banque avancée", "Advanced Capacitor Bank"),
+             desc=[("Bien plus de stockage et de débit. Tu peux améliorer une banque de base au lieu de repartir de "
+                    "zéro.",
+                    "Much more storage and throughput. You can upgrade a basic bank instead of starting over.")],
+             tasks=[("item", "enderio:advanced_capacitor_bank")],
+             deps=["banque", "double"]),
+        dict(key="photovoltaique", x=8, y=-4,
+             title=("Énergie solaire", "Solar Power"),
+             desc=[("Lapis, charbon et silicium donnent un composite, que le fondoir change en plaque "
+                    "photovoltaïque. Assemble ensuite un module solaire.",
+                    "Lapis, coal and silicon make a composite, which the alloy smelter turns into a photovoltaic "
+                    "plate. Then assemble a solar module."),
+                   ("Il produit le jour, à ciel ouvert. Des modules côte à côte fusionnent.",
+                    "It works during the day, under open sky. Modules side by side merge together.")],
+             tasks=[("item", "enderio:photovoltaic_plate", 3), ("item", "enderio:energetic_photovoltaic_module")],
+             deps=["sag", "condensateur"]),
+        dict(key="chargeur", x=4, y=2,
+             title=("Chargeur filaire", "Wired Charger"),
+             desc=[("Il recharge les objets électriques posés dedans : outils, aimant, bâton de voyage.",
+                    "It recharges electric items placed inside: tools, magnet, staff of travelling.")],
+             tasks=[("item", "enderio:wired_charger")],
+             deps=["chassis", "conducteur"]),
+        # --- Conduits --------------------------------------------------------------
+        dict(key="cond_energie", x=10, y=2,
+             title=("Conduits d'énergie", "Energy Conduits"),
+             desc=[("Liant et alliage conducteur. Plusieurs types de conduits peuvent partager le même bloc : "
+                    "énergie, objets, fluides et redstone dans un seul tuyau.",
+                    "Binder and conductive alloy. Several conduit types can share one block: energy, items, fluids "
+                    "and redstone in a single pipe."),
+                   ("Recouvre-les d'une façade pour les cacher dans un mur.",
+                    "Cover them with a facade to hide them in a wall.")],
+             tasks=[("item", "enderio:conduit", 8, {"enderio:conduit": "enderio:energy"})],
+             icon="enderio:conduit_binder",
+             deps=["conducteur", "liant"]),
+        dict(key="cond_objets", x=10, y=4,
+             title=("Conduits d'objets", "Item Conduits"),
+             desc=[("Liant, alliage conducteur et alliage pulsant. Clique sur la connexion d'un conduit avec la clé "
+                    "pour la régler en extraction, insertion ou les deux.",
+                    "Binder, conductive alloy and pulsating alloy. Click a conduit connection to set it to extract, "
+                    "insert or both."),
+                   ("Ajoute un filtre d'objets (papier et entonnoir) pour trier.",
+                    "Add an item filter (paper and hopper) to sort.")],
+             tasks=[("item", "enderio:conduit", 8, {"enderio:conduit": "enderio:item"})],
+             icon="enderio:basic_item_filter",
+             deps=["cond_energie", "pulsant"]),
+        dict(key="cond_fluides", x=12, y=2,
+             title=("Conduits de fluides", "Fluid Conduits"),
+             desc=[("Liant, alliage conducteur et verre clair. Une version pressurisée (quartz fondu, alliage "
+                    "énergétique) puis ender (alliage vibrant) augmente le débit.",
+                    "Binder, conductive alloy and clear glass. A pressurized version (fused quartz, energetic "
+                    "alloy) and then an ender version (vibrant alloy) raise the flow rate.")],
+             tasks=[("item", "enderio:conduit", 8, {"enderio:conduit": "enderio:fluid"})],
+             icon="enderio:clear_glass",
+             deps=["cond_energie"]),
+        # --- Voyage ---------------------------------------------------------------
+        dict(key="cristal_pulsant", x=10, y=-2,
+             title=("Cristal pulsant", "Pulsating Crystal"),
+             desc=[("Un diamant entouré de pépites d'alliage pulsant. Ce cristal sert aux ancres de voyage, au "
+                    "coffre aspirateur et à la station agricole.",
+                    "A diamond surrounded by pulsating alloy nuggets. It goes into travel anchors, the vacuum chest "
+                    "and the farming station.")],
+             tasks=[("item", "enderio:pulsating_crystal", 4)],
+             deps=["pulsant"]),
+        dict(key="ancre", x=12, y=-2,
+             title=("Ancres de voyage", "Travel Anchors"),
+             desc=[("Pose plusieurs ancres dans ta base. Debout sur l'une, regarde une autre et saute : tu y es "
+                    "téléporté.",
+                    "Place several anchors around your base. Standing on one, look at another and jump: you are "
+                    "teleported there."),
+                   ("Elles ne portent pas très loin : enchaîne-les pour couvrir une grande base.",
+                    "Their range is limited: chain them to cover a large base.")],
+             tasks=[("item", "enderio:travel_anchor", 2)],
+             deps=["cristal_pulsant", "liant"]),
+        # --- Âmes -----------------------------------------------------------------
+        dict(key="soularium", x=14, y=0,
+             title=("Soularium", "Soularium"),
+             desc=[("Sable ou terre des âmes et or au fondoir. Ce métal du Nether est la base de toutes les machines "
+                    "à âmes.",
+                    "Soul sand or soul soil and gold in the alloy smelter. This Nether metal is the base of every "
+                    "soul machine.")],
+             tasks=[("item", "enderio:soularium_ingot", 16)],
+             deps=["fondoir"],
+             same_title=True),
+        dict(key="chassis_ame", x=16, y=0, shape="square",
+             title=("Châssis ensorcelé", "Ensouled Chassis"),
+             desc=[("Des chaînes d'âme (soularium et poudre de quartz), du soularium et du quartz. C'est la carcasse "
+                    "des machines avancées.",
+                    "Soul chains (soularium and quartz dust), soularium and quartz. It is the frame of advanced "
+                    "machines.")],
+             tasks=[("item", "enderio:ensouled_chassis", 2)],
+             deps=["soularium"]),
+        dict(key="fiole", x=14, y=-2,
+             title=("Fiole d'âme", "Soul Vial"),
+             desc=[("Clic droit sur une créature avec la fiole vide : elle l'aspire. Clic droit sur un bloc pour la "
+                    "relâcher.",
+                    "Right-click a creature with an empty vial: it gets sucked in. Right-click a block to release "
+                    "it."),
+                   ("Il faut du quartz fondu (quartz au fondoir). Les âmes capturées alimentent le lieur d'âmes.",
+                    "It needs fused quartz (quartz in the alloy smelter). Captured souls feed the soul binder.")],
+             tasks=[("item", "enderio:soul_vial", 4)],
+             deps=["soularium"]),
+        dict(key="slice", x=16, y=-2,
+             title=("Trancheuse-épisseuse", "Slice'N'Splice"),
+             desc=[("Une machine d'assemblage macabre : soularium, têtes de mobs et silicium donnent des pièces "
+                    "comme le contrôleur Z-logique.",
+                    "A grisly assembly machine: soularium, mob heads and silicon make parts like the Z-Logic "
+                    "Controller."),
+                   ("Elle a besoin d'outils tranchants (hache, cisailles) dans ses emplacements.",
+                    "It needs cutting tools (axe, shears) in its tool slots.")],
+             tasks=[("item", "enderio:slice_and_splice")],
+             deps=["chassis_ame"]),
+        dict(key="zlogic", x=18, y=-2,
+             title=("Contrôleur Z-logique", "Z-Logic Controller"),
+             desc=[("Soularium, tête de zombie, silicium et redstone à la trancheuse. Ce petit cerveau pilote le "
+                    "lieur d'âmes, la station agricole et le générateur de monstres.",
+                    "Soularium, a zombie head, silicon and redstone in the Slice'N'Splice. This little brain runs "
+                    "the soul binder, the farming station and the powered spawner.")],
+             tasks=[("item", "enderio:z_logic_controller", 2)],
+             deps=["slice"]),
+        dict(key="lieur", x=18, y=0, shape="hexagon", size=1.5,
+             title=("Le lieur d'âmes", "Soul Binder"),
+             desc=[("Il lie l'âme d'une fiole à un objet. Une âme d'enderman sur un cristal vibrant donne un cristal "
+                    "ender, une âme de villageois sur une émeraude un cristal attirant.",
+                    "It binds a vial's soul to an item. An enderman soul on a vibrant crystal makes an ender crystal, "
+                    "a villager soul on an emerald makes an enticing crystal."),
+                   ("C'est lent et gourmand : un bon condensateur et une banque bien remplie s'imposent.",
+                    "It is slow and power-hungry: a good capacitor and a full bank are a must.")],
+             tasks=[("item", "enderio:soul_binder")],
+             deps=["zlogic", "energetique"],
+             rewards=[("xp", 200)]),
+        dict(key="cristal_ender", x=18, y=2,
+             title=("Cristal ender", "Ender Crystal"),
+             desc=[("Fais un cristal vibrant (émeraude et pépites d'alliage vibrant), puis lie-lui une âme "
+                    "d'enderman.",
+                    "Make a vibrant crystal (emerald and vibrant alloy nuggets), then bind an enderman soul to it.")],
+             tasks=[("item", "enderio:ender_crystal")],
+             deps=["lieur", "vibrant"]),
+        dict(key="baton", x=20, y=2, shape="diamond",
+             title=("Bâton de voyage", "Staff of Travelling"),
+             desc=[("Acier sombre et cristal ender. Il te téléporte là où tu regardes, sur quelques dizaines de "
+                    "blocs, et vers les ancres de voyage de loin.",
+                    "Dark steel and an ender crystal. It teleports you where you look, a few dozen blocks away, and "
+                    "to travel anchors from afar."),
+                   ("Il consomme de l'énergie : recharge-le au chargeur.",
+                    "It uses energy: recharge it in the charger.")],
+             tasks=[("item", "enderio:staff_of_travelling")],
+             deps=["cristal_ender", "ancre", "acier_sombre"],
+             rewards=[("xp", 200)]),
+        dict(key="spawner", x=20, y=0, shape="gear", size=1.5,
+             title=("Générateur de monstres", "Powered Spawner"),
+             desc=[("Casse un générateur de monstres de donjon : il lâche un générateur brisé. Assemble-le en "
+                    "générateur électrique, puis lie-lui l'âme de la créature voulue.",
+                    "Break a dungeon spawner: it drops a broken spawner. Build it into a powered spawner, then bind "
+                    "the soul of the creature you want."),
+                   ("Il fait apparaître ses mobs tant qu'il a du courant, même sans joueur à côté.",
+                    "It spawns its mobs as long as it has power, even with no player nearby.")],
+             tasks=[("item", "enderio:powered_spawner")],
+             deps=["lieur", "fiole"],
+             rewards=[("xp", 250)]),
+        dict(key="ferme", x=20, y=-2,
+             title=("Station agricole", "Farming Station"),
+             desc=[("Elle plante, récolte et replante autour d'elle. Donne-lui des outils (houe, hache) et des "
+                    "graines.",
+                    "It plants, harvests and replants around itself. Give it tools (hoe, axe) and seeds."),
+                   ("Lui lier une âme au lieur d'âmes améliore son fonctionnement.",
+                    "Binding a soul to it in the soul binder improves how it works.")],
+             tasks=[("item", "enderio:farming_station")],
+             deps=["zlogic", "cristal_pulsant"],
+             optional=True),
+    ],
+)

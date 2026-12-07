@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "chicken_roost:c_coal"
+  },
+  {
+   "item": "bassecour:coke_bc"
+  },
+  {
+   "item": "bassecour:coke_bc"
+  },
+  {
+   "item": "bassecour:coke_bc"
+  },
+  {
+   "item": "bassecour:coke_bc"
+  },
+  {
+   "item": "bassecour:coke_bc"
+  },
+  {
+   "item": "bassecour:coke_bc"
+  },
+  {
+   "item": "bassecour:coke_bc"
+  },
+  {
+   "item": "bassecour:coke_bc"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_bc_coke",
+  "count": 1
+ }
+}
