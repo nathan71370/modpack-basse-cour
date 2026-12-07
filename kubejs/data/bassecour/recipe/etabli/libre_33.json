@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "powah:crystal_nitro"
+  },
+  {
+   "item": "powah:crystal_nitro"
+  },
+  {
+   "item": "bassecour:fibre_carbone"
+  }
+ ],
+ "result": {
+  "id": "bassecour:coeur_reacteur",
+  "count": 1
+ }
+}

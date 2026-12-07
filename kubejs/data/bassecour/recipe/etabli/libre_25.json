@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "ae2:engineering_processor"
+  },
+  {
+   "item": "ae2:engineering_processor"
+  },
+  {
+   "item": "ae2:engineering_processor"
+  },
+  {
+   "item": "ae2:engineering_processor"
+  },
+  {
+   "item": "bassecour:polymere_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:unite_calcul",
+  "count": 1
+ }
+}

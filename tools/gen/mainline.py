@@ -25,6 +25,8 @@ for _i, _n, _c in D.FLUIDS:
 for _g in D.GEAR:
     for _s, _k, _fr, _en, _p in D.GEAR_PIECES:
         OWN[B(f"{_g['id']}_{_s}")] = (f"{_fr} {_g['fr']}", f"{_g['en']} {_en}")
+for _sid, _o in D.SPECIAL.items():
+    OWN[B(_sid)] = (_o["fr"], _o["en"])
 MISSING = set()
 
 
@@ -397,7 +399,7 @@ def chapter_data(c, block_count, casing_of, seen):
         for r in recs:
             for e in r["outs"]:
                 o = e[0].lstrip("~")
-                if o == B("oeuf_stellaire"):
+                if o == B("oeuf_stellaire") or o.split(":")[1] in D.SPECIAL or o in [x[1] for x in D.CREATIVE]:
                     continue
                 if not o.startswith("bassecour:"):
                     if o.split(":")[0] != "minecraft" or o in ("minecraft:nether_star", "minecraft:diamond", "minecraft:netherite_scrap", "minecraft:quartz"):
@@ -441,7 +443,7 @@ def chapter_data(c, block_count, casing_of, seen):
           desc=[("Ce stock prouve que le chapitre tourne tout seul. Si tu l'as rempli à la main, le chapitre suivant va faire mal : automatise d'abord.",
                  "This stockpile proves the chapter runs on its own. If you filled it by hand, the next chapter will hurt: automate first."),
                 ("Le chapitre suivant s'ouvre ici.", "The next chapter opens here.")],
-          tasks=tasks, deps=[last_ctrl], rewards=[("xp", 500), ("item", ri, rn)], icon=B(MILESTONE[c][0][0]))
+          tasks=tasks, deps=[last_ctrl, "objectif"], rewards=[("xp", 500), ("item", ri, rn)], icon=B(MILESTONE[c][0][0]))
     else:
         q(key="oeuf", x=xr, y=0, shape="hexagon", size=3.0, title=nm(B("oeuf_stellaire")),
           desc=[("Tu as couvé une étoile. La basse-cour n'a plus rien à t'apprendre.", "You hatched a star. The farmyard has nothing left to teach you."),
@@ -474,6 +476,7 @@ def chapter_data(c, block_count, casing_of, seen):
             ad.append(("Elle ne brûle pas dans la lave.", "It does not burn in lava."))
         q(key=f"{gid}_armure", x=xr + 4, y=-2.5, shape="heart", size=1.5, title=T("Armure {g}", "{g} Armor", g=(g["fr"], g["en"])), desc=ad,
           tasks=[("item", B(f"{gid}_{s}")) for s in ("helmet", "chestplate", "leggings", "boots")], deps=dep, rewards=[("xp", 200)])
+    era_quests(q, c, xr)
     cuts = [(s, d) for s, d in D.STONECUT if s.split(":")[1] in seen_in_chapter(c)]
     if cuts:
         lines = [("Au &6tailleur de pierre&r, les produits de la filière deviennent ceux qu'attendent les autres mods :",
@@ -497,6 +500,63 @@ def chapter_data(c, block_count, casing_of, seen):
           tasks=[("item", f"chicken_roost:{cid}")], deps=[f"p_{short}"] if cid != "c_bc_calcite" else ["intro"], rewards=[("xp", 80)])
         i += 1
     return dict(id=f"filiere_{c}", group="filiere", title=(f"{c}. {title}", f"{c}. {etitle}"), subtitle=(intro, eintro), icon=icon, quests=Q)
+
+
+def era_quests(q, c, xr):
+    """Rangée de l'ère : pièces venues des autres mods, appeau, boss maison, objet d'ère, machines liées."""
+    y = 5
+    if c in D.PIECES:
+        module = next(m for m, e in D.MODULE_ERA.items() if e == c)
+        for i, kind in enumerate(("tech", "arcane")):
+            pid, fr, en_, _, opts = D.PIECES[c][kind]
+            lines = [T("Le « {m} » de ce chapitre en demande un. La filière ne le fabrique pas : il vient &6d'un autre mod, au choix&r.",
+                       "This chapter's \"{m}\" needs one. The line does not make it: it comes &6from another mod, your pick&r.", m=nm(B(module))),
+                     T("Dans l'établi, avec une « {p} » :", "In the crafting grid, with one \"{p}\":", p=nm(B(D.PLATE[c])))]
+            lines += [T("&7• {n} × {o}&r", "&7• {n} × {o}&r", n=n, o=nm(o)) for o, n in opts]
+            lines.append(("Une seule voie suffit. Prends celle du mod que tu as déjà lancé, ou profites-en pour en ouvrir un : chaque mod a son onglet.",
+                          "One route is enough. Take the mod you already started, or use this as a reason to open one: each mod has its tab.")
+                         if kind == "tech" else
+                         ("C'est la part de magie de l'usine. Les onglets « Magie » expliquent chaque voie depuis le début.",
+                          "This is the plant's share of magic. The \"Magic\" tabs explain each route from the start."))
+            q(key=f"piece_{kind}", x=xr + i * 1.5, y=y, shape="diamond", title=(fr, en_), desc=lines,
+              tasks=[("item", B(pid))], deps=["intro"], rewards=[("xp", 150)])
+    b = D.BOSSES[c]
+    q(key="appeau", x=xr + 3.5, y=y, shape="square", title=nm(B(f"appeau_{c}")),
+      desc=[T("Quatre « {p} » autour d'un appât ({a}) dans l'établi.", "Four \"{p}\" around a bait ({a}) in the crafting grid.", p=nm(B(b["plate"])), a=nm(b["bait"])),
+            T("&6Clic droit&r : {b} apparaît à cinq blocs devant toi. L'appeau est consommé ; tu peux en refaire autant que tu veux.",
+              "&6Right-click&r: {b} appears five blocks in front of you. The lure is used up; you can craft as many as you like.", b=(b["fr"], b["en"])),
+            ("Choisis un terrain plat et dégagé, loin de tes machines, et viens équipé.", "Pick flat, open ground, far from your machines, and come geared up.")],
+      tasks=[("item", B(f"appeau_{c}"))], deps=[f"p_{b['plate']}"] if c > 1 or b["plate"] else ["intro"], rewards=[("xp", 100)])
+    q(key="boss_maison", x=xr + 5.5, y=y, shape="octagon", size=1.5, title=(b["fr"], b["en"]), icon=B(f"trophee_{c}"),
+      desc=[("Un boss que tu ne trouveras nulle part ailleurs : il ne vient que si tu l'appelles.", "A boss you will find nowhere else: it only comes when called."),
+            b["tip"],
+            T("Il lâche {n} « {t} ». Un seul suffit pour l'objet d'ère ; le reste est pour tes coéquipiers.",
+              "It drops {n} \"{t}\". One is enough for the era item; the rest is for your teammates.", n=b["drops"], t=nm(B(f"trophee_{c}")))],
+      tasks=[("item", B(f"trophee_{c}"))], deps=["appeau"], rewards=[("xp", 400)])
+    if c in D.OBJECTIVES:
+        o = D.OBJECTIVES[c]
+        r = next(r for r in D.RECIPES if r["outs"] and r["outs"][0][0] == B(o["id"]))
+        q(key="objectif", x=xr + 7.5, y=y, shape="hexagon", size=2.0, title=T("Objectif : {o}", "Goal: {o}", o=(o["fr"], o["en"])),
+          desc=[("&6L'objectif de l'ère.&r Le bilan du chapitre ne se valide qu'avec lui.", "&6The goal of the era.&r The chapter milestone only completes with it."),
+                o["effect"], recipe_line(r)],
+          tasks=[("item", B(o["id"]))], deps=["boss_maison", D.OBJECTIVES[c]["machine"]], rewards=[("xp", 600)])
+    else:
+        for i, (base, cre) in enumerate(D.CREATIVE):
+            r = next(r for r in D.RECIPES if r["outs"] and r["outs"][0][0] == cre)
+            q(key=f"creatif_{i}", x=xr + 7.5 + i * 1.5, y=y, shape="hexagon", optional=True, title=nm(cre),
+              desc=[("La récompense de la fin : une source &6infinie&r. Chaque objet créatif demande un éclat d'astre mort, donc un combat.",
+                     "The endgame payoff: an &6infinite&r source. Each creative item needs a dead star shard, so one fight."),
+                    recipe_line(r)],
+              tasks=[("item", cre)], deps=["boss_maison", "forge_stellaire"], rewards=[("xp", 1000)])
+    links = [(out_, new) for e, out_, old, new in D.LINKS if e == c]
+    if links:
+        lines = [("La filière nourrit les autres mods : ces machines demandent maintenant une pièce de ce chapitre.",
+                  "The line feeds the other mods: these machines now need a part from this chapter."),
+                 ("La recette garde sa forme, un ingrédient change (JEI montre la bonne version) :",
+                  "The recipe keeps its shape, one ingredient changes (JEI shows the right version):")]
+        lines += [T("&7• {m} ← {p}&r", "&7• {m} ← {p}&r", m=nm(out_), p=nm(B(new))) for out_, new in links]
+        q(key="liens", x=xr, y=y + 2, optional=True, shape="pentagon", title=("Pour les autres mods", "For the Other Mods"), desc=lines,
+          tasks=[("check", ("Vu", "Seen"))], deps=["intro"], rewards=[("xp", 40)], icon=links[0][0])
 
 
 _SEEN_BY_CH = {}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "naturesaura:sky_ingot"
+  },
+  {
+   "item": "naturesaura:sky_ingot"
+  },
+  {
+   "item": "bassecour:polymere_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:sceau_archimage",
+  "count": 1
+ }
+}

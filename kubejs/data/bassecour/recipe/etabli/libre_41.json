@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "bassecour:reacteur_dorsal"
+  },
+  {
+   "item": "bassecour:naphta_bucket"
+  }
+ ],
+ "result": {
+  "id": "bassecour:reacteur_dorsal",
+  "count": 1
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "malum:hallowed_gold_ingot"
+  },
+  {
+   "item": "malum:hallowed_gold_ingot"
+  },
+  {
+   "item": "bassecour:fonte_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:sceau_apprenti",
+  "count": 1
+ }
+}

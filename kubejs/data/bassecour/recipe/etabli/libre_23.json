@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "evilcraft:dark_power_gem"
+  },
+  {
+   "item": "evilcraft:dark_power_gem"
+  },
+  {
+   "item": "bassecour:cupralite_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:sceau_maitre",
+  "count": 1
+ }
+}

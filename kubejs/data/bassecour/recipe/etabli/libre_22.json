@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "ars_nouveau:manipulation_essence"
+  },
+  {
+   "item": "ars_nouveau:manipulation_essence"
+  },
+  {
+   "item": "bassecour:cupralite_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:sceau_maitre",
+  "count": 1
+ }
+}

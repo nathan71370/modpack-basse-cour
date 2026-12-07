@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "forbidden_arcanus:deorum_ingot"
+  },
+  {
+   "item": "forbidden_arcanus:deorum_ingot"
+  },
+  {
+   "item": "bassecour:polymere_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:sceau_archimage",
+  "count": 1
+ }
+}

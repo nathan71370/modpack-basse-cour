@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "forbidden_arcanus:arcane_crystal"
+  },
+  {
+   "item": "forbidden_arcanus:arcane_crystal"
+  },
+  {
+   "item": "forbidden_arcanus:arcane_crystal"
+  },
+  {
+   "item": "forbidden_arcanus:arcane_crystal"
+  },
+  {
+   "item": "bassecour:acier_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:sceau_adepte",
+  "count": 1
+ }
+}

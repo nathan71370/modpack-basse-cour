@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "naturesaura:infused_iron"
+  },
+  {
+   "item": "naturesaura:infused_iron"
+  },
+  {
+   "item": "bassecour:fonte_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:sceau_apprenti",
+  "count": 1
+ }
+}

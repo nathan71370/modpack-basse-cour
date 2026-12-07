@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "malum:soul_stained_steel_ingot"
+  },
+  {
+   "item": "malum:soul_stained_steel_ingot"
+  },
+  {
+   "item": "bassecour:acier_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:sceau_adepte",
+  "count": 1
+ }
+}

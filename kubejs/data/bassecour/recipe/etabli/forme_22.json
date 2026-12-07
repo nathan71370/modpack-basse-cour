@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " P ",
+  "PXP",
+  " P "
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:puce"
+  },
+  "X": {
+   "item": "minecraft:clock"
+  }
+ },
+ "result": {
+  "id": "bassecour:appeau_5",
+  "count": 1
+ }
+}

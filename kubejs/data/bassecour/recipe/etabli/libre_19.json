@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "oritech:adamant_ingot"
+  },
+  {
+   "item": "oritech:adamant_ingot"
+  },
+  {
+   "item": "bassecour:cupralite_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:carte_commande",
+  "count": 1
+ }
+}

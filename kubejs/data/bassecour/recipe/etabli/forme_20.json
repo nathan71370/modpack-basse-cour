@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " P ",
+  "PXP",
+  " P "
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:cupralite_plate"
+  },
+  "X": {
+   "item": "minecraft:lightning_rod"
+  }
+ },
+ "result": {
+  "id": "bassecour:appeau_3",
+  "count": 1
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "evilcraft:dark_gem"
+  },
+  {
+   "item": "evilcraft:dark_gem"
+  },
+  {
+   "item": "evilcraft:dark_gem"
+  },
+  {
+   "item": "evilcraft:dark_gem"
+  },
+  {
+   "item": "bassecour:acier_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:sceau_adepte",
+  "count": 1
+ }
+}

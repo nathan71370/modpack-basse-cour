@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "create:precision_mechanism"
+  },
+  {
+   "item": "bassecour:fonte_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:mecanisme_atelier",
+  "count": 1
+ }
+}

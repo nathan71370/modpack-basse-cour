@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "mekanism:elite_control_circuit"
+  },
+  {
+   "item": "mekanism:elite_control_circuit"
+  },
+  {
+   "item": "bassecour:polymere_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:unite_calcul",
+  "count": 1
+ }
+}

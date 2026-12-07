@@ -1005,6 +1005,252 @@
 		}
 		{
 			dependencies: [
+				"5AA0CA3E6B57D818"
+			]
+			id: "79AE75F1F76DF46A"
+			rewards: [
+				{
+					id: "20EBF7A18E6CFD3F"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4AE82E5BA5C061A6"
+					item: {
+						count: 1
+						id: "bassecour:coeur_reacteur"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"5AA0CA3E6B57D818"
+			]
+			id: "371707A02F9F52DE"
+			rewards: [
+				{
+					id: "08D32E83194491D3"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "08D2F8D6A20E0566"
+					item: {
+						count: 1
+						id: "bassecour:sceau_celeste"
+					}
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"17F57A99DDB15ECB"
+			]
+			id: "3D675666ECD7376D"
+			rewards: [
+				{
+					id: "04C55A12039F9517"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "482671165F1B71B8"
+					item: {
+						count: 1
+						id: "bassecour:appeau_6"
+					}
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"3D675666ECD7376D"
+			]
+			icon: {
+				id: "bassecour:trophee_6"
+			}
+			id: "45ED9FFF3C7A79B3"
+			rewards: [
+				{
+					id: "2EDA1E3410B3B7E9"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "268DEEC5788451C2"
+					item: {
+						count: 1
+						id: "bassecour:trophee_6"
+					}
+					type: "item"
+				}
+			]
+			x: 21.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"45ED9FFF3C7A79B3"
+				"509CDEFF8B336568"
+			]
+			id: "1724BDDF518DAC98"
+			optional: true
+			rewards: [
+				{
+					id: "7CC66237FD2D3787"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "119EC2E1B8810065"
+					item: {
+						count: 1
+						id: "powah:energy_cell_creative"
+					}
+					type: "item"
+				}
+			]
+			x: 23.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"45ED9FFF3C7A79B3"
+				"509CDEFF8B336568"
+			]
+			id: "4E0AFD604DE5AAE5"
+			optional: true
+			rewards: [
+				{
+					id: "33934BB82B89CC59"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4DB7CCD0F8396F37"
+					item: {
+						count: 1
+						id: "ae2:creative_energy_cell"
+					}
+					type: "item"
+				}
+			]
+			x: 25.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"45ED9FFF3C7A79B3"
+				"509CDEFF8B336568"
+			]
+			id: "293A7913D0658647"
+			optional: true
+			rewards: [
+				{
+					id: "2A4121B1F19D1156"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "05DD14F2C94FC039"
+					item: {
+						count: 1
+						id: "enderio:creative_power"
+					}
+					type: "item"
+				}
+			]
+			x: 26.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"45ED9FFF3C7A79B3"
+				"509CDEFF8B336568"
+			]
+			id: "13D320FBF0A76BB1"
+			optional: true
+			rewards: [
+				{
+					id: "4F763FBF06DD55B3"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "297BB6FF7B3F952E"
+					item: {
+						count: 1
+						id: "mekanism:creative_fluid_tank"
+					}
+					type: "item"
+				}
+			]
+			x: 28.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"5AA0CA3E6B57D818"
+			]
+			icon: {
+				id: "oritech:machine_core_7"
+			}
+			id: "4FAB79A4E69DF0A0"
+			optional: true
+			rewards: [
+				{
+					id: "7F0535DF354A93B2"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "28BD0F7538F8AE87"
+					type: "checkmark"
+				}
+			]
+			x: 16.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
 				"5A901C3976711112"
 			]
 			id: "232D866997534A69"

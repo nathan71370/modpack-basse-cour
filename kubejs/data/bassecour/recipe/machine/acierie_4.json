@@ -1,0 +1,98 @@
+{
+ "type": "modular_machinery_reborn:machine_recipe",
+ "machine": "bassecour:acierie",
+ "time": 600,
+ "width": 176,
+ "height": 90,
+ "priority": 5,
+ "progressData": {
+  "position": {
+   "x": 86,
+   "y": 10
+  }
+ },
+ "requirements": [
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:module_mecanique"
+    },
+    "count": 2
+   },
+   "position": {
+    "x": 8,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:acier_plate"
+    },
+    "count": 16
+   },
+   "position": {
+    "x": 26,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:acier_gear"
+    },
+    "count": 8
+   },
+   "position": {
+    "x": 44,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:trophee_2"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 62,
+    "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:fluid",
+   "mode": "input",
+   "fluid": {
+    "fluid": "bassecour:vapeur",
+    "amount": 4000
+   },
+   "position": {
+    "x": 8,
+    "y": 26
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "output",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:exosquelette"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 116,
+    "y": 8
+   }
+  }
+ ]
+}

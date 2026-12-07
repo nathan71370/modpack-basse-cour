@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "justdirethings:eclipsealloy_ingot"
+  },
+  {
+   "item": "justdirethings:eclipsealloy_ingot"
+  },
+  {
+   "item": "bassecour:fibre_carbone"
+  }
+ ],
+ "result": {
+  "id": "bassecour:sceau_celeste",
+  "count": 1
+ }
+}

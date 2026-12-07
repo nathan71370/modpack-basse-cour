@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parents[2]
 GEN = Path(__file__).parent
 KNOWN = set(json.loads((GEN / "known_items.json").read_text())["items"])
 GEAR_IDS = [D.B(f"{g['id']}_{pc[0]}") for g in D.GEAR for pc in D.GEAR_PIECES]
-OWN_ITEMS = {D.B(i[0]) for i in D.ITEMS} | {D.B(b[0]) for b in D.BLOCKS} | set(GEAR_IDS)
+OWN_ITEMS = {D.B(i[0]) for i in D.ITEMS} | {D.B(b[0]) for b in D.BLOCKS} | set(GEAR_IDS) | {D.B(i) for i in D.SPECIAL}
 VANILLA_JAR = ROOT / ".boot-test/pmc/versions/1.21.1/1.21.1.jar"
 OWN_FLUIDS = {D.B(f[0]) for f in D.FLUIDS}
 ERRORS = []
@@ -177,10 +177,15 @@ def gear_textures():
             for n in (1, 2):
                 src = Image.open(io.BytesIO(z.read(f"assets/minecraft/textures/models/armor/iron_layer_{n}.png")))
                 out[f"models/armor/{g['id']}_layer_{n}.png"] = recolor(src, g["color"])
+        for sid, o in D.SPECIAL.items():
+            src = Image.open(io.BytesIO(z.read(f"assets/minecraft/textures/item/{o['tex']}.png")))
+            out[f"item/{sid}.png"] = recolor(src, o["color"])
     else:
         base = ROOT / "kubejs/assets/bassecour/textures"
         for g in D.GEAR:
             names = [f"item/{g['id']}_{pc[0]}.png" for pc in D.GEAR_PIECES] + [f"models/armor/{g['id']}_layer_{n}.png" for n in (1, 2)]
+            if g is D.GEAR[0]:
+                names += [f"item/{sid}.png" for sid in D.SPECIAL]
             for name in names:
                 if not (base / name).exists():
                     ERRORS.append(f"texture d'équipement absente et jeu non installé : {name}")
@@ -224,6 +229,9 @@ def gen_registry():
                          f".displayName({js(name)}){fire}{rare}")
             else:
                 L.append(f"  event.create({js(iid)}, {js(kind)}).tier({js('bassecour_' + g['id'])}).displayName({js(name)}){fire}{rare}")
+    for sid, o in D.SPECIAL.items():
+        kind = f", {js(o['kind'])}" if o.get("kind") else ""
+        L.append(f"  event.create({js(D.B(sid))}{kind}).displayName({js(o['en'])}){o['reg']}.rarity('rare')")
     L += ["})", "", "ItemEvents.toolTierRegistry(event => {"]
     for g in D.GEAR:
         L += [f"  event.add({js('bassecour_' + g['id'])}, tier => {{",
@@ -257,6 +265,7 @@ def gen_registry():
     p.write_text("\n".join(L))
     gen_lang()
     gen_flight()
+    gen_eras()
 
 
 def gen_lang():
@@ -268,6 +277,15 @@ def gen_lang():
     for g in D.GEAR:
         for suffix, _, pfr, _, _p in D.GEAR_PIECES:
             fr.append(("bassecour", f"item.bassecour.{g['id']}_{suffix}", f"{pfr} {g['fr']}"))
+    for sid, o in D.SPECIAL.items():
+        fr.append(("bassecour", f"item.bassecour.{sid}", o["fr"]))
+        fr.append(("bassecour", f"tooltip.bassecour.{sid}", o["effect"][0].replace("&6", "").replace("&r", "")))
+        en.append(("bassecour", f"tooltip.bassecour.{sid}", o["effect"][1].replace("&6", "").replace("&r", "")))
+    for c, b in D.BOSSES.items():
+        fr.append(("bassecour", f"entity.bassecour.boss_{c}", b["fr"]))
+        en.append(("bassecour", f"entity.bassecour.boss_{c}", b["en"]))
+        fr.append(("bassecour", f"tooltip.bassecour.appeau_{c}", "Clic droit : invoque le boss devant toi. Choisis un terrain dégagé."))
+        en.append(("bassecour", f"tooltip.bassecour.appeau_{c}", "Right-click: summons the boss in front of you. Pick open ground."))
     for bid, name, _, _ in D.BLOCKS:
         fr.append(("bassecour", f"block.bassecour.{bid}", name))
     for fid, name, _ in D.FLUIDS:
@@ -285,6 +303,10 @@ def gen_lang():
             fr.append(("chicken_roost", key, name))
             en.append(("chicken_roost", key, EN.CHICKENS[cid]))
     L = ["// Fichier généré par tools/gen/generate.py — ne pas modifier à la main."]
+    tips = list(D.SPECIAL) + [f"appeau_{c}" for c in D.BOSSES]
+    L += ["ItemEvents.modifyTooltips(event => {"]
+    L += [f"  event.add({js(D.B(t))}, Text.translate({js('tooltip.bassecour.' + t)}).gray())" for t in tips]
+    L += ["})", ""]
     for lang, rows in (("fr_fr", fr), ("en_us", en)):
         L.append(f"ClientEvents.lang({js(lang)}, event => {{")
         L += [f"  event.add({js(ns)}, {js(k)}, {js(v)})" for ns, k, v in rows]
@@ -317,6 +339,111 @@ def gen_flight():
 
 
 # ------------------------------------------------------------------ multiblocs
+def gen_eras():
+    """Appeaux et boss maison, trophées, effets des objets d'ère, liens avec les machines des autres mods."""
+    L = ["// Fichier généré par tools/gen/generate.py — ne pas modifier à la main.",
+         "// Boss maison : un appeau (clic droit) invoque une créature renforcée ; à sa mort elle lâche son trophée.",
+         "var BC_BOSS = {"]
+    for c, b in D.BOSSES.items():
+        L.append(f"  {c}: {{ ent: {js(b['ent'])}, hp: {b['hp']}, scale: {b['scale']}, dmg: {b['dmg']}, drops: {b['drops']} }},")
+    L += ["}",
+          "function bcSummon(server, who, n) {",
+          "  var b = BC_BOSS[n], tag = 'bassecour_boss_' + n, sel = '@e[tag=' + tag + ',tag=!bc_pret,sort=nearest,limit=1]'",
+          "  var at = 'execute as ' + who + ' at @s positioned ^ ^ ^5 run '",
+          "  var nom = JSON.stringify(JSON.stringify({ translate: 'entity.bassecour.boss_' + n, color: 'gold' }))",
+          "  server.runCommandSilent(at + 'summon ' + b.ent + ' ~ ~1 ~ {Tags:[' + tag + '],PersistenceRequired:1b,CustomName:' + nom + '}')",
+          "  server.runCommandSilent(at + 'attribute ' + sel + ' minecraft:generic.max_health base set ' + b.hp)",
+          "  server.runCommandSilent(at + 'attribute ' + sel + ' minecraft:generic.scale base set ' + b.scale)",
+          "  server.runCommandSilent(at + 'attribute ' + sel + ' minecraft:generic.attack_damage modifier add bassecour:boss ' + b.dmg + ' add_multiplied_total')",
+          "  server.runCommandSilent(at + 'data merge entity ' + sel + ' {Health:' + b.hp + 'f}')",
+          "  server.runCommandSilent(at + 'tag ' + sel + ' add bc_pret')",
+          "  server.runCommandSilent(at + 'playsound minecraft:entity.wither.spawn hostile @a[distance=..48] ~ ~ ~ 1 0.7')",
+          "}"]
+    for c in D.BOSSES:
+        L += [f"ItemEvents.rightClicked({js(D.B(f'appeau_{c}'))}, event => {{",
+              "  if (event.level.clientSide) return",
+              f"  bcSummon(event.server, event.player.username, {c})",
+              "  if (!event.player.creative) event.item.count--",
+              "})"]
+    L += ["EntityEvents.death(event => {",
+          "  var e = event.entity",
+          "  if (e.level.clientSide) return",
+          "  for (var n in BC_BOSS) {",
+          "    if (!e.tags.contains('bassecour_boss_' + n)) continue",
+          "    console.log('Boss maison ' + n + ' vaincu en ' + e.level.dimension)",
+          "    event.server.runCommandSilent('execute in ' + e.level.dimension + ' positioned ' + e.x + ' ' + e.y + ' ' + e.z"
+          " + ' run summon item ~ ~0.5 ~ {Item:{id:\"bassecour:trophee_' + n + '\",count:' + BC_BOSS[n].drops + '},Glowing:1b,PickupDelay:20}')",
+          "  }",
+          "})",
+          "ServerEvents.commandRegistry(event => {",
+          "  var C = event.commands, A = event.arguments",
+          "  event.register(C.literal('bcboss').requires(s => s.hasPermission(2))",
+          "    .then(C.argument('joueur', A.STRING.create(event)).then(C.argument('n', A.INTEGER.create(event))",
+          "      .executes(ctx => { bcSummon(ctx.source.server, A.STRING.getResult(ctx, 'joueur'), A.INTEGER.getResult(ctx, 'n')); return 1 }))))",
+          "})",
+          "",
+          "// Objets d'ère : ils agissent depuis l'inventaire.",
+          "function bcHas(p, id) { return p.inventory.count(id) > 0 }",
+          "function bcAttr(p, on, attr, id, v, op) { if (on) p.modifyAttribute(attr, id, v, op); else p.removeAttribute(attr, id) }",
+          "PlayerEvents.tick(event => {",
+          "  var p = event.player",
+          "  if (p.tickCount % 10 != 0) return",
+          "  var exo = bcHas(p, 'bassecour:exosquelette')",
+          "  bcAttr(p, exo, 'minecraft:generic.step_height', 'bassecour:exo_pas', 0.6, 'add_value')",
+          "  bcAttr(p, exo, 'minecraft:generic.movement_speed', 'bassecour:exo_vitesse', 0.15, 'add_multiplied_base')",
+          "  bcAttr(p, exo, 'minecraft:generic.attack_damage', 'bassecour:exo_force', 3, 'add_value')",
+          "  bcAttr(p, exo, 'minecraft:generic.knockback_resistance', 'bassecour:exo_appui', 0.5, 'add_value')",
+          "  var gant = bcHas(p, 'bassecour:gant_telemanipulateur')",
+          "  bcAttr(p, gant, 'minecraft:player.block_interaction_range', 'bassecour:gant_blocs', 4, 'add_value')",
+          "  bcAttr(p, gant, 'minecraft:player.entity_interaction_range', 'bassecour:gant_coups', 2, 'add_value')",
+          "  bcAttr(p, gant, 'minecraft:player.block_break_speed', 'bassecour:gant_minage', 0.3, 'add_multiplied_base')",
+          "  if (bcHas(p, 'bassecour:aimant_induction') && !p.crouching)",
+          "    event.server.runCommandSilent('execute as ' + p.username + ' at @s run tp @e[type=minecraft:item,distance=..8] @s')",
+          "  if (p.tickCount % 20 != 0) return",
+          "  var plein = null, inv = p.inventory",
+          "  for (var i = 0; i < inv.containerSize; i++) {",
+          "    var st = inv.getItem(i)",
+          "    if (st.id == 'bassecour:reacteur_dorsal' && st.damageValue < st.maxDamage - 1) { plein = st; break }",
+          "  }",
+          "  bcAttr(p, plein != null, 'neoforge:creative_flight', 'bassecour:reacteur', 1, 'add_value')",
+          "  if (plein != null && p.abilities.flying && !p.creative && !p.spectator && !bcSet(p, 'stellarite')) plein.damageValue = plein.damageValue + 1",
+          "})",
+          "",
+          "// Masse du fondeur : mine en 3×3 dans le plan de la face visée (un seul bloc si le joueur est accroupi).",
+          "var bcMasse = false",
+          "function bcSledge(player, block) {",
+          "  if (bcMasse || player.crouching || player.mainHandItem.id != 'bassecour:masse_fondeur') return 0",
+          "  var pitch = player.pitch, yaw = ((player.yaw % 360) + 360) % 360, n = 0",
+          "  var plan = Math.abs(pitch) > 50 ? 'y' : ((yaw > 45 && yaw < 135) || (yaw > 225 && yaw < 315)) ? 'x' : 'z'",
+          "  bcMasse = true",
+          "  try {",
+          "    for (var a = -1; a <= 1; a++) for (var b = -1; b <= 1; b++) {",
+          "      if (a == 0 && b == 0) continue",
+          "      var o = plan == 'y' ? block.offset(a, 0, b) : plan == 'x' ? block.offset(0, a, b) : block.offset(a, b, 0)",
+          "      if (o.hasTag('minecraft:mineable/pickaxe') && player.mainHandItem.id == 'bassecour:masse_fondeur' && player.gameMode.destroyBlock(o.pos)) n++",
+          "    }",
+          "  } finally { bcMasse = false }",
+          "  return n",
+          "}",
+          "BlockEvents.broken(event => { if (event.player && !event.level.clientSide) bcSledge(event.player, event.block) })",
+          ""]
+    (ROOT / "kubejs/server_scripts/bassecour_eres.js").write_text("\n".join(L))
+    # liens : la recette d'origine garde sa forme, un ingrédient devient une pièce de la filière
+    L = ["// Fichier généré par tools/gen/generate.py — ne pas modifier à la main.",
+         "// Machines des autres mods qui demandent une pièce de la filière.",
+         "ServerEvents.recipes(event => {",
+         "  function lien(sortie, ancien, piece) {",
+         "    event.replaceInput({ output: sortie }, ancien, piece)",
+         "    var n = event.countRecipes({ output: sortie, input: piece })",
+         "    console.log('LIEN ' + (n > 0 ? 'ok' : 'ECHEC') + ' ' + sortie + ' <- ' + piece)",
+         "  }"]
+    for c, out_, old, new in D.LINKS:
+        check_item(out_, "lien")
+        L.append(f"  lien({js(out_)}, {js(old)}, {js(D.B(new))})")
+    L += ["})", ""]
+    (ROOT / "kubejs/server_scripts/bassecour_liens.js").write_text("\n".join(L))
+
+
 HATCH_TAGS = ["itembus", "fluidhatch", "energyhatch", "parallelhatch"]
 
 
@@ -545,7 +672,7 @@ def check_reachability():
     mods sont supposés disponibles, les objets maison seulement s'ils sortent d'un établi, d'un
     four ou d'une machine déjà bâtie. Attrape les cercles (machine qui a besoin de son produit)."""
     own = lambda i: i.lstrip("#~").startswith("bassecour:")
-    have, built = set(), set()
+    have, built = set(D.SEEDS), set()
     crafts = [(res, [v for v in keys.values()]) for res, _, _, keys in D.SHAPED]
     crafts += [(res, list(ings)) for res, _, ings in D.SHAPELESS]
     crafts += [(dst, [src]) for src, dst in D.SMELT]

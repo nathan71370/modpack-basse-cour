@@ -1183,6 +1183,7 @@
 		{
 			dependencies: [
 				"147504CF4A6FA0A2"
+				"42C8E24AC6C4C2DA"
 			]
 			icon: {
 				id: "bassecour:fonte_plate"
@@ -1362,6 +1363,116 @@
 			]
 			x: 28.0d
 			y: -2.5d
+		}
+		{
+			dependencies: [
+				"596F6E30261FCA66"
+			]
+			id: "5807D2BC17770454"
+			rewards: [
+				{
+					id: "1DA1723A358C4F8F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7F2EEBAC33553FB9"
+					item: {
+						count: 1
+						id: "bassecour:appeau_1"
+					}
+					type: "item"
+				}
+			]
+			x: 27.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"5807D2BC17770454"
+			]
+			icon: {
+				id: "bassecour:trophee_1"
+			}
+			id: "3BB7DE8878A820C2"
+			rewards: [
+				{
+					id: "0358A152B58F5997"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "61A18F1425556114"
+					item: {
+						count: 1
+						id: "bassecour:trophee_1"
+					}
+					type: "item"
+				}
+			]
+			x: 29.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"3BB7DE8878A820C2"
+				"147504CF4A6FA0A2"
+			]
+			id: "42C8E24AC6C4C2DA"
+			rewards: [
+				{
+					id: "7550AD9281A3ABB6"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1914BFCF4D080796"
+					item: {
+						count: 1
+						id: "bassecour:masse_fondeur"
+					}
+					type: "item"
+				}
+			]
+			x: 31.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"1537339305EAEE99"
+			]
+			icon: {
+				id: "create:mechanical_press"
+			}
+			id: "66CFAF0139578F6B"
+			optional: true
+			rewards: [
+				{
+					id: "49996D590BA6CFA2"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "26302B1632DD536F"
+					type: "checkmark"
+				}
+			]
+			x: 24.0d
+			y: 7.0d
 		}
 		{
 			dependencies: [

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "modern_industrialization:electronic_circuit"
+  },
+  {
+   "item": "modern_industrialization:electronic_circuit"
+  },
+  {
+   "item": "bassecour:cupralite_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:carte_commande",
+  "count": 1
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "enderio:vibrant_crystal"
+  },
+  {
+   "item": "enderio:vibrant_crystal"
+  },
+  {
+   "item": "bassecour:polymere_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:unite_calcul",
+  "count": 1
+ }
+}

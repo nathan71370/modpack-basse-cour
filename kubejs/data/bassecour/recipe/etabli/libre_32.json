@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "ad_astra:calorite_ingot"
+  },
+  {
+   "item": "ad_astra:calorite_ingot"
+  },
+  {
+   "item": "ad_astra:calorite_ingot"
+  },
+  {
+   "item": "ad_astra:calorite_ingot"
+  },
+  {
+   "item": "bassecour:fibre_carbone"
+  }
+ ],
+ "result": {
+  "id": "bassecour:coeur_reacteur",
+  "count": 1
+ }
+}

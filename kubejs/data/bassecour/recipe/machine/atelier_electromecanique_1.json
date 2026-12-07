@@ -4,7 +4,7 @@
  "time": 240,
  "width": 176,
  "height": 90,
- "priority": 5,
+ "priority": 7,
  "progressData": {
   "position": {
    "x": 86,
@@ -77,6 +77,34 @@
    },
    "position": {
     "x": 8,
+    "y": 26
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:regulateur_tension"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 26,
+    "y": 26
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:sceau_adepte"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 44,
     "y": 26
    }
   },

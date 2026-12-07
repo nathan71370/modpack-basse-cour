@@ -4,7 +4,7 @@
  "time": 800,
  "width": 176,
  "height": 90,
- "priority": 4,
+ "priority": 6,
  "progressData": {
   "position": {
    "x": 86,
@@ -64,6 +64,34 @@
    "position": {
     "x": 62,
     "y": 8
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:coeur_reacteur"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 8,
+    "y": 26
+   }
+  },
+  {
+   "type": "modular_machinery_reborn:item",
+   "mode": "input",
+   "sizedIngredient": {
+    "ingredient": {
+     "item": "bassecour:sceau_celeste"
+    },
+    "count": 1
+   },
+   "position": {
+    "x": 26,
+    "y": 26
    }
   },
   {

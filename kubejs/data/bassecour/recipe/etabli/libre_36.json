@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "ae2:singularity"
+  },
+  {
+   "item": "bassecour:fibre_carbone"
+  }
+ ],
+ "result": {
+  "id": "bassecour:coeur_reacteur",
+  "count": 1
+ }
+}

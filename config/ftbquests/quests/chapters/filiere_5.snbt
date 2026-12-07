@@ -983,6 +983,7 @@
 		{
 			dependencies: [
 				"1FE06F62138BE149"
+				"177AA3E2115C22FD"
 			]
 			icon: {
 				id: "bassecour:module_logique"
@@ -1028,6 +1029,168 @@
 			]
 			x: 24.0d
 			y: 0.0d
+		}
+		{
+			dependencies: [
+				"197EA8A58C4CDB59"
+			]
+			id: "1A814DD2E5BFA2BC"
+			rewards: [
+				{
+					id: "0022A75A6B36A1D8"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "508050464A301AA2"
+					item: {
+						count: 1
+						id: "bassecour:unite_calcul"
+					}
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"197EA8A58C4CDB59"
+			]
+			id: "43303F66C840107D"
+			rewards: [
+				{
+					id: "58D3C2EE6FE33791"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6928EEC93C84CA26"
+					item: {
+						count: 1
+						id: "bassecour:sceau_archimage"
+					}
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"31FFAB0BB61E4DB5"
+			]
+			id: "69402BC9BBF2363E"
+			rewards: [
+				{
+					id: "2FCAEB85CCD0EAD1"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "6D6804364A90361E"
+					item: {
+						count: 1
+						id: "bassecour:appeau_5"
+					}
+					type: "item"
+				}
+			]
+			x: 27.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"69402BC9BBF2363E"
+			]
+			icon: {
+				id: "bassecour:trophee_5"
+			}
+			id: "1207A8CCA087B11B"
+			rewards: [
+				{
+					id: "61A0FEF720DDE285"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0D6F7BEE281BFD6C"
+					item: {
+						count: 1
+						id: "bassecour:trophee_5"
+					}
+					type: "item"
+				}
+			]
+			x: 29.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"1207A8CCA087B11B"
+				"1FE06F62138BE149"
+			]
+			id: "177AA3E2115C22FD"
+			rewards: [
+				{
+					id: "64A1EF322ED994DF"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "262483CDEC5E6BB9"
+					item: {
+						count: 1
+						id: "bassecour:gant_telemanipulateur"
+					}
+					type: "item"
+				}
+			]
+			x: 31.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"197EA8A58C4CDB59"
+			]
+			icon: {
+				id: "ae2:quantum_ring"
+			}
+			id: "203BB8510FCB2A01"
+			optional: true
+			rewards: [
+				{
+					id: "568DB42D1963B34D"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "7CB5A780947248F7"
+					type: "checkmark"
+				}
+			]
+			x: 24.0d
+			y: 7.0d
 		}
 		{
 			dependencies: [

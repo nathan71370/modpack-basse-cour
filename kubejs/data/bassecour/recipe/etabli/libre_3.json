@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "actuallyadditions:advanced_coil"
+  },
+  {
+   "item": "actuallyadditions:advanced_coil"
+  },
+  {
+   "item": "bassecour:fonte_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:mecanisme_atelier",
+  "count": 1
+ }
+}

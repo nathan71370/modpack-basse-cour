@@ -121,3 +121,6 @@ GATES = {
         "to be split into ingots; the Dragon's egg rests in the End (there is only one, keep it for the incubator controller). "
         "You need both to light the stars."),
 }
+
+import design as _D  # noms anglais des objets des ères (pièces, appeaux, trophées, objets d'ère)
+ITEMS.update(_D.EN_EXTRA)

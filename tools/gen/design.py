@@ -493,3 +493,160 @@ GEAR_PIECES = [
     ("leggings", "leggings", "Jambières", "Leggings", ["PPP", "P P", "P P"]),
     ("boots", "boots", "Bottes", "Boots", ["P P", "P P"]),
 ]
+
+
+# ================================================================ ères (retour de Nathan, 2026-12-07)
+# Chaque ère a : deux pièces venues des autres mods (une technique, un sceau de magie) que son module
+# exige, un boss maison invoqué par un appeau, et un objet d'ère (l'objectif) forgé avec son trophée.
+MODULE_ERA = {"module_mecanique": 2, "module_electrique": 3, "module_chimique": 4, "module_logique": 5, "module_stellaire": 6}
+
+# ère -> {tech|arcane: (id, français, anglais, couleur, [(objet d'un autre mod, quantité), ...] au choix)}
+PIECES = {
+    2: dict(tech=("mecanisme_atelier", "Mécanisme d'atelier", "Workshop Mechanism", 0xB08D57,
+                  [("create:precision_mechanism", 1), ("immersiveengineering:component_steel", 2), ("actuallyadditions:advanced_coil", 2)]),
+            arcane=("sceau_apprenti", "Sceau d'apprenti", "Apprentice Seal", 0x9B6FD0,
+                    [("ars_nouveau:source_gem", 4), ("naturesaura:infused_iron", 2), ("occultism:otherstone", 8), ("malum:hallowed_gold_ingot", 2)])),
+    3: dict(tech=("regulateur_tension", "Régulateur de tension", "Voltage Regulator", 0xD9772E,
+                  [("mekanism:alloy_infused", 4), ("immersiveengineering:coil_mv", 2), ("enderio:conductive_alloy_ingot", 4), ("create:electron_tube", 4)]),
+            arcane=("sceau_adepte", "Sceau d'adepte", "Adept Seal", 0x5C7FE0,
+                    [("irons_spellbooks:arcane_ingot", 2), ("forbidden_arcanus:arcane_crystal", 4), ("evilcraft:dark_gem", 4), ("malum:soul_stained_steel_ingot", 2)])),
+    4: dict(tech=("carte_commande", "Carte de commande", "Control Board", 0x2E9C8F,
+                  [("pneumaticcraft:printed_circuit_board", 1), ("modern_industrialization:electronic_circuit", 2), ("powah:crystal_niotic", 2), ("oritech:adamant_ingot", 2)]),
+            arcane=("sceau_maitre", "Sceau de maître", "Master Seal", 0x3FB7B0,
+                    [("occultism:iesnium_ingot", 2), ("naturesaura:tainted_gold", 2), ("ars_nouveau:manipulation_essence", 2), ("evilcraft:dark_power_gem", 2)])),
+    5: dict(tech=("unite_calcul", "Unité de calcul", "Computing Unit", 0x7A4EB0,
+                  [("mekanism:elite_control_circuit", 2), ("ae2:engineering_processor", 4), ("enderio:vibrant_crystal", 2), ("modern_industrialization:digital_circuit", 2)]),
+            arcane=("sceau_archimage", "Sceau d'archimage", "Archmage Seal", 0xC04FA8,
+                    [("forbidden_arcanus:deorum_ingot", 2), ("naturesaura:sky_ingot", 2), ("malum:malignant_pewter_ingot", 2), ("ars_nouveau:conjuration_essence", 2)])),
+    6: dict(tech=("coeur_reacteur", "Cœur de réacteur", "Reactor Core", 0xF2C94C,
+                  [("ad_astra:calorite_ingot", 4), ("powah:crystal_nitro", 2), ("oritech:super_ai_chip", 1), ("mekanism:pellet_polonium", 4), ("ae2:singularity", 1)]),
+            arcane=("sceau_celeste", "Sceau céleste", "Celestial Seal", 0xFFF2B0,
+                    [("forbidden_arcanus:dark_nether_star", 1), ("naturesaura:depth_ingot", 2), ("justdirethings:eclipsealloy_ingot", 2), ("evilcraft:garmonbozia", 1)])),
+}
+
+# ère -> boss maison : une créature existante renforcée, invoquée par un appeau, qui lâche un trophée
+BOSSES = {
+    1: dict(ent="mutantmonsters:mutant_zombie", fr="Le Fondeur", en="The Smelter", hp=300, scale=1.3, dmg=0.25, drops=4,
+            bait="minecraft:rotten_flesh", plate="fonte_plate", color=0x8A4B2A, trophy=("Cœur de fonte", "Cast Iron Heart"),
+            tip=("Il frappe le sol et relève les morts. Garde tes distances quand il lève les bras, et bats-toi en plein jour, à découvert.",
+                 "It slams the ground and raises the dead. Back off when it lifts its arms, and fight in daylight, in the open.")),
+    2: dict(ent="mutantmonsters:mutant_skeleton", fr="Le Contremaître", en="The Foreman", hp=400, scale=1.3, dmg=0.4, drops=4,
+            bait="minecraft:bone", plate="acier_plate", color=0xD8D2C0, trophy=("Sifflet du contremaître", "Foreman's Whistle"),
+            tip=("Il tire des salves de flèches et bondit. Un bouclier et des piliers pour te couvrir font la différence.",
+                 "It fires arrow volleys and leaps. A shield and some pillars to hide behind make the difference.")),
+    3: dict(ent="mowziesmobs:ferrous_wroughtnaut", fr="Le Disjoncteur", en="The Breaker", hp=160, scale=1.25, dmg=0.5, drops=4,
+            bait="minecraft:lightning_rod", plate="cupralite_plate", color=0xE08A3C, trophy=("Fusible géant", "Giant Fuse"),
+            tip=("Son armure arrête tout de face. Esquive son coup de hache, puis frappe-le &6dans le dos&r pendant qu'il est planté.",
+                 "Its armor stops everything from the front. Dodge the axe swing, then hit it &6in the back&r while it is stuck.")),
+    4: dict(ent="cataclysm:netherite_monstrosity", fr="Le Raffineur", en="The Refiner", hp=600, scale=1.15, dmg=0.3, drops=4,
+            bait="minecraft:magma_cream", plate="polymere_plate", color=0x3FA7A0, trophy=("Valve du raffineur", "Refiner's Valve"),
+            tip=("Il crache de la lave et écrase tout. Résistance au feu obligatoire ; invoque-le loin de ta base.",
+                 "It spits lava and crushes everything. Fire resistance is mandatory; summon it far from your base.")),
+    5: dict(ent="cataclysm:the_prowler", fr="L'Horloger", en="The Clockmaker", hp=500, scale=1.3, dmg=0.5, drops=4,
+            bait="minecraft:clock", plate="puce", color=0x8E97B8, trophy=("Optique de l'horloger", "Clockmaker's Optic"),
+            tip=("Une machine de guerre : missiles et lasers. Reste mobile et ne te bats pas dans un couloir.",
+                 "A war machine: missiles and lasers. Keep moving and do not fight in a corridor.")),
+    6: dict(ent="cataclysm:ender_guardian", fr="L'Astre mort", en="The Dead Star", hp=900, scale=1.3, dmg=0.6, drops=6,
+            bait="minecraft:ender_eye", plate="stellarite_plate", color=0x7B3FD0, trophy=("Éclat d'astre mort", "Dead Star Shard"),
+            tip=("Le dernier gardien. Il téléporte, cogne et ouvre des failles : l'armure de stellarite et le vol ne sont pas de trop.",
+                 "The last guardian. It teleports, punches and opens rifts: stellarite armor and flight are not too much.")),
+}
+
+# ère -> objet d'ère : l'objectif du chapitre. tex : texture du jeu reteinte ; reg : suite de la déclaration KubeJS
+OBJECTIVES = {
+    1: dict(id="masse_fondeur", fr="Masse du fondeur", en="Smelter's Sledge", machine="haut_fourneau", energy=0, time=400,
+            ins=[("fonte_ingot", 16), ("fonte_rod", 4), ("trophee_1", 1)], tex="mace", color=0x5B5F66, kind="pickaxe",
+            reg=".tier('bassecour_fonte').maxDamage(1800)",
+            effect=("Une pioche qui mine en &63×3&r. Accroupis-toi pour ne casser qu'un seul bloc.",
+                    "A pickaxe that mines in &63×3&r. Sneak to break a single block.")),
+    2: dict(id="exosquelette", fr="Exosquelette à vapeur", en="Steam Exoskeleton", machine="acierie", energy=0, time=600,
+            ins=[("module_mecanique", 2), ("acier_plate", 16), ("acier_gear", 8), ("trophee_2", 1), ("~vapeur", 4000)],
+            tex="iron_horse_armor", color=0x9AA6B4, reg=".maxStackSize(1)",
+            effect=("Dans l'inventaire : tu montes les blocs sans sauter, tu cours 15 % plus vite, tu frappes plus fort (+3) et tu recules moins.",
+                    "In your inventory: you step up blocks without jumping, run 15% faster, hit harder (+3) and get knocked back less.")),
+    3: dict(id="aimant_induction", fr="Aimant à induction", en="Induction Magnet", machine="atelier_electromecanique", energy=80, time=600,
+            ins=[("module_electrique", 1), ("bobine", 8), ("cupralite_plate", 8), ("trophee_3", 1)],
+            tex="recovery_compass_16", color=0xE08A3C, reg=".maxStackSize(1)",
+            effect=("Dans l'inventaire : attire les objets au sol à 8 blocs. Accroupis-toi pour le couper.",
+                    "In your inventory: pulls dropped items from 8 blocks away. Sneak to switch it off.")),
+    4: dict(id="reacteur_dorsal", fr="Réacteur dorsal", en="Jetpack", machine="raffinerie", energy=240, time=800,
+            ins=[("module_chimique", 2), ("fibre_carbone", 8), ("joint", 8), ("trophee_4", 1), ("~naphta", 4000)],
+            tex="elytra", color=0x3FA7A0, reg=".maxStackSize(1).maxDamage(3600)",
+            effect=("Dans l'inventaire : tu voles comme en créatif. Un plein dure &6une heure de vol&r ; refais-le dans l'établi avec un seau de naphta.",
+                    "In your inventory: you fly as in creative mode. A full tank lasts &6one hour of flight&r; refill it in the crafting grid with a naphtha bucket.")),
+    5: dict(id="gant_telemanipulateur", fr="Gant télémanipulateur", en="Telemanipulator Glove", machine="fonderie_puces", energy=1200, time=800,
+            ins=[("module_logique", 1), ("processeur", 8), ("moteur", 4), ("trophee_5", 1)],
+            tex="rabbit_foot", color=0x7A4EB0, reg=".maxStackSize(1)",
+            effect=("Dans l'inventaire : portée de +4 blocs pour poser et casser, +2 pour frapper, et tu mines 30 % plus vite.",
+                    "In your inventory: +4 blocks of reach to place and break, +2 to hit, and you mine 30% faster.")),
+}
+# ère 6 : objets créatifs, forgés avec un éclat d'astre mort. (objet de base, objet créatif)
+CREATIVE = [
+    ("powah:energy_cell_nitro", "powah:energy_cell_creative"),
+    ("ae2:dense_energy_cell", "ae2:creative_energy_cell"),
+    ("enderio:vibrant_capacitor_bank", "enderio:creative_power"),
+    ("mekanism:ultimate_fluid_tank", "mekanism:creative_fluid_tank"),
+]
+
+# machines des autres mods qui demandent une pièce de la filière : (ère, produit, ingrédient remplacé, pièce maison)
+LINKS = [
+    (1, "create:mechanical_press", "#c:storage_blocks/iron", "fonte_gear"),
+    (1, "actuallyadditions:atomic_reconstructor", "#c:ingots/iron", "fonte_plate"),
+    (1, "theurgy:calcination_oven", "#c:ingots/iron", "fonte_plate"),
+    (1, "irons_spellbooks:arcane_anvil", "minecraft:polished_deepslate", "fonte_plate"),
+    (1, "rftoolsbase:machine_frame", "#c:ingots/iron", "fonte_plate"),
+    (1, "integrateddynamics:squeezer", "#c:ingots/iron", "fonte_rod"),
+    (1, "evilcraft:blood_infuser", "#c:cobblestones", "briques_refractaires"),
+    (2, "mekanism:metallurgic_infuser", "#c:ingots/iron", "acier_plate"),
+    (2, "enderio:void_chassis", "#c:ingots/iron", "acier_plate"),
+    (2, "create:mechanical_crafter", "minecraft:crafting_table", "acier_gear"),
+    (2, "immersiveengineering:heavy_engineering", "#c:ingots/electrum", "acier_gear"),
+    (2, "ars_nouveau:arcane_core", "#c:ingots/gold", "acier_plate"),
+    (2, "powah:dielectric_casing", "minecraft:iron_ingot", "acier_plate"),
+    (3, "immersiveengineering:generator", "#c:sheetmetals/steel", "cupralite_plate"),
+    (3, "oritech:machine_core_3", "#c:dusts/redstone", "cupralite_wire"),
+    (3, "ae2:molecular_assembler", "#c:ingots/iron", "cupralite_plate"),
+    (3, "actuallyadditions:empowerer", "actuallyadditions:double_battery", "bobine"),
+    (3, "apotheosis:salvaging_table", "#c:ingots/copper", "cupralite_ingot"),
+    (3, "modern_industrialization:basic_machine_hull", "modern_industrialization:redstone_battery", "bobine"),
+    (4, "oritech:machine_core_4", "#oritech:plating", "polymere_plate"),
+    (4, "mekanism:teleporter_frame", "#c:ingots/refined_obsidian", "fibre_carbone"),
+    (4, "modern_industrialization:advanced_machine_hull", "modern_industrialization:silicon_battery", "module_chimique"),
+    (5, "ae2:quantum_ring", "#c:ingots/iron", "processeur"),
+    (5, "oritech:machine_core_5", "oritech:adamant_ingot", "processeur"),
+    (5, "modern_industrialization:turbo_machine_hull", "modern_industrialization:sodium_battery", "module_logique"),
+    (6, "oritech:machine_core_7", "oritech:prometheum_ingot", "stellarite_ingot"),
+    (6, "modern_industrialization:quantum_machine_hull", "modern_industrialization:plutonium_battery", "module_stellaire"),
+]
+
+EN_EXTRA = {}
+SPECIAL = {}      # id -> objectif (objets à texture reteinte et déclaration particulière)
+SEEDS = set()     # objets maison obtenus hors recette (trophées de boss)
+for _c, _p in PIECES.items():
+    for _kind in ("tech", "arcane"):
+        _id, _fr, _en, _col, _opts = _p[_kind]
+        ITEMS.append((_id, _fr, "module" if _kind == "tech" else "ring", _col))
+        EN_EXTRA[_id] = _en
+        for _o, _n in _opts:
+            SHAPELESS.append((B(_id), 1, [_o] * _n + [B(PLATE[_c])]))
+for _r in RECIPES:
+    _c = MODULE_ERA.get(_r["outs"][0][0].split(":")[-1]) if len(_r["outs"]) == 1 else None
+    if _c:
+        _r["ins"] += [(B(PIECES[_c]["tech"][0]), 1), (B(PIECES[_c]["arcane"][0]), 1)]
+for _c, _b in BOSSES.items():
+    ITEMS.append((f"appeau_{_c}", f"Appeau : {_b['fr']}", "disc", _b["color"]))
+    EN_EXTRA[f"appeau_{_c}"] = f"Lure: {_b['en']}"
+    ITEMS.append((f"trophee_{_c}", _b["trophy"][0], "gem", _b["color"]))
+    EN_EXTRA[f"trophee_{_c}"] = _b["trophy"][1]
+    SEEDS.add(B(f"trophee_{_c}"))
+    SHAPED.append((B(f"appeau_{_c}"), 1, [" P ", "PXP", " P "], {"P": B(_b["plate"]), "X": _b["bait"]}))
+for _c, _o in OBJECTIVES.items():
+    SPECIAL[_o["id"]] = _o
+    EN_EXTRA[_o["id"]] = _o["en"]
+    RECIPES.append(R(_o["machine"], _o["time"], [(("~" + B(i[1:])) if i.startswith("~") else B(i), n) for i, n in _o["ins"]],
+                     [(B(_o["id"]), 1)], _o["energy"]))
+for _base, _cre in CREATIVE:
+    RECIPES.append(R("forge_stellaire", 1200, [(_base, 1), (B("module_stellaire"), 4), (B("stellarite_plate"), 16), (B("trophee_6"), 1)],
+                     [(_cre, 1)], 12000))
+# plein du réacteur dorsal : le seau vide est rendu par l'établi
+SHAPELESS.append((B("reacteur_dorsal"), 1, [B("reacteur_dorsal"), B("naphta_bucket")]))

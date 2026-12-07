@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "naturesaura:depth_ingot"
+  },
+  {
+   "item": "naturesaura:depth_ingot"
+  },
+  {
+   "item": "bassecour:fibre_carbone"
+  }
+ ],
+ "result": {
+  "id": "bassecour:sceau_celeste",
+  "count": 1
+ }
+}

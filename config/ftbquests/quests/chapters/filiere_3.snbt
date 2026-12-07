@@ -1016,6 +1016,7 @@
 		{
 			dependencies: [
 				"15572C88BFC71E3E"
+				"0634F1EA574350C2"
 			]
 			icon: {
 				id: "bassecour:module_electrique"
@@ -1186,6 +1187,168 @@
 			]
 			x: 28.0d
 			y: -2.5d
+		}
+		{
+			dependencies: [
+				"1A2BD6CB121F41CA"
+			]
+			id: "6A2A4611C6AABFE9"
+			rewards: [
+				{
+					id: "353A5879DFD51678"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "640B025B0D6DE193"
+					item: {
+						count: 1
+						id: "bassecour:regulateur_tension"
+					}
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"1A2BD6CB121F41CA"
+			]
+			id: "034329D5274A44EF"
+			rewards: [
+				{
+					id: "63F6E63B339BF3A6"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4676B9D443FA0140"
+					item: {
+						count: 1
+						id: "bassecour:sceau_adepte"
+					}
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"4C432493AE6A9F29"
+			]
+			id: "07ABF332F1F002C9"
+			rewards: [
+				{
+					id: "0578295D9A8BF25D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "513F215A1F1DE10B"
+					item: {
+						count: 1
+						id: "bassecour:appeau_3"
+					}
+					type: "item"
+				}
+			]
+			x: 27.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"07ABF332F1F002C9"
+			]
+			icon: {
+				id: "bassecour:trophee_3"
+			}
+			id: "6EA59A550F7C1405"
+			rewards: [
+				{
+					id: "591559133F6BE361"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "45D4DB825D806D0D"
+					item: {
+						count: 1
+						id: "bassecour:trophee_3"
+					}
+					type: "item"
+				}
+			]
+			x: 29.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"6EA59A550F7C1405"
+				"15572C88BFC71E3E"
+			]
+			id: "0634F1EA574350C2"
+			rewards: [
+				{
+					id: "765B0C1DD544C685"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "739ADBBECABA62AA"
+					item: {
+						count: 1
+						id: "bassecour:aimant_induction"
+					}
+					type: "item"
+				}
+			]
+			x: 31.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"1A2BD6CB121F41CA"
+			]
+			icon: {
+				id: "immersiveengineering:generator"
+			}
+			id: "39D34AA03E47B434"
+			optional: true
+			rewards: [
+				{
+					id: "721587D914DCCFEC"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "2125D927D2726E5B"
+					type: "checkmark"
+				}
+			]
+			x: 24.0d
+			y: 7.0d
 		}
 		{
 			dependencies: [

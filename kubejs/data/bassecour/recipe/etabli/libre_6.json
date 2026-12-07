@@ -1,0 +1,37 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "occultism:otherstone"
+  },
+  {
+   "item": "occultism:otherstone"
+  },
+  {
+   "item": "occultism:otherstone"
+  },
+  {
+   "item": "occultism:otherstone"
+  },
+  {
+   "item": "occultism:otherstone"
+  },
+  {
+   "item": "occultism:otherstone"
+  },
+  {
+   "item": "occultism:otherstone"
+  },
+  {
+   "item": "occultism:otherstone"
+  },
+  {
+   "item": "bassecour:fonte_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:sceau_apprenti",
+  "count": 1
+ }
+}

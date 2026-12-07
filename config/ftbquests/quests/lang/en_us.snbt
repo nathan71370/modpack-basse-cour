@@ -491,11 +491,32 @@
 		"You can also find some, with degraded spirits, while exploring. Each filled box feeds the spirit furnace or the reanimator."
 	]
 	quest.031EB8624646DFA3.title: "Box of Eternal Closure"
+	quest.0333F1945262D2EC.quest_desc: [
+		"The line feeds the other mods: these machines now need a part from this chapter."
+		"The recipe keeps its shape, one ingredient changes (JEI shows the right version):"
+		"&7• Metallurgic Infuser (Mekanism) ← Carburized Steel Plate&r"
+		"&7• Void Chassis (Ender IO) ← Carburized Steel Plate&r"
+		"&7• Mechanical Crafter (Create) ← Carburized Steel Gear&r"
+		"&7• Heavy Engineering Block (Immersive Engineering) ← Carburized Steel Gear&r"
+		"&7• Arcane Core (Ars Nouveau) ← Carburized Steel Plate&r"
+		"&7• Dielectric Casing (Powah) ← Carburized Steel Plate&r"
+	]
+	quest.0333F1945262D2EC.title: "For the Other Mods"
 	quest.0337B6DD06B85DA6.quest_desc: [
 		"Wool and string, with three aerial and three earthen spirits. A cloth that insulates against magic."
 		"Aerial spirits come from flying creatures, aqueous ones from sea creatures: vary your hunts."
 	]
 	quest.0337B6DD06B85DA6.title: "Soulwoven Silk"
+	quest.034329D5274A44EF.quest_desc: [
+		"This chapter's \"Electrical Module\" needs one. The line does not make it: it comes &6from another mod, your pick&r."
+		"In the crafting grid, with one \"Carburized Steel Plate\":"
+		"&7• 2 × Arcane Ingot (Iron's Spells)&r"
+		"&7• 4 × Arcane Crystal (Forbidden & Arcanus)&r"
+		"&7• 4 × Dark Gem (EvilCraft)&r"
+		"&7• 2 × Soul Stained Steel Ingot (Malum)&r"
+		"This is the plant's share of magic. The \"Magic\" tabs explain each route from the start."
+	]
+	quest.034329D5274A44EF.title: "Adept Seal"
 	quest.0343CB486C9F3CA3.quest_desc: [
 		"Distils coal away from air: coke on one side, tar on the other."
 		"&6Controller&r: four \"Cast Iron Casing\" in the corners, \"Furnace\" in the middle, and around it: Cast Iron Plate, Coal."
@@ -716,6 +737,12 @@
 		"While you're there, try the moon cheese: it's real."
 	]
 	quest.0608351E744D1BA8.title: "Ice Shards"
+	quest.0634F1EA574350C2.quest_desc: [
+		"&6The goal of the era.&r The chapter milestone only completes with it."
+		"In your inventory: pulls dropped items from 8 blocks away. Sneak to switch it off."
+		"&71 × Electrical Module + 8 × Cupralite Coil + 8 × Cupralite Plate + 1 × Giant Fuse → 1 × Induction Magnet (80 FE/t) · 30 s&r"
+	]
+	quest.0634F1EA574350C2.title: "Goal: Induction Magnet"
 	quest.063AF67833872A74.quest_desc: [
 		"You need &6169 × Cupralite Casing&r (each hatch you place replaces one)."
 		"The core: &675 × Block of Copper&r, inside."
@@ -808,6 +835,12 @@
 		"Purely cosmetic, but handy to spot your group from afar."
 	]
 	quest.07ABCA9D2D0DB929.title: "Weaver's Workbench"
+	quest.07ABF332F1F002C9.quest_desc: [
+		"Four \"Cupralite Plate\" around a bait (Lightning Rod) in the crafting grid."
+		"&6Right-click&r: The Breaker appears five blocks in front of you. The lure is used up; you can craft as many as you like."
+		"Pick flat, open ground, far from your machines, and come geared up."
+	]
+	quest.07ABF332F1F002C9.title: "Lure: The Breaker"
 	quest.07B985D11FC9132B.quest_desc: [
 		"You need &641 × Cast Iron Casing&r (each hatch you place replaces one)."
 		"The core: &63 × Block of Coal&r, inside."
@@ -1006,7 +1039,7 @@
 	quest.09B731F15B2CB05D.quest_desc: [
 		"&72 × Polymer Pellets + 1 × Plate Die (not consumed) → 1 × Polymer Sheet (100 FE/t) · 3 s&r"
 		"At the stonecutter, a polymer sheet becomes the plastic of Industrial Foregoing, PneumaticCraft or Mekanism, or duroplast."
-		"&6Used for&r: Refinery, Precision Assembler, controllers (Refinery, Purification Furnace, Crystal Puller, Diamond Wire Saw…), Cleanroom Casing, next-tier hatches, Plastic (Industrial Foregoing), Plastic (PneumaticCraft)."
+		"&6Used for&r: Refinery, Precision Assembler, controllers (Refinery, Purification Furnace, Crystal Puller, Diamond Wire Saw…), Cleanroom Casing, Lure: The Refiner, next-tier hatches, Plastic (Industrial Foregoing)."
 	]
 	quest.09B731F15B2CB05D.title: "Polymer Sheet"
 	quest.09C0BAF32C0171B1.quest_desc: [
@@ -1482,6 +1515,12 @@
 		"Perfect with the MekaSuit or a jetpack: you'll never run dry again."
 	]
 	quest.0FFB44E2C47396F5.title: "Wireless Charging"
+	quest.10028D5A27AAEFE1.quest_desc: [
+		"Four \"Polymer Sheet\" around a bait (Magma Cream) in the crafting grid."
+		"&6Right-click&r: The Refiner appears five blocks in front of you. The lure is used up; you can craft as many as you like."
+		"Pick flat, open ground, far from your machines, and come geared up."
+	]
+	quest.10028D5A27AAEFE1.title: "Lure: The Refiner"
 	quest.100CD5FE9AE9D3D8.quest_desc: [
 		"You need &625 × Firebricks&r (each hatch you place replaces one)."
 		"The core: &61 × Block of Iron&r, inside."
@@ -1644,6 +1683,12 @@
 		"The cross that gives it is in JEI (press &eR&r on the chicken)."
 	]
 	quest.11F8B0540F743BE6.title: "Ghast Tear Chicken"
+	quest.1207A8CCA087B11B.quest_desc: [
+		"A boss you will find nowhere else: it only comes when called."
+		"A war machine: missiles and lasers. Keep moving and do not fight in a corridor."
+		"It drops 4 \"Clockmaker's Optic\". One is enough for the era item; the rest is for your teammates."
+	]
+	quest.1207A8CCA087B11B.title: "The Clockmaker"
 	quest.122410C22B3FC382.quest_desc: [
 		"She drops the triple bow (three arrows per shot) or the seeker bow (homing arrows), plus her trophy."
 		"The seeker bow makes fighting flying enemies much easier."
@@ -1814,6 +1859,11 @@
 		"Crushed ore, then fan washing: that is Create-style ore doubling."
 	]
 	quest.13CC885C06009914.title: "Crushing Wheels"
+	quest.13D320FBF0A76BB1.quest_desc: [
+		"The endgame payoff: an &6infinite&r source. Each creative item needs a dead star shard, so one fight."
+		"&71 × Ultimate Fluid Tank (Mekanism) + 4 × Stellar Module + 16 × Stellarite Plate + 1 × Dead Star Shard → 1 × Creative Fluid Tank (Mekanism) (12000 FE/t) · 60 s&r"
+	]
+	quest.13D320FBF0A76BB1.title: "Creative Fluid Tank (Mekanism)"
 	quest.13F175C807DE1039.quest_desc: [
 		"First plates, for the etrionic blast furnace, and later by the dozen for the space station."
 	]
@@ -1848,6 +1898,7 @@
 		"&6Controller&r: four \"Firebricks\" in the corners, \"Naga Scale\" in the middle, and around it: Cast Iron Plate, Cast Iron Gear."
 		"&78 × Crushed Iron + 4 × Coal (or Charcoal) + 1 × Slag → 12 × Cast Iron Ingot + 2 × Slag · 15 s&r"
 		"&74 × Cast Iron Ingot + 1 × Calcite + 2 × Coal (or Charcoal) → 3 × Crude Steel + 1 × Slag · 20 s&r"
+		"&716 × Cast Iron Ingot + 4 × Cast Iron Rod + 1 × Cast Iron Heart → 1 × Smelter's Sledge · 20 s&r"
 	]
 	quest.147504CF4A6FA0A2.title: "Hot-Blast Furnace"
 	quest.1476AD60AE7B3D42.quest_desc: [
@@ -1948,8 +1999,9 @@
 		"Centerpiece of the chapter. Assembles electrical modules, the key to many other mods. Its controller needs a forgotten ingot, torn from the Forgotten Guardian of the Undergarden."
 		"&6Controller&r: four \"Carburized Steel Casing\" in the corners, \"Forgotten Ingot\" in the middle, and around it: Cupralite Plate, Electric Motor."
 		"&6Power&r: it needs an energy input hatch."
-		"&71 × Electric Motor + 2 × Cupralite Coil + 4 × Cupralite Plate + 1 × Mechanical Module + 500 mB Electrolyte → 1 × Electrical Module (80 FE/t) · 12 s&r"
+		"&71 × Electric Motor + 2 × Cupralite Coil + 4 × Cupralite Plate + 1 × Mechanical Module + 500 mB Electrolyte + 1 × Voltage Regulator + 1 × Adept Seal → 1 × Electrical Module (80 FE/t) · 12 s&r"
 		"&712 × Copper Ingot + 4 × Zinc Ingot + 4 × Nickel Ingot + 250 mB Electrolyte → 24 × Cupralite Ingot (80 FE/t) · 15 s&r"
+		"&71 × Electrical Module + 8 × Cupralite Coil + 8 × Cupralite Plate + 1 × Giant Fuse → 1 × Induction Magnet (80 FE/t) · 30 s&r"
 	]
 	quest.15572C88BFC71E3E.title: "Electromechanical Workshop"
 	quest.1559F4515AB7CFB6.quest_desc: [
@@ -2096,6 +2148,11 @@
 		"The &6Stellar Forge&r controller (chapter 6 of \"The Line\") requires a witherite ingot. The others go into the fusion anvil and weapons."
 	]
 	quest.171DF1FA8BA1E54C.title: "Witherite Ingot"
+	quest.1724BDDF518DAC98.quest_desc: [
+		"The endgame payoff: an &6infinite&r source. Each creative item needs a dead star shard, so one fight."
+		"&71 × Nitro Energy Cell (Powah) + 4 × Stellar Module + 16 × Stellarite Plate + 1 × Dead Star Shard → 1 × Creative Energy Cell (Powah) (12000 FE/t) · 60 s&r"
+	]
+	quest.1724BDDF518DAC98.title: "Creative Energy Cell (Powah)"
 	quest.1763F1BF3F799CBF.quest_desc: [
 		"A base chicken and eight \"Cast Iron Ingot\" in the crafting grid. In a roost it lays its resource with no machine and no power."
 		"It does not replace the plant, it takes the load off: perfect for keeping a stock while you build what comes next."
@@ -2111,6 +2168,12 @@
 		"The soul gem comes from a fragile soul gem (foliot ritual) upgraded by a djinni."
 	]
 	quest.1778BFCEA3C6AB1E.title: "Familiar Ring"
+	quest.177AA3E2115C22FD.quest_desc: [
+		"&6The goal of the era.&r The chapter milestone only completes with it."
+		"In your inventory: +4 blocks of reach to place and break, +2 to hit, and you mine 30% faster."
+		"&71 × Logic Module + 8 × Processor + 4 × Electric Motor + 1 × Clockmaker's Optic → 1 × Telemanipulator Glove (1200 FE/t) · 40 s&r"
+	]
+	quest.177AA3E2115C22FD.title: "Goal: Telemanipulator Glove"
 	quest.1789276A75DA5634.quest_desc: [
 		"Red sanctum. In the offhand it highlights nearby monsters; each highlighted kill raises your Strength, in a chain."
 	]
@@ -2156,7 +2219,7 @@
 	quest.17BD20C5A159AD63.title: "Wired Charger"
 	quest.17F57A99DDB15ECB.quest_desc: [
 		"&71 × Stellarite Ingot + 100 mB Plasma → 1 × Stellarite Plate (6000 FE/t) · 10 s&r"
-		"&6Used for&r: Stellar Forge, Stellar Casing, Stellarite gear."
+		"&6Used for&r: Stellar Forge, Stellar Casing, Lure: The Dead Star, Stellarite gear."
 	]
 	quest.17F57A99DDB15ECB.title: "Stellarite Plate"
 	quest.18045B1042B3949F.quest_desc: [
@@ -2188,7 +2251,7 @@
 	quest.1840F940510D991D.title: "Boundaries"
 	quest.18557A9151FC6104.quest_desc: [
 		"&71 × Carburized Steel Ingot + 1 × Plate Die (not consumed) + 100 mB Steam → 1 × Carburized Steel Plate · 3 s&r"
-		"&6Used for&r: Rolling Mill, Steelworks, Coil Winder, controllers (Distillation Column, Steelworks, Steam Turbine, Arc Furnace…), Carburized Steel Casing, NASA Workbench (Ad Astra), next-tier hatches."
+		"&6Used for&r: Rolling Mill, Steelworks, Coil Winder, controllers (Distillation Column, Steelworks, Steam Turbine, Arc Furnace…), Carburized Steel Casing, NASA Workbench (Ad Astra), Lure: The Foreman."
 	]
 	quest.18557A9151FC6104.title: "Carburized Steel Plate"
 	quest.1858C89B3DDFDCC9.quest_desc: [
@@ -2374,8 +2437,8 @@
 	]
 	quest.1A57DF91AC619271.title: "Pressure Chamber"
 	quest.1A597E992B121C81.quest_desc: [
-		"&74 × Processor + 1 × Electrical Module + 1 × Chemical Module + 4 × Carbon Fiber → 1 × Logic Module (1200 FE/t) · 20 s&r"
-		"&6Used for&r: Stellar Forge, Stellar Incubator, controllers (Linear Accelerator, Plasma Chamber)."
+		"&74 × Processor + 1 × Electrical Module + 1 × Chemical Module + 4 × Carbon Fiber + 1 × Computing Unit + 1 × Archmage Seal → 1 × Logic Module (1200 FE/t) · 20 s&r"
+		"&6Used for&r: Chip Foundry, Stellar Forge, Stellar Incubator, controllers (Linear Accelerator, Plasma Chamber)."
 	]
 	quest.1A597E992B121C81.title: "Logic Module"
 	quest.1A5C03AC03F4F6C2.quest_desc: [
@@ -2387,6 +2450,16 @@
 		"Green sanctum. It grows crops around you and heals your allies and pets, curing poison and wither."
 	]
 	quest.1A7991383F2E9F7B.title: "Essence of Life"
+	quest.1A814DD2E5BFA2BC.quest_desc: [
+		"This chapter's \"Logic Module\" needs one. The line does not make it: it comes &6from another mod, your pick&r."
+		"In the crafting grid, with one \"Polymer Sheet\":"
+		"&7• 2 × Elite Control Circuit (Mekanism)&r"
+		"&7• 4 × Engineering Processor (AE2)&r"
+		"&7• 2 × Vibrant Crystal (Ender IO)&r"
+		"&7• 2 × Digital Circuit (Modern Industrialization)&r"
+		"One route is enough. Take the mod you already started, or use this as a reason to open one: each mod has its tab."
+	]
+	quest.1A814DD2E5BFA2BC.title: "Computing Unit"
 	quest.1A944B9F8586CBEB.quest_desc: [
 		"At the centre of the ancient city stands a large reinforced deepslate frame. Use a Heart of the Deep on it: the &5Otherside&r portal opens."
 		"The Otherside is a sculk world below the bedrock, with no sun. Bring torches and building blocks."
@@ -2808,7 +2881,8 @@
 		"&6Controller&r: four \"Cleanroom Casing\" in the corners, \"Heart of the Deep\" in the middle, and around it: Carbon Fiber, Processor."
 		"&6Power&r: it needs an energy input hatch."
 		"&78 × Silicon Wafer + 12 × Redstone + 1 × Gold Ingot + 500 mB Resin → 10 × Etched Chip (1200 FE/t) · 30 s&r"
-		"&74 × Processor + 1 × Electrical Module + 1 × Chemical Module + 4 × Carbon Fiber → 1 × Logic Module (1200 FE/t) · 20 s&r"
+		"&74 × Processor + 1 × Electrical Module + 1 × Chemical Module + 4 × Carbon Fiber + 1 × Computing Unit + 1 × Archmage Seal → 1 × Logic Module (1200 FE/t) · 20 s&r"
+		"&71 × Logic Module + 8 × Processor + 4 × Electric Motor + 1 × Clockmaker's Optic → 1 × Telemanipulator Glove (1200 FE/t) · 40 s&r"
 	]
 	quest.1FE06F62138BE149.title: "Chip Foundry"
 	quest.1FED42E25A4DDAF2.quest_desc: [
@@ -2831,6 +2905,14 @@
 		"Higher-tier seeds give more experience."
 	]
 	quest.202E15083059A6D6.title: "The Trainer"
+	quest.203BB8510FCB2A01.quest_desc: [
+		"The line feeds the other mods: these machines now need a part from this chapter."
+		"The recipe keeps its shape, one ingredient changes (JEI shows the right version):"
+		"&7• Quantum Ring (AE2) ← Processor&r"
+		"&7• Machine Core V (Oritech) ← Processor&r"
+		"&7• Turbo Machine Hull (Modern Industrialization) ← Logic Module&r"
+	]
+	quest.203BB8510FCB2A01.title: "For the Other Mods"
 	quest.2041928F5A7AA386.quest_desc: [
 		"&6LPG&r is the lightest and most precious: it's what makes plastic. The other fuels burn in the liquid compressor."
 		"The thermopneumatic plant can crack heavy fuels into lighter ones: diesel to kerosene, kerosene to gasoline, gasoline to LPG."
@@ -3001,6 +3083,16 @@
 		"Nothing essential here, but the \"Sculk Slayer\" advancement asks you to beat them all."
 	]
 	quest.222EF5C4707A9651.title: "Otherside Wildlife"
+	quest.222FF4B468C228A8.quest_desc: [
+		"This chapter's \"Mechanical Module\" needs one. The line does not make it: it comes &6from another mod, your pick&r."
+		"In the crafting grid, with one \"Cast Iron Plate\":"
+		"&7• 4 × Source Gem (Ars Nouveau)&r"
+		"&7• 2 × Infused Iron (Nature's Aura)&r"
+		"&7• 8 × Otherstone (Occultism)&r"
+		"&7• 2 × Hallowed Gold Ingot (Malum)&r"
+		"This is the plant's share of magic. The \"Magic\" tabs explain each route from the start."
+	]
+	quest.222FF4B468C228A8.title: "Apprentice Seal"
 	quest.2244D399CEC1D883.quest_desc: [
 		"Like the painting, but sprayed straight on the wall, with no frame. A glow ink sac makes it glow."
 		"Tag your base, or a friend's while they are away."
@@ -3111,6 +3203,12 @@
 		"It has its own hold: a key opens the ship's inventory."
 	]
 	quest.23BFADF5DF72E199.title: "A First Ship"
+	quest.23F16122D0C66716.quest_desc: [
+		"&6The goal of the era.&r The chapter milestone only completes with it."
+		"In your inventory: you fly as in creative mode. A full tank lasts &6one hour of flight&r; refill it in the crafting grid with a naphtha bucket."
+		"&72 × Chemical Module + 8 × Carbon Fiber + 8 × Gasket + 1 × Refiner's Valve + 4000 mB Naphtha → 1 × Jetpack (240 FE/t) · 40 s&r"
+	]
+	quest.23F16122D0C66716.title: "Goal: Jetpack"
 	quest.23F54E2387A1D723.quest_desc: [
 		"A book and a refined soulstone. The mod's research journal, with every recipe and the spirits each creature gives."
 		"Keep it safe: later on, it turns into a far more unsettling version."
@@ -3510,6 +3608,11 @@
 		"You need at least an item input, a fluid output and an energy input hatch. Check the shape with the wrench."
 	]
 	quest.292CA1CF858A0869.title: "Oil Drilling Rig"
+	quest.293A7913D0658647.quest_desc: [
+		"The endgame payoff: an &6infinite&r source. Each creative item needs a dead star shard, so one fight."
+		"&71 × Vibrant Capacitor Bank (Ender IO) + 4 × Stellar Module + 16 × Stellarite Plate + 1 × Dead Star Shard → 1 × Creative Power Source (Ender IO) (12000 FE/t) · 60 s&r"
+	]
+	quest.293A7913D0658647.title: "Creative Power Source (Ender IO)"
 	quest.293CFE7A70114FE5.quest_desc: [
 		"A relay that connects chests which are not touching the main group to the controller."
 		"The storage tool is used to make these links and tweak the connected blocks."
@@ -3643,7 +3746,7 @@
 	quest.2AC5E0E4391D6E5E.quest_desc: [
 		"&74 × Pitch + 1000 mB Steam → 500 mB Lubricant + 1 × Carbon Fiber (160 FE/t) · 15 s&r"
 		"Light and very strong: composite casings, huge hatches and the whole composite gear line."
-		"&6Used for&r: Chip Foundry, controllers (Chip Foundry, Linear Accelerator, Plasma Chamber, Stellar Forge), Composite Casing, next-tier hatches, Composite gear, Carbon Fibre Strands (Oritech)."
+		"&6Used for&r: Refinery, Chip Foundry, controllers (Chip Foundry, Linear Accelerator, Plasma Chamber, Stellar Forge), Composite Casing, next-tier hatches, Composite gear, Carbon Fibre Strands (Oritech)."
 	]
 	quest.2AC5E0E4391D6E5E.title: "Carbon Fiber"
 	quest.2AD19BC0C52939BE.quest_desc: [
@@ -3696,9 +3799,9 @@
 	]
 	quest.2B5BD3E9C6341ADC.title: "Undead Wood"
 	quest.2B6B12771B0BB4B2.quest_desc: [
-		"&71 × Electric Motor + 2 × Cupralite Coil + 4 × Cupralite Plate + 1 × Mechanical Module + 500 mB Electrolyte → 1 × Electrical Module (80 FE/t) · 12 s&r"
+		"&71 × Electric Motor + 2 × Cupralite Coil + 4 × Cupralite Plate + 1 × Mechanical Module + 500 mB Electrolyte + 1 × Voltage Regulator + 1 × Adept Seal → 1 × Electrical Module (80 FE/t) · 12 s&r"
 		"Unlocks Mekanism (steel casing) and Applied Energistics 2 (controller). Plan for several."
-		"&6Used for&r: Refinery, Chip Foundry, Stellar Incubator, controllers (Cracker, Chemical Reactor, Autoclave, Extruder…), Steel Casing (Mekanism), ME Controller (AE2)."
+		"&6Used for&r: Electromechanical Workshop, Refinery, Chip Foundry, Stellar Incubator, controllers (Cracker, Chemical Reactor, Autoclave, Extruder…), Steel Casing (Mekanism), ME Controller (AE2)."
 	]
 	quest.2B6B12771B0BB4B2.title: "Electrical Module"
 	quest.2B6E8DEDF82E3034.quest_desc: [
@@ -3893,6 +3996,16 @@
 		"It is used for rice dishes and later for Brewin' and Chewin' rice wine."
 	]
 	quest.2D8FF6658FB54246.title: "Rice"
+	quest.2DAC8B7DE375628F.quest_desc: [
+		"This chapter's \"Chemical Module\" needs one. The line does not make it: it comes &6from another mod, your pick&r."
+		"In the crafting grid, with one \"Cupralite Plate\":"
+		"&7• 2 × Iesnium Ingot (Occultism)&r"
+		"&7• 2 × Tainted Gold (Nature's Aura)&r"
+		"&7• 2 × Manipulation Essence (Ars Nouveau)&r"
+		"&7• 2 × Dark Power Gem (EvilCraft)&r"
+		"This is the plant's share of magic. The \"Magic\" tabs explain each route from the start."
+	]
+	quest.2DAC8B7DE375628F.title: "Master Seal"
 	quest.2DB5129F6B36BFCF.quest_desc: [
 		"Ore + hydrogen chloride = four &6shards&r. Shards to the purification chamber (clumps), then the rest of the ×3 chain."
 		"Crafted from a purification chamber and an elite circuit. Time to build a real line with transporters instead of carrying everything by hand."
@@ -3936,6 +4049,12 @@
 		"It doesn't wear out: a one-time purchase."
 	]
 	quest.2E62BC53ACD86048.title: "Mortar and Pestle"
+	quest.2E79B9B2AD35B973.quest_desc: [
+		"A boss you will find nowhere else: it only comes when called."
+		"It spits lava and crushes everything. Fire resistance is mandatory; summon it far from your base."
+		"It drops 4 \"Refiner's Valve\". One is enough for the era item; the rest is for your teammates."
+	]
+	quest.2E79B9B2AD35B973.title: "The Refiner"
 	quest.2E7AE81AAF5A12C1.quest_desc: [
 		"Right-click a placed controller with the blueprint in hand: the structure appears as a full-size hologram."
 		"The controller screen can also place the blocks for you if you carry them."
@@ -4206,7 +4325,7 @@
 	quest.31FC082A1512DB2A.title: "Biofuel Generator"
 	quest.31FFAB0BB61E4DB5.quest_desc: [
 		"&71 × Silicon Wafer + 2 × Redstone + 2 × Gold Nugget + 100 mB Resin → 1 × Etched Chip (500 FE/t) · 15 s&r"
-		"&6Used for&r: Precision Assembler, controllers (Precision Assembler)."
+		"&6Used for&r: Precision Assembler, controllers (Precision Assembler), Lure: The Clockmaker."
 	]
 	quest.31FFAB0BB61E4DB5.title: "Etched Chip"
 	quest.321160503FE15D7D.quest_desc: [
@@ -4236,7 +4355,7 @@
 	quest.32563148AF7982EA.title: "Pulverizer"
 	quest.32619A2013A7E6ED.quest_desc: [
 		"&72 × Cupralite Coil + 2 × Carburized Steel Plate + 1 × Carburized Steel Gear → 1 × Electric Motor (40 FE/t) · 8 s&r"
-		"&6Used for&r: Electromechanical Workshop, controllers (Electromechanical Workshop, Extruder)."
+		"&6Used for&r: Electromechanical Workshop, Chip Foundry, controllers (Electromechanical Workshop, Extruder)."
 	]
 	quest.32619A2013A7E6ED.title: "Electric Motor"
 	quest.326D70FD87D7833F.quest_desc: [
@@ -4428,7 +4547,7 @@
 	]
 	quest.35333AF3B9A3520F.title: "Prismatic Cobweb"
 	quest.353C5B3933B3511B.quest_desc: [
-		"A chicken of this pack. In the crafting grid, shapeless: one \"Lapis Chicken\" and eight \"Source Gem\". Tier 4."
+		"A chicken of this pack. In the crafting grid, shapeless: one \"Lapis Chicken\" and eight \"Source Gem (Ars Nouveau)\". Tier 4."
 		"Two of these chickens in the breeder give a third one."
 	]
 	quest.353C5B3933B3511B.title: "Source Chicken"
@@ -4631,6 +4750,16 @@
 		"This is the tier for Tyr armor."
 	]
 	quest.371541F7E782CD6E.title: "Tier 4"
+	quest.371707A02F9F52DE.quest_desc: [
+		"This chapter's \"Stellar Module\" needs one. The line does not make it: it comes &6from another mod, your pick&r."
+		"In the crafting grid, with one \"Carbon Fiber\":"
+		"&7• 1 × Dark Nether Star (Forbidden & Arcanus)&r"
+		"&7• 2 × Ingot of the Depths (Nature's Aura)&r"
+		"&7• 2 × Eclipse Alloy Ingot (Just Dire Things)&r"
+		"&7• 1 × Garmonbozia (EvilCraft)&r"
+		"This is the plant's share of magic. The \"Magic\" tabs explain each route from the start."
+	]
+	quest.371707A02F9F52DE.title: "Celestial Seal"
 	quest.371AABD38A175F00.quest_desc: [
 		"A water-filled tank, blaze burners under it and a steam engine on its side: a huge rotation source."
 		"Look at the tank with goggles: it shows the boiler level and what is lacking (water, heat or size)."
@@ -4688,6 +4817,12 @@
 		"To get Bookwyrm charms, augment a Ritual of Awakening with books and quills."
 	]
 	quest.37C61A7F73C802D2.title: "Storage Lectern"
+	quest.37DA6D4F93261EAE.quest_desc: [
+		"A boss you will find nowhere else: it only comes when called."
+		"It fires arrow volleys and leaps. A shield and some pillars to hide behind make the difference."
+		"It drops 4 \"Foreman's Whistle\". One is enough for the era item; the rest is for your teammates."
+	]
+	quest.37DA6D4F93261EAE.title: "The Foreman"
 	quest.37F42EF9A1C66513.quest_desc: [
 		"Pulverize ender pearls (or end stone) to get &6Enderic Compound&r, then assemble it with adamant and carbon fibre."
 		"The lens is the heart of the laser arm and of several generators and addons."
@@ -4829,7 +4964,8 @@
 		"&6Controller&r: four \"Cupralite Casing\" in the corners, \"Ignitium Ingot\" in the middle, and around it: Polymer Sheet, Gasket."
 		"&6Power&r: it needs an energy input hatch."
 		"&74000 mB Tar + 2000 mB Steam → 2000 mB Naphtha + 1000 mB Lubricant + 4 × Pitch (240 FE/t) · 20 s&r"
-		"&74 × Polymer Sheet + 4 × Gasket + 2 × Insulated Cable + 1 × Electrical Module + 500 mB Lubricant → 1 × Chemical Module (240 FE/t) · 15 s&r"
+		"&74 × Polymer Sheet + 4 × Gasket + 2 × Insulated Cable + 1 × Electrical Module + 500 mB Lubricant + 1 × Control Board + 1 × Master Seal → 1 × Chemical Module (240 FE/t) · 15 s&r"
+		"&72 × Chemical Module + 8 × Carbon Fiber + 8 × Gasket + 1 × Refiner's Valve + 4000 mB Naphtha → 1 × Jetpack (240 FE/t) · 40 s&r"
 	]
 	quest.3956774DCC5CC4AC.title: "Refinery"
 	quest.3977C8DC34205658.quest_desc: [
@@ -4865,6 +5001,17 @@
 		"Like cables, you upgrade it with the next alloy."
 	]
 	quest.39D2174AF7AEB0CA.title: "Energy Cube"
+	quest.39D34AA03E47B434.quest_desc: [
+		"The line feeds the other mods: these machines now need a part from this chapter."
+		"The recipe keeps its shape, one ingredient changes (JEI shows the right version):"
+		"&7• Generator Block (Immersive Engineering) ← Cupralite Plate&r"
+		"&7• Machine Core III (Oritech) ← Cupralite Wire&r"
+		"&7• Molecular Assembler (AE2) ← Cupralite Plate&r"
+		"&7• Empowerer (Actually Additions) ← Cupralite Coil&r"
+		"&7• Salvaging Table (Apotheosis) ← Cupralite Ingot&r"
+		"&7• Basic Machine Hull (Modern Industrialization) ← Cupralite Coil&r"
+	]
+	quest.39D34AA03E47B434.title: "For the Other Mods"
 	quest.39D4B8BF47412260.quest_desc: [
 		"Placed under a crop with power and water (lava for nether plants), it speeds up its growth."
 		"With a few drops of ether, the crop grows much faster and replants itself. Its recipe needs fertilizer from the composter."
@@ -5039,6 +5186,12 @@
 		"You need a very balanced table: plan stability shelves to keep Quanta in check."
 	]
 	quest.3BA8DB6B1D7872E0.title: "Library of Alexandria"
+	quest.3BB7DE8878A820C2.quest_desc: [
+		"A boss you will find nowhere else: it only comes when called."
+		"It slams the ground and raises the dead. Back off when it lifts its arms, and fight in daylight, in the open."
+		"It drops 4 \"Cast Iron Heart\". One is enough for the era item; the rest is for your teammates."
+	]
+	quest.3BB7DE8878A820C2.title: "The Smelter"
 	quest.3BC9C6F85E83C781.quest_desc: [
 		"Linked to an inventory with the phantom connector, it acts as that inventory from afar: what goes into the phantomface lands in the linked chest."
 		"It is not long-distance transport: range is short, but a booster on top extends it."
@@ -5182,6 +5335,12 @@
 		"Farmer + press + barrel + generator: a power plant that runs itself."
 	]
 	quest.3D5E07FFF26F3F7B.title: "Oil Generator"
+	quest.3D675666ECD7376D.quest_desc: [
+		"Four \"Stellarite Plate\" around a bait (Eye of Ender) in the crafting grid."
+		"&6Right-click&r: The Dead Star appears five blocks in front of you. The lure is used up; you can craft as many as you like."
+		"Pick flat, open ground, far from your machines, and come geared up."
+	]
+	quest.3D675666ECD7376D.title: "Lure: The Dead Star"
 	quest.3D73D5C808A620E8.quest_desc: [
 		"Template + main material (three ingots or gems here) at the crafting table: you get the head. It carries most of the stats."
 		"Iron or copper make a fine start. Compare traits before you decide."
@@ -5549,6 +5708,12 @@
 		"Every processor uses one printed silicon: it's often what runs short."
 	]
 	quest.42B25530E19D6CAB.title: "Printed Silicon"
+	quest.42C8E24AC6C4C2DA.quest_desc: [
+		"&6The goal of the era.&r The chapter milestone only completes with it."
+		"A pickaxe that mines in &63×3&r. Sneak to break a single block."
+		"&716 × Cast Iron Ingot + 4 × Cast Iron Rod + 1 × Cast Iron Heart → 1 × Smelter's Sledge · 20 s&r"
+	]
+	quest.42C8E24AC6C4C2DA.title: "Goal: Smelter's Sledge"
 	quest.42EE43FA4A26B879.quest_desc: [
 		"Gravel, sand and clay make a composite, which smelts into conduit binder. It wraps every conduit and a few travel blocks."
 		"Make a big batch at once: you will use a lot."
@@ -5569,6 +5734,16 @@
 		"With Amplify twice it hits harder than a diamond sword, and at range."
 	]
 	quest.42FB334AF9995F34.title: "Glyph: Harm"
+	quest.43303F66C840107D.quest_desc: [
+		"This chapter's \"Logic Module\" needs one. The line does not make it: it comes &6from another mod, your pick&r."
+		"In the crafting grid, with one \"Polymer Sheet\":"
+		"&7• 2 × Deorum Ingot (Forbidden & Arcanus)&r"
+		"&7• 2 × Ingot of the Skies (Nature's Aura)&r"
+		"&7• 2 × Malignant Pewter Ingot (Malum)&r"
+		"&7• 2 × Conjuration Essence (Ars Nouveau)&r"
+		"This is the plant's share of magic. The \"Magic\" tabs explain each route from the start."
+	]
+	quest.43303F66C840107D.title: "Archmage Seal"
 	quest.4333906C20FCD0D8.quest_desc: [
 		"The biggest of the hounds, rare and tough. It drops its fang, a hunting trophy."
 		"It never comes alone: take out the small ones first."
@@ -5713,9 +5888,9 @@
 	]
 	quest.45153033FDDFE93F.title: "Crystal Heart"
 	quest.4527C5FE894CAFB0.quest_desc: [
-		"&74 × Stellarite Plate + 1 × Logic Module + 4 × Exotic Matter + 2000 mB Plasma → 1 × Stellar Module (12000 FE/t) · 40 s&r"
+		"&74 × Stellarite Plate + 1 × Logic Module + 4 × Exotic Matter + 2000 mB Plasma + 1 × Reactor Core + 1 × Celestial Seal → 1 × Stellar Module (12000 FE/t) · 40 s&r"
 		"Eight for the Egg, two for the incubator controller, one for the chestplate that makes you fly, one for the ultimate parallel hatch."
-		"&6Used for&r: Stellar Incubator, controllers (Stellar Incubator), Stellarite gear."
+		"&6Used for&r: Stellar Forge, Stellar Incubator, controllers (Stellar Incubator), Stellarite gear."
 	]
 	quest.4527C5FE894CAFB0.title: "Stellar Module"
 	quest.45375C2A6A1BFFE5.quest_desc: [
@@ -5795,6 +5970,12 @@
 		"The nukes need plutonium, deuterium and tritium: this is where your nuclear line pays off."
 	]
 	quest.45E91816D61E8434.title: "Singularity"
+	quest.45ED9FFF3C7A79B3.quest_desc: [
+		"A boss you will find nowhere else: it only comes when called."
+		"The last guardian. It teleports, punches and opens rifts: stellarite armor and flight are not too much."
+		"It drops 6 \"Dead Star Shard\". One is enough for the era item; the rest is for your teammates."
+	]
+	quest.45ED9FFF3C7A79B3.title: "The Dead Star"
 	quest.465AB5CCE0E1CE11.quest_desc: [
 		"This stockpile proves the chapter runs on its own. If you filled it by hand, the next chapter will hurt: automate first."
 		"The next chapter opens here."
@@ -5905,6 +6086,15 @@
 		"It also makes blaze gold, azure electrum, tyrian steel and high carbon steel."
 	]
 	quest.47D0C6F6095FAA5F.title: "Alloy Forge"
+	quest.47E6000C3B32A090.quest_desc: [
+		"This chapter's \"Mechanical Module\" needs one. The line does not make it: it comes &6from another mod, your pick&r."
+		"In the crafting grid, with one \"Cast Iron Plate\":"
+		"&7• 1 × Precision Mechanism (Create)&r"
+		"&7• 2 × Steel Mechanical Component (Immersive Engineering)&r"
+		"&7• 2 × Advanced Coil (Actually Additions)&r"
+		"One route is enough. Take the mod you already started, or use this as a reason to open one: each mod has its tab."
+	]
+	quest.47E6000C3B32A090.title: "Workshop Mechanism"
 	quest.4800BFF17C03EA4F.quest_desc: [
 		"Before touching uranium, suit up. Radioactive leaks poison people and the surrounding area for a long time."
 		"Keep a &6Geiger counter&r handy, and never break a tank holding nuclear waste."
@@ -6286,7 +6476,7 @@
 	quest.4C42A790F19DC3E6.title: "XP Chicken"
 	quest.4C432493AE6A9F29.quest_desc: [
 		"&71 × Cupralite Ingot + 1 × Plate Die (not consumed) → 1 × Cupralite Plate (30 FE/t) · 3 s&r"
-		"&6Used for&r: Electromechanical Workshop, controllers (Electrolysis Cell, Electromechanical Workshop, Cracker, Chemical Reactor…), Cupralite Casing, Energizing Orb (Powah), next-tier hatches, Cupralite gear."
+		"&6Used for&r: Electromechanical Workshop, controllers (Electrolysis Cell, Electromechanical Workshop, Cracker, Chemical Reactor…), Cupralite Casing, Energizing Orb (Powah), Lure: The Breaker, next-tier hatches, Cupralite gear."
 	]
 	quest.4C432493AE6A9F29.title: "Cupralite Plate"
 	quest.4C4774045C9E56E4.quest_desc: [
@@ -6442,6 +6632,11 @@
 		"It needs a lot of steel: build it once your blast furnace runs non-stop."
 	]
 	quest.4E01835330D6DC24.title: "Steam Quarry"
+	quest.4E0AFD604DE5AAE5.quest_desc: [
+		"The endgame payoff: an &6infinite&r source. Each creative item needs a dead star shard, so one fight."
+		"&71 × Dense Energy Cell (AE2) + 4 × Stellar Module + 16 × Stellarite Plate + 1 × Dead Star Shard → 1 × Creative Energy Cell (AE2) (12000 FE/t) · 60 s&r"
+	]
+	quest.4E0AFD604DE5AAE5.title: "Creative Energy Cell (AE2)"
 	quest.4E194CB332BADCE8.quest_desc: [
 		"Holystone enchanted at the altar: eat it for a regeneration effect."
 		"Cheap and very useful during dungeon fights."
@@ -6576,6 +6771,13 @@
 		"Iron and sticks. Kill pigs, cows or sheep with it to harvest &6tallow&r."
 	]
 	quest.4FA606839B06B5F3.title: "Butcher Knife"
+	quest.4FAB79A4E69DF0A0.quest_desc: [
+		"The line feeds the other mods: these machines now need a part from this chapter."
+		"The recipe keeps its shape, one ingredient changes (JEI shows the right version):"
+		"&7• Machine Core VII (Oritech) ← Stellarite Ingot&r"
+		"&7• Quantum Machine Hull (Modern Industrialization) ← Stellar Module&r"
+	]
+	quest.4FAB79A4E69DF0A0.title: "For the Other Mods"
 	quest.4FB87634E41CC1E9.quest_desc: [
 		"Behind the Door of Seal, the &6Cursed Tombstone&r calls Maledictus, a ghostly warrior who flies, dives and rains phantom halberds."
 		"If the tomb says its power is still weak, the prison isn't ready: explore it to the end. Keep moving, his ground attacks are telegraphed."
@@ -6645,7 +6847,11 @@
 		"&6Power&r: it needs an energy input hatch."
 		"&71000 mB Plasma + 1 × Netherite Ingot + 1 × Processor → 2 × Stellarite Ingot (12000 FE/t) · 30 s&r"
 		"&71 × Stellarite Ingot + 100 mB Plasma → 1 × Stellarite Plate (6000 FE/t) · 10 s&r"
-		"&74 × Stellarite Plate + 1 × Logic Module + 4 × Exotic Matter + 2000 mB Plasma → 1 × Stellar Module (12000 FE/t) · 40 s&r"
+		"&74 × Stellarite Plate + 1 × Logic Module + 4 × Exotic Matter + 2000 mB Plasma + 1 × Reactor Core + 1 × Celestial Seal → 1 × Stellar Module (12000 FE/t) · 40 s&r"
+		"&71 × Nitro Energy Cell (Powah) + 4 × Stellar Module + 16 × Stellarite Plate + 1 × Dead Star Shard → 1 × Creative Energy Cell (Powah) (12000 FE/t) · 60 s&r"
+		"&71 × Dense Energy Cell (AE2) + 4 × Stellar Module + 16 × Stellarite Plate + 1 × Dead Star Shard → 1 × Creative Energy Cell (AE2) (12000 FE/t) · 60 s&r"
+		"&71 × Vibrant Capacitor Bank (Ender IO) + 4 × Stellar Module + 16 × Stellarite Plate + 1 × Dead Star Shard → 1 × Creative Power Source (Ender IO) (12000 FE/t) · 60 s&r"
+		"&71 × Ultimate Fluid Tank (Mekanism) + 4 × Stellar Module + 16 × Stellarite Plate + 1 × Dead Star Shard → 1 × Creative Fluid Tank (Mekanism) (12000 FE/t) · 60 s&r"
 	]
 	quest.509CDEFF8B336568.title: "Stellar Forge"
 	quest.50AE540643FCDFAE.quest_desc: [
@@ -6833,6 +7039,12 @@
 		"Size: 3 wide, 4 tall, 3 deep."
 	]
 	quest.52EE47F4DC545577.title: "Site: Converter"
+	quest.530FC8520564E5F4.quest_desc: [
+		"Four \"Carburized Steel Plate\" around a bait (Bone) in the crafting grid."
+		"&6Right-click&r: The Foreman appears five blocks in front of you. The lure is used up; you can craft as many as you like."
+		"Pick flat, open ground, far from your machines, and come geared up."
+	]
+	quest.530FC8520564E5F4.title: "Lure: The Foreman"
 	quest.531F21CB263A2E85.quest_desc: [
 		"An iron ingot on a stick. Right-click with the &6chisel&r: it opens a list of variants for the block you hold (bricks, tiles, patterns) and swaps them one for one, at no cost."
 		"Many variants have a \"connecting\" version whose texture joins up with its neighbors."
@@ -7184,6 +7396,12 @@
 		"The recipes are in JEI, on the controller."
 	]
 	quest.5802D4C38FD2DE63.title: "Arc Furnace: for other mods"
+	quest.5807D2BC17770454.quest_desc: [
+		"Four \"Cast Iron Plate\" around a bait (Rotten Flesh) in the crafting grid."
+		"&6Right-click&r: The Smelter appears five blocks in front of you. The lure is used up; you can craft as many as you like."
+		"Pick flat, open ground, far from your machines, and come geared up."
+	]
+	quest.5807D2BC17770454.title: "Lure: The Smelter"
 	quest.581D140E2749856B.quest_desc: [
 		"Placed on a face like any hatch, it runs &6several recipes at once&r in the same machine, as long as inputs and power keep up. It needs a \"Mechanical Module\"."
 		"It is the best way to speed up a slow machine without building ten copies of it."
@@ -7273,7 +7491,7 @@
 	quest.59391F06E91AACA4.title: "Cthonic Gold"
 	quest.596F6E30261FCA66.quest_desc: [
 		"&71 × Cast Iron Ingot + 1 × Plate Die (not consumed) → 1 × Cast Iron Plate · 3 s&r"
-		"&6Used for&r: Trip Hammer, controllers (Hot-Blast Furnace, Coke Oven, Tube Boiler, Converter), Cast Iron Casing, Machine Core (Oritech), next-tier hatches, Cast Iron gear."
+		"&6Used for&r: Trip Hammer, controllers (Hot-Blast Furnace, Coke Oven, Tube Boiler, Converter), Cast Iron Casing, Machine Core (Oritech), Lure: The Smelter, next-tier hatches, Cast Iron gear."
 	]
 	quest.596F6E30261FCA66.title: "Cast Iron Plate"
 	quest.599C56126869A6C0.quest_desc: [
@@ -7722,6 +7940,14 @@
 		"It burns seeds, plants and food. The more different kinds you mix, the more it makes."
 	]
 	quest.5E71DB5D8A67121E.title: "Bio Reactor"
+	quest.5E73E8364E22F3CF.quest_desc: [
+		"The line feeds the other mods: these machines now need a part from this chapter."
+		"The recipe keeps its shape, one ingredient changes (JEI shows the right version):"
+		"&7• Machine Core IV (Oritech) ← Polymer Sheet&r"
+		"&7• Teleporter Frame (Mekanism) ← Carbon Fiber&r"
+		"&7• Advanced Machine Hull (Modern Industrialization) ← Chemical Module&r"
+	]
+	quest.5E73E8364E22F3CF.title: "For the Other Mods"
 	quest.5E78B5565925F910.quest_desc: [
 		"An ME drive that takes many more cells, still for a single channel."
 		"It's made in the crystal assembler from a regular drive."
@@ -8370,6 +8596,18 @@
 		"Twisted rock gives more offensive runes. Pick according to your role in the group."
 	]
 	quest.66CDE9898477EBAE.title: "A First Rune"
+	quest.66CFAF0139578F6B.quest_desc: [
+		"The line feeds the other mods: these machines now need a part from this chapter."
+		"The recipe keeps its shape, one ingredient changes (JEI shows the right version):"
+		"&7• Mechanical Press (Create) ← Cast Iron Gear&r"
+		"&7• Atomic Reconstructor (Actually Additions) ← Cast Iron Plate&r"
+		"&7• Calcination Oven (Theurgy) ← Cast Iron Plate&r"
+		"&7• Arcane Anvil (Iron's Spells) ← Cast Iron Plate&r"
+		"&7• Machine Frame (RFTools) ← Cast Iron Plate&r"
+		"&7• Squeezer (Integrated Dynamics) ← Cast Iron Rod&r"
+		"&7• Blood Infuser (EvilCraft) ← Firebricks&r"
+	]
+	quest.66CFAF0139578F6B.title: "For the Other Mods"
 	quest.66F356DA49BFB251.quest_desc: [
 		"A very tall column that draws lubricant and carbon fiber out of pitch."
 		"&6Controller&r: four \"Cupralite Casing\" in the corners, \"Electrical Module\" in the middle, and around it: Cupralite Plate, Gasket."
@@ -8557,6 +8795,12 @@
 		"The rider flute (villages and caves) stores your mount and calls it back anywhere."
 	]
 	quest.692FF869A72FC375.title: "Chef's Hat"
+	quest.69402BC9BBF2363E.quest_desc: [
+		"Four \"Etched Chip\" around a bait (Clock) in the crafting grid."
+		"&6Right-click&r: The Clockmaker appears five blocks in front of you. The lure is used up; you can craft as many as you like."
+		"Pick flat, open ground, far from your machines, and come geared up."
+	]
+	quest.69402BC9BBF2363E.title: "Lure: The Clockmaker"
 	quest.695C1C3BB34CDA4B.quest_desc: [
 		"An extra access point to the same controller, to place elsewhere in the wall."
 		"Useful to connect several machines or pipes to a single stock."
@@ -8610,6 +8854,16 @@
 		"So you already need some ancient debris: see \"The World\" tab."
 	]
 	quest.6A24FF594BA1F405.title: "Eye of Monstrous"
+	quest.6A2A4611C6AABFE9.quest_desc: [
+		"This chapter's \"Electrical Module\" needs one. The line does not make it: it comes &6from another mod, your pick&r."
+		"In the crafting grid, with one \"Carburized Steel Plate\":"
+		"&7• 4 × Infused Alloy (Mekanism)&r"
+		"&7• 2 × MV Wire Coil (Immersive Engineering)&r"
+		"&7• 4 × Conductive Alloy Ingot (Ender IO)&r"
+		"&7• 4 × Electron Tube (Create)&r"
+		"One route is enough. Take the mod you already started, or use this as a reason to open one: each mod has its tab."
+	]
+	quest.6A2A4611C6AABFE9.title: "Voltage Regulator"
 	quest.6A2D736ECDF3B157.quest_desc: [
 		"Four fins per rocket. They're used at every tier: make a few extra."
 	]
@@ -8966,6 +9220,12 @@
 		"The golem harvests amethyst and grows the buds around its home: free amethyst for your gems."
 	]
 	quest.6E9B1B4A17DFCA6E.title: "Ritual of Awakening"
+	quest.6EA59A550F7C1405.quest_desc: [
+		"A boss you will find nowhere else: it only comes when called."
+		"Its armor stops everything from the front. Dodge the axe swing, then hit it &6in the back&r while it is stuck."
+		"It drops 4 \"Giant Fuse\". One is enough for the era item; the rest is for your teammates."
+	]
+	quest.6EA59A550F7C1405.title: "The Breaker"
 	quest.6EABA56B6629073D.quest_desc: [
 		"Tanks stack and merge into one large volume. They also act as the boiler for steam engines."
 		"Use the wrench to change the gauge display."
@@ -8985,6 +9245,16 @@
 		"Ender pearl + blaze powder. Thrown, the eye flies toward the nearest stronghold. You need up to twelve to fill the portal, plus the ones that break on the way."
 	]
 	quest.6F2B3FFE12FAED01.title: "Eyes of Ender"
+	quest.6F2B512115299DCF.quest_desc: [
+		"This chapter's \"Chemical Module\" needs one. The line does not make it: it comes &6from another mod, your pick&r."
+		"In the crafting grid, with one \"Cupralite Plate\":"
+		"&7• 1 × Printed Circuit Board (PneumaticCraft)&r"
+		"&7• 2 × Electronic Circuit (Modern Industrialization)&r"
+		"&7• 2 × Niotic Crystal (Powah)&r"
+		"&7• 2 × Adamant Ingot (Oritech)&r"
+		"One route is enough. Take the mod you already started, or use this as a reason to open one: each mod has its tab."
+	]
+	quest.6F2B512115299DCF.title: "Control Board"
 	quest.6F3F20AF2BC3CEBF.quest_desc: [
 		"Stone, logs, infused iron and the Tokens of Fear and Sorrow. Surround the &6Offering Table&r with flowers as shown in the book."
 		"Put the offering in the table's bowl, then throw a Spirit of Calling next to it: one lightning bolt later, the gods have answered."
@@ -9011,9 +9281,9 @@
 	]
 	quest.6F66A9F4A3D30C1A.title: "Purification Furnace"
 	quest.6F675A01415BA1A3.quest_desc: [
-		"&74 × Polymer Sheet + 4 × Gasket + 2 × Insulated Cable + 1 × Electrical Module + 500 mB Lubricant → 1 × Chemical Module (240 FE/t) · 15 s&r"
+		"&74 × Polymer Sheet + 4 × Gasket + 2 × Insulated Cable + 1 × Electrical Module + 500 mB Lubricant + 1 × Control Board + 1 × Master Seal → 1 × Chemical Module (240 FE/t) · 15 s&r"
 		"Unlocks Ad Astra (NASA workbench) and the whole silicon chapter."
-		"&6Used for&r: Chip Foundry, Stellar Incubator, controllers (Purification Furnace, Crystal Puller, Diamond Wire Saw, Photolithography Etcher…), NASA Workbench (Ad Astra)."
+		"&6Used for&r: Refinery, Chip Foundry, Stellar Incubator, controllers (Purification Furnace, Crystal Puller, Diamond Wire Saw, Photolithography Etcher…), NASA Workbench (Ad Astra)."
 	]
 	quest.6F675A01415BA1A3.title: "Chemical Module"
 	quest.6F69C1D4FD1B395E.quest_desc: [
@@ -9396,8 +9666,9 @@
 		"Centerpiece of the chapter. Makes steel in bulk and assembles mechanical modules. Its controller seals in the Lich's trophy."
 		"&6Controller&r: four \"Cast Iron Casing\" in the corners, \"Lich Trophy\" in the middle, and around it: Carburized Steel Plate, Carburized Steel Gear."
 		"&78 × Cast Iron Ingot + 1 × Calcite + 2000 mB Steam → 8 × Carburized Steel Ingot + 2 × Slag · 15 s&r"
-		"&72 × Carburized Steel Gear + 4 × Carburized Steel Plate + 4 × Cast Iron Rod + 1000 mB Steam → 1 × Mechanical Module · 10 s&r"
+		"&72 × Carburized Steel Gear + 4 × Carburized Steel Plate + 4 × Cast Iron Rod + 1000 mB Steam + 1 × Workshop Mechanism + 1 × Apprentice Seal → 1 × Mechanical Module · 10 s&r"
 		"&71 × Golden Sheet (Create) + 1 × Carburized Steel Gear + 2 × Cast Iron Rod + 500 mB Steam → 1 × Precision Mechanism (Create) · 8 s&r"
+		"&72 × Mechanical Module + 16 × Carburized Steel Plate + 8 × Carburized Steel Gear + 1 × Foreman's Whistle + 4000 mB Steam → 1 × Steam Exoskeleton · 30 s&r"
 	]
 	quest.7521B85AA3B2EFBE.title: "Steelworks"
 	quest.7522ED825ED93480.quest_desc: [
@@ -9575,7 +9846,7 @@
 		"&6Power&r: it needs an energy input hatch."
 		"&72 × Etched Chip + 2 × Insulated Cable + 1 × Polymer Sheet → 1 × Processor (500 FE/t) · 12 s&r"
 		"&71 × Etched Chip + 1 × Osmium Ingot + 2 × Redstone → 2 × Basic Control Circuit (Mekanism) (500 FE/t) · 8 s&r"
-		"&71 × Processor + 2 × Infused Alloy → 2 × Advanced Control Circuit (Mekanism) (500 FE/t) · 10 s&r"
+		"&71 × Processor + 2 × Infused Alloy (Mekanism) → 2 × Advanced Control Circuit (Mekanism) (500 FE/t) · 10 s&r"
 		"&71 × Processor + 2 × Reinforced Alloy → 2 × Elite Control Circuit (Mekanism) (500 FE/t) · 10 s&r"
 		"&71 × Processor + 2 × Atomic Alloy → 2 × Ultimate Control Circuit (Mekanism) (500 FE/t) · 10 s&r"
 	]
@@ -9685,6 +9956,17 @@
 		"The stronger the magnets, the better the efficiency."
 	]
 	quest.79AAFE74CAF962F4.title: "New Age Magnets"
+	quest.79AE75F1F76DF46A.quest_desc: [
+		"This chapter's \"Stellar Module\" needs one. The line does not make it: it comes &6from another mod, your pick&r."
+		"In the crafting grid, with one \"Carbon Fiber\":"
+		"&7• 4 × Calorite Ingot (Ad Astra)&r"
+		"&7• 2 × Nitro Crystal (Powah)&r"
+		"&7• 1 × Super AI Chip (Oritech)&r"
+		"&7• 4 × Polonium Pellet (Mekanism)&r"
+		"&7• 1 × Singularity (AE2)&r"
+		"One route is enough. Take the mod you already started, or use this as a reason to open one: each mod has its tab."
+	]
+	quest.79AE75F1F76DF46A.title: "Reactor Core"
 	quest.79B619004109E93B.quest_desc: [
 		"A chicken of this pack. In the crafting grid, shapeless: one \"Iron Chicken\" and eight \"Raw Froststeel\". Tier 5."
 		"Two of these chickens in the breeder give a third one."
@@ -9775,9 +10057,9 @@
 	]
 	quest.7A9E64B4FE3181D0.title: "Always in Stock"
 	quest.7AA35662FBB3D610.quest_desc: [
-		"&72 × Carburized Steel Gear + 4 × Carburized Steel Plate + 4 × Cast Iron Rod + 1000 mB Steam → 1 × Mechanical Module · 10 s&r"
+		"&72 × Carburized Steel Gear + 4 × Carburized Steel Plate + 4 × Cast Iron Rod + 1000 mB Steam + 1 × Workshop Mechanism + 1 × Apprentice Seal → 1 × Mechanical Module · 10 s&r"
 		"The first module. It goes into the chapter 3 controllers and the first parallel hatch."
-		"&6Used for&r: Electromechanical Workshop, Stellar Incubator, controllers (Steam Turbine, Arc Furnace, Wire Mill, Coil Winder)."
+		"&6Used for&r: Steelworks, Electromechanical Workshop, Stellar Incubator, controllers (Steam Turbine, Arc Furnace, Wire Mill, Coil Winder)."
 	]
 	quest.7AA35662FBB3D610.title: "Mechanical Module"
 	quest.7AA70E5A64F51354.quest_desc: [
@@ -9855,6 +10137,12 @@
 		"It uses up materials from your inventory."
 	]
 	quest.7C43F4167B560DED.title: "Framed Blueprint"
+	quest.7C48A1F7F03E6420.quest_desc: [
+		"&6The goal of the era.&r The chapter milestone only completes with it."
+		"In your inventory: you step up blocks without jumping, run 15% faster, hit harder (+3) and get knocked back less."
+		"&72 × Mechanical Module + 16 × Carburized Steel Plate + 8 × Carburized Steel Gear + 1 × Foreman's Whistle + 4000 mB Steam → 1 × Steam Exoskeleton · 30 s&r"
+	]
+	quest.7C48A1F7F03E6420.title: "Goal: Steam Exoskeleton"
 	quest.7C55D54C3A25C989.quest_desc: [
 		"The &6Simple Coal Generator&r burns any furnace fuel, but the mod's coals give more energy per tick and last longer."
 		"It powers this mod's machines and those from other mods."
@@ -9965,7 +10253,7 @@
 	quest.7DD0B05CC5BC9DEC.quest_desc: [
 		"&71000 mB Light Oil + 500 mB Steam → 600 mB Naphtha (120 FE/t) · 10 s&r"
 		"Also an excellent fuel: 100 mB in the turbine is worth about a dozen buckets of steam."
-		"&6Used for&r: Steam Turbine, Chemical Reactor."
+		"&6Used for&r: Steam Turbine, Chemical Reactor, Refinery."
 		"Fill a bucket from the output hatch to complete this."
 	]
 	quest.7DD0B05CC5BC9DEC.title: "Naphtha"
@@ -10094,7 +10382,7 @@
 	quest.7EFF99098DF5FFAE.title: "Extended Pattern Provider"
 	quest.7F009B38C20B46D2.quest_desc: [
 		"&72 × Cast Iron Ingot + 1 × Rod Die (not consumed) → 4 × Cast Iron Rod · 3 s&r"
-		"&6Used for&r: Steelworks, controllers (Converter)."
+		"&6Used for&r: Hot-Blast Furnace, Steelworks, controllers (Converter)."
 	]
 	quest.7F009B38C20B46D2.title: "Cast Iron Rod"
 	quest.7F01C9E18A21C589.quest_desc: [
@@ -10203,6 +10491,7 @@
 	task.06166A8ABF5C14F9.title: "I drew a blood circle"
 	task.086997249CA52323.title: "I formed an arc furnace"
 	task.0A8A3DC3305F26E8.title: "Read"
+	task.118AB01D7E7BA510.title: "Seen"
 	task.12A1763ACC0C5474.title: "Got it"
 	task.12F1BFB62AA3E839.title: "I bound and summoned my first familiar"
 	task.19405FBF90B6B84A.title: "I swore my first oath"
@@ -10211,8 +10500,11 @@
 	task.1E5470EFE7D3F859.title: "I recited my first prayer"
 	task.1EA06906028EFA6B.title: "I set up an item channel in the controller"
 	task.201F7F25EB68D50C.title: "I saw ores appear thanks to aura"
+	task.2125D927D2726E5B.title: "Seen"
 	task.2565429A2AEF20E1.title: "I opened a Lootr chest"
+	task.26302B1632DD536F.title: "Seen"
 	task.26E86A3CDDBE2616.title: "Got it, let's plug in!"
+	task.28BD0F7538F8AE87.title: "Seen"
 	task.28E22F1D37659075.title: "I read the overview"
 	task.2A0CCF2689638762.title: "Read"
 	task.2A3877E81BDEA015.title: "Read"
@@ -10238,11 +10530,13 @@
 	task.6917AB3ED15127D9.title: "I found a unique weapon"
 	task.6B79A8826B946EED.title: "I crafted a school armor piece"
 	task.6DD00ACBEB8A5EAE.title: "Read"
+	task.6DDAB1BEB8A69A8A.title: "Seen"
 	task.706ABDE4663D23A9.title: "Let's go"
 	task.727795E09E56247C.title: "Got it"
 	task.72DED0E9FA044569.title: "Read"
 	task.738244DF831C467D.title: "Got it"
 	task.73CBAFC11BE69651.title: "I found and activated the End portal"
 	task.73FB39AF1D8587F0.title: "I activated the Frontier tier"
+	task.7CB5A780947248F7.title: "Seen"
 	task.7CFB7A32B2A1722D.title: "Got it"
 }

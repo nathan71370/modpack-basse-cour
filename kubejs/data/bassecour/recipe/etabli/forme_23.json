@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " P ",
+  "PXP",
+  " P "
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:stellarite_plate"
+  },
+  "X": {
+   "item": "minecraft:ender_eye"
+  }
+ },
+ "result": {
+  "id": "bassecour:appeau_6",
+  "count": 1
+ }
+}

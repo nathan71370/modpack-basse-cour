@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " P ",
+  "PXP",
+  " P "
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:acier_plate"
+  },
+  "X": {
+   "item": "minecraft:bone"
+  }
+ },
+ "result": {
+  "id": "bassecour:appeau_2",
+  "count": 1
+ }
+}

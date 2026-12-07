@@ -1056,6 +1056,7 @@
 		{
 			dependencies: [
 				"7521B85AA3B2EFBE"
+				"7C48A1F7F03E6420"
 			]
 			icon: {
 				id: "bassecour:module_mecanique"
@@ -1226,6 +1227,168 @@
 			]
 			x: 28.0d
 			y: -2.5d
+		}
+		{
+			dependencies: [
+				"737CFC91DB5815A1"
+			]
+			id: "47E6000C3B32A090"
+			rewards: [
+				{
+					id: "3788141CDA1062FB"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "24B8F697F0B7EAC3"
+					item: {
+						count: 1
+						id: "bassecour:mecanisme_atelier"
+					}
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"737CFC91DB5815A1"
+			]
+			id: "222FF4B468C228A8"
+			rewards: [
+				{
+					id: "7A6C36F8F1186BA2"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "70B667F0FEF28407"
+					item: {
+						count: 1
+						id: "bassecour:sceau_apprenti"
+					}
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"18557A9151FC6104"
+			]
+			id: "530FC8520564E5F4"
+			rewards: [
+				{
+					id: "5B8CB5C5CF4475E6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "608725BF79266DC5"
+					item: {
+						count: 1
+						id: "bassecour:appeau_2"
+					}
+					type: "item"
+				}
+			]
+			x: 27.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"530FC8520564E5F4"
+			]
+			icon: {
+				id: "bassecour:trophee_2"
+			}
+			id: "37DA6D4F93261EAE"
+			rewards: [
+				{
+					id: "2373766004D1D253"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "316DE3F7645EAE57"
+					item: {
+						count: 1
+						id: "bassecour:trophee_2"
+					}
+					type: "item"
+				}
+			]
+			x: 29.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"37DA6D4F93261EAE"
+				"7521B85AA3B2EFBE"
+			]
+			id: "7C48A1F7F03E6420"
+			rewards: [
+				{
+					id: "269F8B703576ADF1"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "2938846C267A9079"
+					item: {
+						count: 1
+						id: "bassecour:exosquelette"
+					}
+					type: "item"
+				}
+			]
+			x: 31.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"737CFC91DB5815A1"
+			]
+			icon: {
+				id: "mekanism:metallurgic_infuser"
+			}
+			id: "0333F1945262D2EC"
+			optional: true
+			rewards: [
+				{
+					id: "5D8CA65AA9EC2A14"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "6DDAB1BEB8A69A8A"
+					type: "checkmark"
+				}
+			]
+			x: 24.0d
+			y: 7.0d
 		}
 		{
 			dependencies: [

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " P ",
+  "PXP",
+  " P "
+ ],
+ "key": {
+  "P": {
+   "item": "bassecour:polymere_plate"
+  },
+  "X": {
+   "item": "minecraft:magma_cream"
+  }
+ },
+ "result": {
+  "id": "bassecour:appeau_4",
+  "count": 1
+ }
+}

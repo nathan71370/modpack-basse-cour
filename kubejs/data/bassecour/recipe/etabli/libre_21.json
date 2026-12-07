@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "naturesaura:tainted_gold"
+  },
+  {
+   "item": "naturesaura:tainted_gold"
+  },
+  {
+   "item": "bassecour:cupralite_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:sceau_maitre",
+  "count": 1
+ }
+}

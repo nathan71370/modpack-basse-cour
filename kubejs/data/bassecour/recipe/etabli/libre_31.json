@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "ars_nouveau:conjuration_essence"
+  },
+  {
+   "item": "ars_nouveau:conjuration_essence"
+  },
+  {
+   "item": "bassecour:polymere_plate"
+  }
+ ],
+ "result": {
+  "id": "bassecour:sceau_archimage",
+  "count": 1
+ }
+}

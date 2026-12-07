@@ -987,6 +987,7 @@
 		{
 			dependencies: [
 				"3956774DCC5CC4AC"
+				"23F16122D0C66716"
 			]
 			icon: {
 				id: "bassecour:module_chimique"
@@ -1157,6 +1158,168 @@
 			]
 			x: 28.0d
 			y: -2.5d
+		}
+		{
+			dependencies: [
+				"35DA715B5F72ED28"
+			]
+			id: "6F2B512115299DCF"
+			rewards: [
+				{
+					id: "00AC2D5B3B566453"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "47AFF3CA366AE911"
+					item: {
+						count: 1
+						id: "bassecour:carte_commande"
+					}
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"35DA715B5F72ED28"
+			]
+			id: "2DAC8B7DE375628F"
+			rewards: [
+				{
+					id: "37DE07785E577F3A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0C23AF737CF49955"
+					item: {
+						count: 1
+						id: "bassecour:sceau_maitre"
+					}
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"09B731F15B2CB05D"
+			]
+			id: "10028D5A27AAEFE1"
+			rewards: [
+				{
+					id: "117DC1CFD583E6A4"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "0528B0257548F7E4"
+					item: {
+						count: 1
+						id: "bassecour:appeau_4"
+					}
+					type: "item"
+				}
+			]
+			x: 27.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"10028D5A27AAEFE1"
+			]
+			icon: {
+				id: "bassecour:trophee_4"
+			}
+			id: "2E79B9B2AD35B973"
+			rewards: [
+				{
+					id: "473F89C733CB5185"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "23B670191D7F82B0"
+					item: {
+						count: 1
+						id: "bassecour:trophee_4"
+					}
+					type: "item"
+				}
+			]
+			x: 29.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"2E79B9B2AD35B973"
+				"3956774DCC5CC4AC"
+			]
+			id: "23F16122D0C66716"
+			rewards: [
+				{
+					id: "12AC3914ABDE7929"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "7C7645E9B2861DE7"
+					item: {
+						count: 1
+						id: "bassecour:reacteur_dorsal"
+					}
+					type: "item"
+				}
+			]
+			x: 31.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"35DA715B5F72ED28"
+			]
+			icon: {
+				id: "oritech:machine_core_4"
+			}
+			id: "5E73E8364E22F3CF"
+			optional: true
+			rewards: [
+				{
+					id: "77F56996E013342E"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "118AB01D7E7BA510"
+					type: "checkmark"
+				}
+			]
+			x: 24.0d
+			y: 7.0d
 		}
 		{
 			dependencies: [

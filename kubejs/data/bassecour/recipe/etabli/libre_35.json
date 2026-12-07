@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "mekanism:pellet_polonium"
+  },
+  {
+   "item": "mekanism:pellet_polonium"
+  },
+  {
+   "item": "mekanism:pellet_polonium"
+  },
+  {
+   "item": "mekanism:pellet_polonium"
+  },
+  {
+   "item": "bassecour:fibre_carbone"
+  }
+ ],
+ "result": {
+  "id": "bassecour:coeur_reacteur",
+  "count": 1
+ }
+}
