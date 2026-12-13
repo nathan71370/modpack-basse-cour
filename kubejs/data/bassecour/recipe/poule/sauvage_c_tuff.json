@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:egg"
+  },
+  {
+   "item": "minecraft:tuff"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_tuff",
+  "count": 1
+ }
+}

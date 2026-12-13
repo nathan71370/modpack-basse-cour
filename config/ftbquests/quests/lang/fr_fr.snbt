@@ -5618,7 +5618,8 @@
 	quest.40B58834848093D9.title: "Ramassage"
 	quest.41014B421360B68F.quest_desc: [
 		"Frappe une poule avec le &6bâton à poules&r : elle devient un objet, à ranger dans un coffre ou à glisser dans une machine."
-		"Les poules ordinaires se trouvent dans la nature. Toutes les autres s'obtiennent par croisement ou à l'établi."
+		"Les poules de base (sable, pierre, silex, bois, os...) vivent dans la nature, chacune dans son biome. Plus simple : un &6œuf&r et leur ressource à l'établi, par exemple œuf + sable = poule de sable."
+		"Toutes les autres s'obtiennent par croisement ou à l'établi."
 	]
 	quest.41014B421360B68F.title: "Attraper une poule"
 	quest.41155B62BBE829C8.quest_desc: [

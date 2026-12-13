@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:egg"
+  },
+  {
+   "item": "minecraft:oak_log"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_oakwood",
+  "count": 1
+ }
+}

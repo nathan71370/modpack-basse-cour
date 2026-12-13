@@ -5618,7 +5618,8 @@
 	quest.40B58834848093D9.title: "Pickup Upgrade"
 	quest.41014B421360B68F.quest_desc: [
 		"Hit a chicken with the &6chicken stick&r: it becomes an item you can store in a chest or slot into a machine."
-		"Ordinary chickens live in the wild. All the others come from breeding or from the crafting table."
+		"Base chickens (sand, stone, flint, wood, bone...) live in the wild, each in its own biome. Easier: an &6egg&r and their resource in a crafting table, e.g. egg + sand = sand chicken."
+		"All the others come from breeding or from the crafting table."
 	]
 	quest.41014B421360B68F.title: "Catching a Chicken"
 	quest.41155B62BBE829C8.quest_desc: [

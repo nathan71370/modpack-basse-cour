@@ -743,6 +743,8 @@ def gen_chickens():
             "type": "chicken_roost:roost_output", "food": {"tag": f"c:seeds/tier{tier}orup"},
             "chicken": {"item": item}, "time": 20, "output": {"item": drop}})
         tags.setdefault(tier, []).append(item)
+    for cid, res in D.WILD.items():
+        wjson(out / "poule" / f"sauvage_{cid}.json", shapeless(f"chicken_roost:{cid}", 1, ["minecraft:egg", res]))
     wjson(ROOT / "crlib/custom/bassecour.json", conf)
     tdir = ROOT / "kubejs/data/c/tags/item/roost"
     shutil.rmtree(tdir, ignore_errors=True)

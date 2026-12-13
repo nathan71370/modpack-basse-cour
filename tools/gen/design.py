@@ -650,3 +650,17 @@ for _base, _cre in CREATIVE:
                      [(_cre, 1)], 12000))
 # plein du réacteur dorsal : le seau vide est rendu par l'établi
 SHAPELESS.append((B("reacteur_dorsal"), 1, [B("reacteur_dorsal"), B("naphta_bucket")]))
+
+
+# Base chickens that Roost only spawns in the wild (one or two vanilla biomes each):
+# an egg plus the resource also makes them, so none depends on finding the right biome.
+WILD = {"c_apple": "minecraft:apple", "c_basalt": "minecraft:basalt", "c_beetroot": "minecraft:beetroot",
+        "c_birchwood": "minecraft:birch_log", "c_bone": "minecraft:bone", "c_carrot": "minecraft:carrot",
+        "c_chorusfruit": "minecraft:chorus_fruit", "c_darkoak": "minecraft:dark_oak_log", "c_endstone": "minecraft:end_stone",
+        "c_flint": "minecraft:flint", "c_glowberries": "minecraft:glow_berries", "c_junglewood": "minecraft:jungle_log",
+        "c_melon": "minecraft:melon_slice", "c_quartz": "minecraft:quartz", "c_netherrack": "minecraft:netherrack",
+        "c_oakwood": "minecraft:oak_log", "c_rotten": "minecraft:rotten_flesh", "c_sand": "minecraft:sand",
+        "c_snow": "minecraft:snowball", "c_soulsand": "minecraft:soul_sand", "c_soulsoil": "minecraft:soul_soil",
+        "c_spidereye": "minecraft:spider_eye", "c_sprucewood": "minecraft:spruce_log", "c_stone": "minecraft:stone",
+        "c_string": "minecraft:string", "c_sugar": "minecraft:sugar", "c_sweetberries": "minecraft:sweet_berries",
+        "c_tuff": "minecraft:tuff"}

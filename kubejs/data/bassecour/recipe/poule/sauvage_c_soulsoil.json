@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:egg"
+  },
+  {
+   "item": "minecraft:soul_soil"
+  }
+ ],
+ "result": {
+  "id": "chicken_roost:c_soulsoil",
+  "count": 1
+ }
+}

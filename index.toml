@@ -230,11 +230,11 @@ hash = "6f5da114aa907acbf07e0d6e5ab553f3a371a7b5c4a1bb8a3d34be86eb17f814"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d5ce3031e044573ebd659e6e0a302f4dd850efe45c935ff93d4587b1a083393d"
+hash = "eec4dbf1ef738fcbbb4aacae6f615a8741ad0842e6c3928a3a4c34c81fae5e49"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "415e251276540b1287e17e0bdd9944f51be12162f22aa069c1b7a16b9b6b9449"
+hash = "34f943e978e10d458331640dce35db39a6b39a91f350e07fed9c675096573d81"
 
 [[files]]
 file = "config/modular_machinery_reborn/base/fluid_hatch.toml"
@@ -2231,6 +2231,118 @@ hash = "48ed460449da413e7f010efda350478e68d383ad77986f749dce97edf75dfdeb"
 [[files]]
 file = "kubejs/data/bassecour/recipe/poule/ponte_c_bc_zanite.json"
 hash = "5c1f072892a61567098a26d2c71f5d0792c8f5a1092b4c2aea8bf5d3d05001d6"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_apple.json"
+hash = "26ac29a8f99f30e4eb8a68cadee2d76bfe698cf32fe3fc28851c3779fc7a9b35"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_basalt.json"
+hash = "b23a355362d34393dea7b640338c4d267f5a67900f5860d80570d4125892d5ee"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_beetroot.json"
+hash = "8b3cfb998d9ca64242909642a80e6db5bfb27c8611531fb6bba5c4fc03ba5ee7"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_birchwood.json"
+hash = "056ed7d2183dbb5e880612bb4680f703a5f4e3eb4b8dc6e4e40c524cb7d16b22"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_bone.json"
+hash = "0590cb0e221a7e95dd1716dcbc5b930bd333249e8881290440e67267a5d8a965"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_carrot.json"
+hash = "6e6c54335ec52a6d8b8628c0e4e28ed59dfea1862e910c2d3293b829563e87ff"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_chorusfruit.json"
+hash = "3cc9a62d754e8517f65fb43ff427664da07df7e55c7a4d465b86224abc9be9a7"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_darkoak.json"
+hash = "9090d3e29a983422d965ce0aea08cab0356bc9c7c02f40a2b3f67acfd6a81bab"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_endstone.json"
+hash = "5fab7897a175e8457457f726d5cd8189f84a0bd3078140284099080183bf74c1"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_flint.json"
+hash = "25bdfd37c78448d48fb7cc05cc1036f58834d28f86716b668b138cd4fac5a112"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_glowberries.json"
+hash = "14f93d7497d4e88d50bedb2861ebc527489519742430ba41764314a3ccb517c8"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_junglewood.json"
+hash = "2736dd9c3be9962e07fb49135902705c4a0ba2181ba41803471b76ac1acb5b0f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_melon.json"
+hash = "9d2379286f8aeec7784ea4fe6029fb74df82dad671ffc2d97d0af9d817b5da02"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_netherrack.json"
+hash = "147e5669d4ff1498d7febba11aef0a97c1581ec541dc2c768ec15844d1916297"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_oakwood.json"
+hash = "eddd1ee92a6a5eb0fcf45dcfb434faf06323beb6e9ab07b377eec45123e7e243"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_quartz.json"
+hash = "b988973517091bef57423960e1983b8e05707c02c00ce9bc854f5e63229f192f"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_rotten.json"
+hash = "bb2e3e0de1342e5cbde6c58d3b2664c312846f177b6bcf0f5ba5c85fea436375"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_sand.json"
+hash = "2b7b2315ff1a27cdfe731e4dc90dd5eca51bea919a965f0545bdd13545195f3d"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_snow.json"
+hash = "9c49775fc5605d5e3a457e3e3ad61699f2a158d63f7470dad1a2b7f175dacb49"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_soulsand.json"
+hash = "5a98615fd204f6fe5581ef8780bd4fcae78a1b0cfa7759aeefc3741ead792107"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_soulsoil.json"
+hash = "971b4c8cda325a42678d10b9eec911308dc7c2b4c034682e070b1125e22871d4"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_spidereye.json"
+hash = "7f1caaa19972e92e1c55e6520ac238e9271584c325fe1d35619dfa607b4588f2"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_sprucewood.json"
+hash = "79917162723bc39ae2fb1f3689e6e3b0aeb60fa58f883675296636a481473a7e"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_stone.json"
+hash = "241f2075c3b0abda4e38d19b19cc348171dd160651ec0090931675d20ade5495"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_string.json"
+hash = "b3ee211a8abaa3886fcf3c38fe4d9b6096d41629b7f6ff7886b31978c66e3351"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_sugar.json"
+hash = "75052b396606d148124048111755208260258565693aacc87455f9a174021f46"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_sweetberries.json"
+hash = "5533c73550a924e139f8649367049c3197272b799acee89a01c0785c435d648d"
+
+[[files]]
+file = "kubejs/data/bassecour/recipe/poule/sauvage_c_tuff.json"
+hash = "cf69cd075717b20c9f1d71df4476361f7eae2954dde720672527f44048c07aa1"
 
 [[files]]
 file = "kubejs/data/bassecour/recipe/tailleur/passerelle_0.json"
