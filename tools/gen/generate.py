@@ -632,10 +632,10 @@ def gen_recipes():
                                                          "result": {"id": dst, "count": 1}})
     # trappes : minuscules à la main, puis un palier par chapitre
     base = D.B("briques_refractaires")
-    tiny = {"inputbus": ["minecraft:hopper"], "outputbus": ["minecraft:chest"],
-            "fluidinputhatch": ["minecraft:bucket", "minecraft:hopper"], "fluidoutputhatch": ["minecraft:bucket", "minecraft:chest"],
+    tiny = {"inputbus": ["minecraft:hopper"], "outputbus": ["#c:chests/wooden"],
+            "fluidinputhatch": ["minecraft:bucket", "minecraft:hopper"], "fluidoutputhatch": ["minecraft:bucket", "#c:chests/wooden"],
             "energyinputhatch": ["minecraft:redstone_block", "minecraft:hopper"],
-            "energyoutputhatch": ["minecraft:redstone_block", "minecraft:chest"]}
+            "energyoutputhatch": ["minecraft:redstone_block", "#c:chests/wooden"]}
     steps = [("small", "tiny", D.B("brique_refractaire"))] + \
             [(D.HATCH_TIER[c], D.HATCH_PREV[D.HATCH_TIER[c]], D.B(D.PLATE[c])) for c in range(2, 7)]
     for fam, extra in tiny.items():

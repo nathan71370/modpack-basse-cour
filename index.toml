@@ -2326,7 +2326,7 @@ hash = "74d809d4e5a46dfdb65177ef2f227bed8d8ca2a959193c32ea4bb6dcbb5a24be"
 
 [[files]]
 file = "kubejs/data/bassecour/recipe/trappe/energyoutputhatch_tiny.json"
-hash = "742944c30b77ac136dd31c9fd7c1bd26b65d8a92e964d9690329a3180eb1df75"
+hash = "0a18fef06bc0c5d01c0c4a214a067e7ca2219607a25ef806b7b9910210438541"
 
 [[files]]
 file = "kubejs/data/bassecour/recipe/trappe/energyoutputhatch_ultimate.json"
@@ -2386,7 +2386,7 @@ hash = "2fa054c314242afd762bf006ec62a45fbe1020b816b6692fd050258144d4982f"
 
 [[files]]
 file = "kubejs/data/bassecour/recipe/trappe/fluidoutputhatch_tiny.json"
-hash = "09cb8f691c3036c62ce44c6d897128885cccf764078caf373a9edc9ed2e49595"
+hash = "beac6e12dffbc853b8bc1d3a1b2b0c692d8b984ba5749edea19c8aa66cd97a88"
 
 [[files]]
 file = "kubejs/data/bassecour/recipe/trappe/inputbus_big.json"
@@ -2442,7 +2442,7 @@ hash = "039fc9792d875cee38632fd240e481097863921ed79e4b59980023056cd7e19b"
 
 [[files]]
 file = "kubejs/data/bassecour/recipe/trappe/outputbus_tiny.json"
-hash = "f481bf4bf66e618c59a64f64c354aae33b118147d44cf48909545eacdc79be36"
+hash = "1bd19b862ecde56ca567e0ffdf2ebe0cf33d8459cd766288892a1c8e727162a7"
 
 [[files]]
 file = "kubejs/data/bassecour/recipe/trappe/parallele_advanced.json"
@@ -3927,6 +3927,11 @@ metafile = true
 [[files]]
 file = "mods/torchmaster.pw.toml"
 hash = "08aa1a2574bde997cb575648a6ff67b630b68f3783849579b8399ffb3a3829dc"
+metafile = true
+
+[[files]]
+file = "mods/touhou-little-maid.pw.toml"
+hash = "a460d5c137baac66533683e934edbce808da4ac79686518ae0801a579077fe01"
 metafile = true
 
 [[files]]

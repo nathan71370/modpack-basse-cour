@@ -1,1 +1,2 @@
 mr:spice-of-life-onion both
+mr:touhou-little-maid both
