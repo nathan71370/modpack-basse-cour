@@ -226,7 +226,7 @@ hash = "9039e736bd1c524fcce26cf7061f79531e7fd21d770f0840dac324c6f78015c3"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "39197a034e458b63f06ec2af81629e6f24639a7d6b56b26a8c91c13f7c3e5933"
+hash = "6f5da114aa907acbf07e0d6e5ab553f3a371a7b5c4a1bb8a3d34be86eb17f814"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
@@ -3847,6 +3847,11 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
+metafile = true
+
+[[files]]
+file = "mods/spice-of-life-onion.pw.toml"
+hash = "4ce7b2b172bcaa1e82f43362f12ebfa791612432351912f7c47ed3993033ddc0"
 metafile = true
 
 [[files]]

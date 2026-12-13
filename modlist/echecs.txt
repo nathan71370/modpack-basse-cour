@@ -1,0 +1,1 @@
+mr:just-enough-highlights # 	To use datapacks, add a datapack loader mod and specify the datapack-folder option with the folder this mod loads datapacks from

@@ -228,7 +228,7 @@ class Book:
         self._text("file.0000000000000001.title", title)
         (q / "data.snbt").write_text(snbt({
             "default_autoclaim_rewards": "disabled", "default_consume_items": False, "default_quest_disable_jei": False,
-            "default_quest_shape": "circle", "default_reward_team": True, "detection_delay": 20,
+            "default_quest_shape": "circle", "default_reward_team": False, "detection_delay": 20,
             "disable_gui": False, "drop_book_on_death": False, "drop_loot_crates": False,
             "emergency_items_cooldown": 300, "grid_scale": Dbl(0.5), "icon": {"id": "minecraft:egg"},
             "lock_message": "", "loot_crate_no_drop": {"boss": 0, "monster": 600, "passive": 4000},

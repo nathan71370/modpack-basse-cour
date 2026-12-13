@@ -1,12 +1,12 @@
 name = "Basse-Cour"
 author = "Nathan"
-version = "0.5.0"
+version = "0.5.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "64b9af0cb9eeea624faad1e2c497b7a41ed39cd4f4790c74ecb81a598f39180d"
+hash = "6b1436664f6902ec97df8137c95b2b2e6c5d710767ea4a7a28d98d02c0872959"
 
 [versions]
 minecraft = "1.21.1"
